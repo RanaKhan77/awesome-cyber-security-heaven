@@ -1,7 +1,7 @@
 {
- "generated": "2026-11-26",
+ "generated": "2026-11-30",
  "source": "realms/ (W167 regeneration: CSV+JSON rebuilt from realm files; 47 duplicate Highlights rows removed; counts now match realms)",
- "total_entries": 1480,
+ "total_entries": 1488,
  "entries": [
   {
    "name": "PayloadsAllTheThings",
@@ -10362,6 +10362,62 @@
    "section": "Related Lists",
    "subsection": "",
    "description": "Curated NixOS package set of ~656 security tools across 34 categories, maintained by a long-time nixpkgs security packager — a nix-shell away from a reproducible pentest arsenal."
+  },
+  {
+   "name": "twtData Trends Archive",
+   "url": "https://twtdata.com/twitter-trends/",
+   "section": "🗺️ The Cartographers — Recon, OSINT & Attack-Surface Mapping Tools",
+   "subsection": "",
+   "description": "Free dated archive of X trending topics by country. Used by OSINT researchers to check what trended in a place on a given day. (free, proprietary)"
+  },
+  {
+   "name": "VirusTotal domain information",
+   "url": "https://docs.virustotal.com/",
+   "section": "🗺️ The Cartographers — Recon, OSINT & Attack-Surface Mapping Tools",
+   "subsection": "",
+   "description": "VirusTotal documentation for searching domain information. Used by analysts and recon specialists; a reference for domain intelligence queries. (free tier)"
+  },
+  {
+   "name": "Blockchain Explorer",
+   "url": "https://www.Blockchain.com/explorer",
+   "section": "🕵️ The Shadow Bureau — OSINT & Public-Intelligence Tools",
+   "subsection": "🎯 Threat & Attack-Surface Intel",
+   "description": "Blockchain.com explorer for looking up Bitcoin and Ethereum addresses and transactions. Used by investigators and analysts; a free tool for tracing cryptocurrency activity. (free, proprietary)"
+  },
+  {
+   "name": "IGDataHub",
+   "url": "https://igdatahub.com/",
+   "section": "🕵️ The Shadow Bureau — OSINT & Public-Intelligence Tools",
+   "subsection": "🎯 Threat & Attack-Surface Intel",
+   "description": "Public Instagram profile lookup showing followers, engagement rate and top posts. Used by OSINT researchers to check an account's reach and activity. (free tier, proprietary, maintainer's project)"
+  },
+  {
+   "name": "ASST",
+   "url": "https://github.com/OWASP/ASST",
+   "section": "🐳 The Foundry — DevSecOps, Cloud & Container Security Tools",
+   "subsection": "🎯 Threat & Attack-Surface Intel",
+   "description": "OWASP Automated Software Security Toolkit: source-code scanner for PHP and Node.js with real data-flow analysis (sources to sinks through variables, functions, classes and files), OWASP Top-10:2025 mapping, CWE + severity + confidence per finding, Laravel/WordPress/Symfony support, SARIF/JSON/HTML reports and a DVWA/NIST benchmark harness. Used by AppSec teams teaching developers the flaw and the fix in one report; the OWASP-official educational SAST. (MIT)"
+  },
+  {
+   "name": "PEView",
+   "url": "https://web.archive.org/web/2026/https://www.aldeid.com/wiki/PEview",
+   "section": "🔵 The Sentinel Ops — Blue Team, SOC & DFIR Tools",
+   "subsection": "🎯 Threat & Attack-Surface Intel",
+   "description": "Portable executable file viewer for inspecting PE headers and structure during malware analysis. Used by reverse engineers; a simple free static analysis viewer."
+  },
+  {
+   "name": "whatileaked",
+   "url": "https://github.com/selan-ai/whatileaked",
+   "section": "🤖 The Oracle's Domain — AI Security & LLM Security Tools",
+   "subsection": "🎯 Threat & Attack-Surface Intel",
+   "description": "Scans local Claude Code, Codex and Cursor transcripts for credentials already sent to the model, using the gitleaks rule set; reports a rule name and a one-way fingerprint, never the credential, with no network and zero dependencies. Used by developers checking what their coding agents have already leaked; an after-the-fact audit, not a prevention layer. (MIT, maintainer's project)"
+  },
+  {
+   "name": "DeepAudit",
+   "url": "https://github.com/lintsinghua/DeepAudit",
+   "section": "🧠 The AI Forge — AI-Dependent Security Tools",
+   "subsection": "🎯 Threat & Attack-Surface Intel",
+   "description": "Multi-agent AI code-audit platform (React + FastAPI) that reviews whole repositories in batches, exports PDF/Markdown/JSON reports and grades findings per OWASP category; its closed-source twin has a public record of 49 CVEs and 6 GHSAs across 17 open-source projects. Used by security researchers auditing popular open-source codebases for reachable bugs; the open-source agent crew that turned AI code review into a CVE pipeline. (AGPL-3.0, copyleft)"
   }
  ]
 }
