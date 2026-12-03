@@ -1,6 +1,6 @@
 # 🤖 The Oracle's Domain
 
-> **26 tools** · [← Back to the main list](../README.md) · Data verified **2026-11-26** (re-verified monthly)
+> **30 tools** · [← Back to the main list](../README.md) · Data verified **2026-12-03** (W191 +4: trend-batch) (re-verified monthly)
 
 ## Curator's notes
 
@@ -23,7 +23,7 @@ The zero-AI AI-security realm — guardrails, model-file safety, signing and the
 | [HackAgent](https://github.com/AISecurityLab/hackagent) | 532 | 2025 | 2026-10-31 ✅ | HackAgent is an open-source security toolkit to detect vulnerabilities of your AI Agents |
 | [guardana](https://github.com/guardana/guardana) | 289 | 2026 | 2026-11-01 ✅ | Open-source AI security verification for model artifacts, live endpoints, MCP servers, and recorded agent trac… |
 
-## Full inventory (26 tools)
+## Full inventory (30 tools)
 
 | Tool | ★ Stars | Created | Last push | License / tier |
 |---|---|---|---|---|
@@ -39,6 +39,10 @@ The zero-AI AI-security realm — guardrails, model-file safety, signing and the
 | [Fickling](https://github.com/trailofbits/fickling) | 676 | 2021 | 2026-11-05 ✅ | — Pickle file analysis and decompilation tool detecting malicious pickle payloads through allowlist-based validation. Used by ML engineers and security researchers; a strong defense against pickle-based model attacks. (LGPL-3.0) |
 | [HackAgent](https://github.com/AISecurityLab/hackagent) | 532 | 2025 | 2026-10-31 ✅ | — red-team toolkit for AI models and agents: actively tests jailbreaks, prompt injection and tool misuse, then scores each reply with judge models for measured per-attack success rates. Used by AI security teams quantifying agent attack surface; the open-source AI red-teaming harness with built-in scoring. (Apache-2.0) |
 | [guardana](https://github.com/guardana/guardana) | 289 | 2026 | 2026-11-01 ✅ | — AI-security verification platform: 58 deterministic rules across model artifacts, live LLM, MCP and A2A endpoints and OTel traces, mapped to OWASP LLM/Agentic/MCP, ATLAS and NIST. Used by AI security teams auditing model stacks deterministically; the pre-1.0 release-candidate platform worth tracking. (Apache-2.0) |
+| [SkillSpector](https://github.com/NVIDIA/SkillSpector) | 28.6k | 2026 | 2026-12-02 ✅ | — NVIDIA's security scanner for AI agent skills: detects vulnerabilities, malicious patterns and prompt injection in skills before you install them — their 31k-skill research dataset found 26.1% contain vulnerabilities and 5.2% show likely malicious intent. Used by agent users vetting third-party skills before install; the vendor-grade skill-vetting scanner behind the NVIDIA Verified Skills pipeline. (Apache-2.0) |
+| [AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard) | 7.8k | 2025 | 2026-12-02 ✅ | — full-stack AI red-teaming platform that scans AI ecosystems — model-serving infrastructure like Ollama, vLLM and ComfyUI deployments — for exposed services, weak authentication and known vulnerabilities. Used by teams securing self-hosted AI infrastructure; Tencent's open-source take on AI-stack attack-surface scanning. (Apache-2.0) |
+| [agent-scan](https://github.com/snyk/agent-scan) | 3.3k | 2026 | 2026-12-02 ✅ | — security scanner for AI agents, MCP servers and agent skills: checks agent projects for credentials, risky MCP configurations, prompt injection and weak governance, with CI exit codes. Used by engineering teams securing agent stacks in CI; Snyk's open-source entry in agent security scanning. (Apache-2.0) |
+| [mcp-scanner](https://github.com/cisco-ai-defense/mcp-scanner) | 1.1k | 2026 | 2026-12-02 ✅ | — scans MCP servers for threats and security findings: tool poisoning, excessive permissions, injection risks and configuration weaknesses in Model Context Protocol deployments. Used by platform teams auditing MCP servers before production; the Cisco AI Defense open-source MCP auditor. (Apache-2.0) |
 | [model-transparency](https://github.com/sigstore/model-transparency) | 249 | 2023 | 2026-10-26 ✅ | — signing for ML models: verify exactly which model you are deploying. Used by AI governance teams documenting model provenance; the AI Alliance's open standard for model transparency labels. (Apache-2.0) |
 | [LLAMATOR](https://github.com/LLAMATOR-Core/llamator) | 225 | 2024 | 2026-05-20 ⏳ | — Red-teaming framework for chatbots and GenAI systems providing automated adversarial testing methodologies. Used by AI security testers; a structured conversational-AI safety evaluation tool. (NOASSERTION) |
 | [Argus](https://github.com/gy15901580825/Argus) | 209 | 2026 | 2026-11-14 ✅ | — AI-agent red-teaming framework: 274 black-box probes (OWASP LLM Top 10, MCP poisoning, browser-agent and x402 payment abuse) fired at a live agent through 15 target adapters, with rule-based verdicts and SARIF output. Used by AI security teams attacking their own agents first; the agent-focused red-team harness that also wraps 99 garak probes. (Apache-2.0) |

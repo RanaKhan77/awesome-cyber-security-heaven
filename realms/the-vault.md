@@ -1,6 +1,6 @@
 # 🔑 The Vault
 
-> **29 tools** · [← Back to the main list](../README.md) · Data verified **2026-11-06** (re-verified monthly)
+> **30 tools** · [← Back to the main list](../README.md) · Data verified **2026-12-03** (W191 +1: Titus) (re-verified monthly)
 
 ## Curator's notes
 
@@ -23,7 +23,7 @@ Credential hygiene: secret scanners, live-secret verifiers, password audit corpo
 | [hashcat](https://github.com/hashcat/hashcat) | 27.2k | 2015 | 2026-11-01 ✅ | World's fastest and most advanced password recovery utility |
 | [age](https://github.com/FiloSottile/age) | 24.2k | 2019 | 2026-08-29 | A simple, modern and secure encryption tool (and Go library) with small explicit keys, no config options, and… |
 
-## Full inventory (29 tools)
+## Full inventory (30 tools)
 
 | Tool | ★ Stars | Created | Last push | License / tier |
 |---|---|---|---|---|
@@ -31,6 +31,7 @@ Credential hygiene: secret scanners, live-secret verifiers, password audit corpo
 | [gitleaks](https://github.com/gitleaks/gitleaks) | 30.6k | 2018 | 2026-10-28 ✅ | — fast git-history secret scanning from pre-commit hooks to CI; the default choice for repos. Used by DevSecOps teams scanning repos for secrets in CI; the open-source alternative to GitGuardian's paid platform. |
 | [KeePassXC](https://github.com/keepassxreboot/keepassxc) | 29.7k | 2016 | 2026-11-01 ✅ | — cross-platform, offline, no-cloud password manager — the security-community standard. Used by security-conscious professionals storing credentials offline; the community alternative to 1Password and LastPass. (GPL-3.0) |
 | [trufflehog](https://github.com/trufflesecurity/trufflehog) | 28.8k | 2016 | 2026-10-31 ✅ | — deep secret scanning across git, S3, Docker images and 800+ detector types with live credential verification. Used by security teams hunting leaked secrets across git history and object stores; the open-source alternative to commercial secret-scanning services. (AGPL-3.0) |
+| [Titus](https://github.com/praetorian-inc/titus) | 791 | 2026 | 2026-12-02 ✅ | — high-performance secrets scanner with 487 detection rules (NoseyParker and Kingfisher lineage), Hyperscan-accelerated matching, live credential validation against source APIs and 0-100 risk scoring that measures real blast radius — CLI, Go library, Burp extension and Chrome extension on one engine. Used by security engineers scanning source, git history and container images for verified live secrets; Praetorian's secrets scanner where only verified leaks surface first. (Apache-2.0) |
 | [hashcat](https://github.com/hashcat/hashcat) | 27.2k | 2015 | 2026-11-01 ✅ | — the world's fastest password-recovery tool; the standard for authorized password-strength audits. Used by password auditors and DFIR teams worldwide; the cracker commercial rigs also run. |
 | [age](https://github.com/FiloSottile/age) | 24.2k | 2019 | 2026-08-29 | — simple, modern, opinionated file-encryption tool for the post-GPG era. Used by developers wanting simple, modern file encryption; the spiritual successor to GPG for the gitops era. |
 | [SOPS](https://github.com/getsops/sops) | 23.6k | 2015 | 2026-10-27 ✅ | — encrypted secrets in git: edit YAML/JSON values, commit ciphertext, rotate keys. Used by DevOps teams encrypting secrets inside config repos; the open standard for gitops-friendly secret management. (MPL-2.0) |
