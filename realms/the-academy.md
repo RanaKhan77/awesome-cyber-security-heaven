@@ -1,6 +1,6 @@
 # 🎓 The Academy
 
-> **263 tools** · [← Back to the main list](../README.md) · Data verified **2026-11-06** (re-verified monthly)
+> **264 tools** · [← Back to the main list](../README.md) · Data verified **2026-11-06** (re-verified monthly)
 
 ## Curator's notes
 
@@ -23,7 +23,7 @@ Structured learning: curricula, roadmaps and free course catalogs. We favor main
 | [Android Security Awesome](https://github.com/ashishb/android-security-awesome) | 9.8k | 2014 | 2026-10-31 ✅ | A collection of android security related resources |
 | [LOLBAS](https://github.com/LOLBAS-Project/LOLBAS) | 8.9k | 2018 | 2026-09-26 | Living Off The Land Binaries And Scripts - (LOLBins and LOLScripts) |
 
-## Full inventory (263 tools)
+## Full inventory (264 tools)
 
 | Tool | ★ Stars | Created | Last push | License / tier |
 |---|---|---|---|---|
@@ -71,6 +71,7 @@ Structured learning: curricula, roadmaps and free course catalogs. We favor main
 | [PortSwigger Web Security Academy](https://portswigger.net/web-security) | — | — | — | — free, best-in-class web-hacking labs from the Burp Suite team; the standard web-security curriculum. Used by aspiring bug bounty hunters and web pentesters; the free training platform from the Burp Suite makers that rivals paid courses. |
 | [Professor Messer](https://www.professormesser.com) | — | — | — | — free complete video courses for Security+, Network+ and CySA+; the default free cert-prep resource. Used by certification students as the default free alternative to paid bootcamps. |
 | [pwn.college](https://pwn.college) | — | — | — | — ASU's free hands-on curriculum from Linux basics to kernel exploitation, with dojo challenges. Used by students mastering binary exploitation; Arizona State's free curriculum from basics to kernel pwn. |
+| [The BlackHAT Roadmap](https://github.com/SagarBiswas-MultiHAT/The-BlackHAT-roadmap) | 252 | 2026 | 2026-12-09 ✅ | 44,600-line zero-to-elite offensive-security curriculum across 8 phases, ATT&CK-mapped. (MIT, CC BY-SA-4.0 docs) |
 | [Roppers Academy](https://www.hoppersroppers.org/) | — | — | — | — free structured courses from computing fundamentals to security — the patient beginner's path. Used by beginners building computing and security fundamentals; the free structured coursework. |
 | [SEED Labs](https://seedsecuritylabs.org/) | — | — | — | — the university-grade lab curriculum: hundreds of hands-on exercises for every security course topic. Used by university courses teaching hands-on security; the free open labs adopted by hundreds of classes. |
 | [picoCTF Binary Exploitation Roadmap](https://picoctfsolutions.com/posts/binary-exploitation-roadmap) | — | — | — | — Structured learning path from assembly and gdb through ROP and heap exploitation. Used by aspiring pwners and CTF players; a guided binary-exploitation roadmap. |

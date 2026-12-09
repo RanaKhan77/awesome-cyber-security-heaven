@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-03",
+ "generated": "2026-12-09",
  "source": "realms/ (W191 regeneration after 16-tool trend batch + ARTEX re-point)",
- "total_entries": 1491,
+ "total_entries": 1513,
  "entries": [
   {
    "name": "PayloadsAllTheThings",
@@ -10439,6 +10439,160 @@
    "section": "The Workshop",
    "subsection": "",
    "description": "Multi-engine file and URL malware scanning service. Used by analysts and defenders; a convenient reputation and malware check. (free tier)"
+  },
+  {
+   "name": "Open Suite",
+   "url": "https://github.com/open-web-security/open-suite",
+   "section": "The Armory",
+   "subsection": "",
+   "description": "Free proxy-first web-security workspace on the trusted ZAP engine: interception, HTTP history, a site map, request toolset and an out-of-band collaborator in one desktop app. Used by pentesters who want a Burp-style workflow without a license; the open workspace built on ZAP. (AGPL-3.0, copyleft)"
+  },
+  {
+   "name": "bountyproof",
+   "url": "https://github.com/jorge-asenjo/bountyproof",
+   "section": "The Armory",
+   "subsection": "",
+   "description": "Multi-agent bug-bounty pipeline for Claude Code: platform radar (HackerOne/Intigriti/YesWeHack) with scope-diff watching, a deterministic 1,279-line scope-guard before every network command, and an evidence judge that requires a benign alternative and a discriminating artifact before drafting a report. Used by bug bounty hunters automating the lead-to-report loop; the strictest open evidence gate in a bounty agent. (MIT)"
+  },
+  {
+   "name": "AuthzDiff",
+   "url": "https://github.com/EmreKTuylek/authzdiff",
+   "section": "The Armory",
+   "subsection": "",
+   "description": "Single-file broken-access-control tester: browse as user A, then it replays every request as user B and as anonymous, compares responses structurally and reports likely IDOR/BOLA/BFLA with the reason attached. Used by bug hunters testing authorization from any browser's HAR file; measured precision 0.83 / recall 0.91 against Autorize-style rules. (MIT)"
+  },
+  {
+   "name": "OIDA",
+   "url": "https://github.com/f0rw4rd/oida",
+   "section": "The Armory",
+   "subsection": "",
+   "description": "OT/ICS protocol scanner in the NetExec mold: one CLI to scan, fuzz and assess Modbus, OPC UA, Siemens S7, DNP3, BACnet, EtherNet/IP, HL7, DICOM and more — read-only by default, writes need --confirm. Used by industrial-security teams assessing authorized OT networks; the single-binary ICS assessment tool. (AGPL-3.0, copyleft)"
+  },
+  {
+   "name": "REDLOG",
+   "url": "https://github.com/guan4tou2/REDLOG",
+   "section": "The Armory",
+   "subsection": "",
+   "description": "Tamper-evident operation logger for red teams: hash-chained SQLite recording of shell commands, mitmproxy HTTP traffic and screenshots per engagement, with pivot and anti-forensics auto-detection, scope monitoring and OpenTimestamps anchoring. Used by operators who need third-party-verifiable evidence trails; Ghostwriter-compatible event export. (MIT)"
+  },
+  {
+   "name": "Soloknuckle",
+   "url": "https://github.com/z99wE/soloknuckle",
+   "section": "The Bastion",
+   "subsection": "",
+   "description": "Local production-hygiene gate for AI-assisted development: secret scanning, a destructive-command firewall, mutation and flaky-test scoring, dependency typosquat checks and AI-authorship measurement, run from one engine across CLI, CI gates, git hooks and an MCP server the agent must call. Every check returns a machine-readable verdict the model cannot argue with; zero config, no API key, everything runs locally. Used by teams letting coding agents touch production code; enforcement, not advice. (ISC)"
+  },
+  {
+   "name": "Discover",
+   "url": "https://github.com/leebaird/discover",
+   "section": "The Cartographers",
+   "subsection": "",
+   "description": "Bash recon automation menu covering domain recon, scanning, enumeration and Metasploit payload workflows, maintained since 2013. Used by pentesters who want a menu-driven recon jumpstart on Ubuntu; the long-lived classic that keeps shipping updates. (MIT)"
+  },
+  {
+   "name": "xurlfind3r",
+   "url": "https://github.com/hueristiq/xurlfind3r",
+   "section": "The Cartographers",
+   "subsection": "",
+   "description": "Passive URL discovery across Wayback and other public archives — stdin/stdout pipeline shape, JSONL output, no target contact. Used by recon pipelines collecting known URLs before active crawling; the hueristiq passive-URL finder. (MIT)"
+  },
+  {
+   "name": "AutoAR",
+   "url": "https://github.com/h0tak88r/AutoAR",
+   "section": "The Cartographers",
+   "subsection": "",
+   "description": "Recon-to-reporting platform: subdomain enumeration, nuclei scanning, DNS-takeover checks, JS secret mining, a CVE radar with PoC-day tracking and a built-in dashboard. Used by bug bounty hunters running continuous recon with fresh-CVE alerting; the Go platform that watches nuclei templates so you don't. (MIT)"
+  },
+  {
+   "name": "twtData Trends Archive",
+   "url": "https://twtdata.com/twitter-trends/",
+   "section": "The Cartographers",
+   "subsection": "",
+   "description": "Free dated archive of X trending topics by country. Used by OSINT researchers to check what trended in a place on a given day. (free, proprietary)"
+  },
+  {
+   "name": "VirusTotal domain information",
+   "url": "https://docs.virustotal.com/",
+   "section": "The Cartographers",
+   "subsection": "",
+   "description": "VirusTotal documentation for searching domain information. Used by analysts and recon specialists; a reference for domain intelligence queries. (free tier)"
+  },
+  {
+   "name": "Blockchain Explorer",
+   "url": "https://www.Blockchain.com/explorer",
+   "section": "The Shadow Bureau",
+   "subsection": "",
+   "description": "Blockchain.com explorer for looking up Bitcoin and Ethereum addresses and transactions. Used by investigators and analysts; a free tool for tracing cryptocurrency activity. (free, proprietary)"
+  },
+  {
+   "name": "IGDataHub",
+   "url": "https://igdatahub.com/",
+   "section": "The Shadow Bureau",
+   "subsection": "",
+   "description": "Public Instagram profile lookup showing followers, engagement rate and top posts. Used by OSINT researchers to check an account's reach and activity. (free tier, proprietary, maintainer's project)"
+  },
+  {
+   "name": "PEView",
+   "url": "https://web.archive.org/web/2026/https://www.aldeid.com/wiki/PEview",
+   "section": "The Sentinel Ops",
+   "subsection": "",
+   "description": "Portable executable file viewer for inspecting PE headers and structure during malware analysis. Used by reverse engineers; a simple free static analysis viewer."
+  },
+  {
+   "name": "RecoverPy",
+   "url": "https://github.com/PabloLec/RecoverPy",
+   "section": "The Sentinel Ops",
+   "subsection": "",
+   "description": "Recovers deleted files by searching raw partitions for byte patterns, inspecting matching blocks and saving what remains — no filesystem interpretation, just the blocks that are still there. Used by DFIR technicians salvaging remnants of deleted files; the block-level content recovery tool. (GPL-3.0, copyleft)"
+  },
+  {
+   "name": "0security",
+   "url": "https://github.com/0sec-labs/0security",
+   "section": "The AI Forge",
+   "subsection": "",
+   "description": "The open-source cybersecurity harness from YC-backed 0security: an agentic scanner with built-in scope guards, verify loops and turn budgets that finds, fixes and verifies vulnerabilities, shipping as a CLI, MCP server, GitHub Action and Docker image with BYOK model support. Used by security teams running agentic find-fix-verify passes on their own code; the harness that turns any LLM provider into a supervised vulnerability engineer. (Apache-2.0)"
+  },
+  {
+   "name": "NeuroSploit",
+   "url": "https://github.com/JoasASantos/NeuroSploit",
+   "section": "The AI Forge",
+   "subsection": "",
+   "description": "Rust autonomous-pentest harness where the harness is the pentester: specialist agents run in parallel, every claim is re-sent over the wire to confirm it is real, and a second model votes before anything is reported. Used by researchers testing agentic pentesting with built-in anti-hallucination; the wire-check harness. (MIT)"
+  },
+  {
+   "name": "CyberPenda",
+   "url": "https://github.com/n1majne3/CyberPenda",
+   "section": "The AI Forge",
+   "subsection": "",
+   "description": "Self-hosted pentest-agent workbench that runs Codex, Claude Code or Pi runtimes behind project scope, approvals and a sandbox runner — ranked #3 on Tencent's TSecBench v1 agentic leaderboard. Used by red teams supervising agent pentests on their own hardware; the multi-runtime agent workbench. (MIT)"
+  },
+  {
+   "name": "WebKiller",
+   "url": "https://github.com/ultrasecurity/webkiller",
+   "section": "The AI Forge",
+   "subsection": "",
+   "description": "Desktop agentic recon-and-exploit engine with a two-phase module design: passive signal pass (subdomains, JS secrets, archives) then per-vuln confirm modules (XSS/SQLi/SSTI/SSRF/JWT/GraphQL), all behind a live-tunable request governor and an adaptive block sensor. Used by pentesters wanting signal-before-exploit confirmation; the confirm-layer architecture is its best idea. (PolyForm-NC, noncommercial)"
+  },
+  {
+   "name": "secai",
+   "url": "https://github.com/maulanawirawan/secai",
+   "section": "The AI Forge",
+   "subsection": "",
+   "description": "Evidence-first security scanner: 113 detection skills under a Rust core with an L0-L5 evidence ladder where nothing below 'deterministically verified' is reportable, plus 239 offline triage tools and CVE intel auto-sync. Used by hunters who want proof-graded findings instead of scanner noise; the evidence-ladder reference implementation. (PolyForm-NC, noncommercial)"
+  },
+  {
+   "name": "Worldwide VDP",
+   "url": "https://github.com/alfa-reza/worldwide-vdp",
+   "section": "The Free Bazaar",
+   "subsection": "",
+   "description": "Curated directory of 1,262 vulnerability-disclosure programs across 162 countries — 734 active VDPs and bug bounties with safe-harbour and submit-friction status, structured JSON as the single source of truth. Used by hunters picking disclosure targets by country and policy quality; the verification-dated VDP dataset. (CC BY-SA-4.0, dataset)"
+  },
+  {
+   "name": "The BlackHAT Roadmap",
+   "url": "https://github.com/SagarBiswas-MultiHAT/The-BlackHAT-roadmap",
+   "section": "The Academy",
+   "subsection": "",
+   "description": "Zero-to-elite offensive-security curriculum: 44,600+ lines across 8 phases from OPSEC and foundations through web, network, binary exploitation and special operations, with 200+ ATT&CK-mapped techniques and compilable C/Rust payloads. Used by aspiring operators building real systems depth before tooling; the metal-up curriculum. (MIT, CC BY-SA-4.0 docs)"
   }
  ]
 }

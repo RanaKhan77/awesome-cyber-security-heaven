@@ -1,6 +1,6 @@
 # 🔵 The Sentinel Ops
 
-> **97 tools** · [← Back to the main list](../README.md) · Data verified **2026-11-06** (re-verified monthly)
+> **98 tools** · [← Back to the main list](../README.md) · Data verified **2026-11-06** (re-verified monthly)
 
 ## Curator's notes
 
@@ -23,7 +23,7 @@ The largest realm — detection engineering, ATT&CK-aligned datasets, SIEM labs 
 | [awesome-honeypots](https://github.com/paralax/awesome-honeypots) | 10.6k | 2015 | 2026-06-01 | an awesome list of honeypot resources |
 | [YARA](https://github.com/VirusTotal/yara) | 10k | 2012 | 2026-10-27 ✅ | The pattern matching swiss knife |
 
-## Full inventory (97 tools)
+## Full inventory (98 tools)
 
 | Tool | ★ Stars | Created | Last push | License / tier |
 |---|---|---|---|---|
@@ -117,6 +117,7 @@ The largest realm — detection engineering, ATT&CK-aligned datasets, SIEM labs 
 | [OpenSearch](https://opensearch.org/) | — | — | — | — Fork of Elasticsearch and Kibana led by AWS, including OpenSearch and OpenSearch Dashboards for visualization. Used by log analysts; a truly open search and analytics stack. (Apache-2.0) |
 | [SecurityOnion](https://securityonion.net/) | — | — | — | — Functions as both a SIEM and intrusion detection system, integrating Snort, Suricata, and Wazuh for defense. Used by blue teams; a comprehensive open-source security platform. |
 | [TestDisk](https://www.cgsecurity.org/wiki/TestDisk) | — | — | — | — Disk recovery tool that restores lost partitions and repairs filesystem structures. Used by forensics and recovery technicians; a reliable free utility. |
+| [RecoverPy](https://github.com/PabloLec/RecoverPy) | 1.8k | 2021 | 2026-12-09 ✅ | Recovers deleted files by searching raw partitions for byte patterns and saving remaining blocks. (GPL-3.0, copyleft) |
 | [PhotoRec](https://www.cgsecurity.org/wiki/PhotoRec) | — | — | — | — File recovery software that carves deleted files from disks and memory cards. Used by forensics examiners and recovery specialists; a free companion to TestDisk. |
 | [Foremost](https://foremost.sourceforge.net/) | — | — | — | — File carving tool that recovers data from disk images based on file headers. Used by forensic investigators; a classic free carving utility. |
 | [Pdf-parser](https://blog.didierstevens.com/programs/pdf-tools/) | — | — | — | — Didier Stevens' PDF analysis tools for extracting and examining content from suspicious PDF files. Used by malware analysts; a trusted free PDF forensics toolkit. |
