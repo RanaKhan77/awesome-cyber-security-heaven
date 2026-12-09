@@ -1,6 +1,6 @@
 # 🗺️ The Cartographers
 
-> **144 tools** · [← Back to the main list](../README.md) · Data verified **2026-11-26**
+> **147 tools** · [← Back to the main list](../README.md) · Data verified **2026-11-26**
 
 ## Curator's notes
 
@@ -22,6 +22,9 @@ The mapping layer of offensive work — subdomain enumeration, certificate trans
 | [katana](https://github.com/projectdiscovery/katana) | 17.8k | 2021 | 2026-11-01 ✅ | A next-generation crawling and spidering framework. |
 | [ffuf](https://github.com/ffuf/ffuf) | 17k | 2018 | 2026-09-26 | Fast web fuzzer written in Go |
 | [Amass](https://github.com/owasp-amass/amass) | 15.4k | 2018 | 2026-10-25 ✅ | In-depth attack surface mapping and asset discovery |
+| [Discover](https://github.com/leebaird/discover) | 3.9k | 2013 | 2026-12-09 ✅ | Bash recon automation menu for domain recon, scanning and enumeration, maintained since 2013. (MIT) |
+| [xurlfind3r](https://github.com/hueristiq/xurlfind3r) | 739 | 2021 | 2026-12-09 ✅ | Passive URL discovery across Wayback and public archives, pipeline-shaped. (MIT) |
+| [AutoAR](https://github.com/h0tak88r/AutoAR) | 395 | 2024 | 2026-12-09 ✅ | Recon-to-reporting platform with CVE radar, nuclei template watch and DNS-takeover checks. (MIT) |
 
 ## Full inventory (147 tools)
 

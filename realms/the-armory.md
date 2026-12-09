@@ -1,6 +1,6 @@
 # ⚔️ The Armory
 
-> **275 tools** · [← Back to the main list](../README.md) · Data verified **2026-12-03** (W191 +1: Brutus)
+> **278 tools** · [← Back to the main list](../README.md) · Data verified **2026-12-03** (W191 +1: Brutus)
 
 <p align="center">
   <a href="https://github.com/RanaKhan77/Website-Vulnerability-Scanner" target="_blank" rel="noopener">
@@ -31,7 +31,7 @@ The workhorse realm — what you load onto a VPS before a bug-bounty session. In
 | [MobSF](https://github.com/MobSF/Mobile-Security-Framework-MobSF) | 22.1k | 2015 | 2026-11-01 ✅ | Mobile Security Framework (MobSF) is an automated, all-in-one mobile application (Android/iOS/Windows) pen-tes… |
 | [RustScan](https://github.com/bee-san/RustScan) | 20.7k | 2020 | 2026-10-20 ✅ | 🤖 The Modern Port Scanner 🤖 |
 
-## Full inventory (275 tools)
+## Full inventory (278 tools)
 
 | Tool | ★ Stars | Created | Last push | License / tier |
 |---|---|---|---|---|
@@ -180,6 +180,7 @@ The workhorse realm — what you load onto a VPS before a bug-bounty session. In
 | [DarkWidow](https://github.com/reveng007/DarkWidow) | 817 | 2023 | 2026-01-26 ✅ | — Advanced malware payload framework using indirect dynamic syscalls, SSN sorting via modified TartarusGate, and APC-based remote process injection. Used by red teamers and malware researchers; a sophisticated evasion-focused offensive toolkit. (MIT) |
 | [JTAGenum](https://github.com/cyphunk/JTAGenum) | 806 | 2010 | 2023-10-30 ⏳ | — Arduino-compatible JTAG pin scanning tool that enumerates instruction registers and discovers undocumented instructions. Used by hardware hackers; a handy open-source enumerator. (GPL-3.0) |
 | [OpenTRAP](https://github.com/opentrap/opentrap) | 703 | 2026 | 2026-11-08 ✅ | — Free open-source Burp Suite alternative: an intercepting proxy with Repeater, Intruder, a Collaborator-style OAST server and the built-in OWASP ZAP scanner in one desktop suite. Used by web pentesters who want a full proxy workbench without a license; the open alternative built on the ZAP engine.. (AGPL-3.0) |
+| [Open Suite](https://github.com/open-web-security/open-suite) | 2.4k | 2026 | 2026-12-09 ✅ | Free proxy-first web-security workspace on the ZAP engine: interception, HTTP history, site map and OOB collaborator in one desktop app. (AGPL-3.0, copyleft) |
 | [Katana Framework](https://github.com/PowerScript/KatanaFramework) | 715 | 2015 | 2021-04-05 ⏳ | — Post-exploitation and reporting utility framework for penetration testing. Used by pentesters; a tool for managing exploitation activity and output. |
 | [uxss-db](https://github.com/Metnew/uxss-db) | 707 | 2017 | 2021-01-23 ⏳ | — Collection of UXSS CVEs with proof-of-concept code. Used by browser security researchers; a focused universal XSS PoC database. (MIT) |
 | [5G Houl](https://github.com/asset-group/5ghoul-5g-nr-attacks) | 703 | 2023 | 2026-03-11 ✅ | — Fuzzing tool that discovers vulnerabilities in 5G NR implementations, misleading UEs into connecting to malicious base stations. Used by telecom security researchers; a notable 5G NR fuzzer. (GPL-2.0) |
@@ -195,6 +196,7 @@ The workhorse realm — what you load onto a VPS before a bug-bounty session. In
 | [UnlockECU](https://github.com/jglim/UnlockECU) | 461 | 2020 | 2026-06-04 ✅ | — Open-source ECU seed-key unlocking tool that bypasses security access mechanisms for diagnostic work. Used by automotive researchers; a practical unlock utility. (MIT) |
 | [nano](https://github.com/s0md3v/nano) | 448 | 2018 | 2020-02-18 ⏳ | — Family of code-golfed PHP shells designed to be tiny and evasive. Used by red teamers; a minimal webshell collection for constrained payloads. |
 | [authz0](https://github.com/hahwul/authz0) | 429 | 2022 | 2026-10-14 ✅ | — CLI broken-access-control tester that replays the same URL set under multiple roles' credentials from a YAML template and flags unauthorized responses. Used by pentesters proving BOLA/authz gaps in minutes instead of hours; role-pair replay made repeatable. (MIT) |
+| [AuthzDiff](https://github.com/EmreKTuylek/authzdiff) | 0 | 2026 | 2026-12-09 ✅ | Single-file IDOR/BOLA/BFLA tester that replays HAR traffic as user B and anonymous with measured precision. (MIT) |
 | [Webshell-Sniper](https://github.com/WangYihang/Webshell-Sniper) | 427 | 2017 | 2026-10-26 ✅ | — Terminal tool to manage a compromised website via webshell interaction. Used by penetration testers; a post-exploitation webshell management utility. (GPL-3.0) |
 | [SigPloit](https://github.com/SigPloiter/SigPloit) | 406 | 2017 | 2019-12-17 ⏳ | — Telecom signaling exploitation framework covering SS7, GTP, Diameter and SIP protocols for testing mobile operator interconnects. Used by telecom security researchers; a multi-protocol signaling testbed. (MIT) |
 | [ScareCrow](https://github.com/Tylous/ScareCrow) | 386 | 2023 | 2023-07-20 ⏳ | — Payload toolkit using suspended processes and direct syscalls for EDR evasion, generating loaders that execute payloads without touching disk. Used by red teamers; a popular loader generator for evasion testing. |
@@ -226,6 +228,7 @@ The workhorse realm — what you load onto a VPS before a bug-bounty session. In
 | [Hakscan](https://github.com/slayzbsss/Hakscan) | 19 | 2026 | 2026-10-31 ✅ | — Fast, self-contained vulnerability scanner shipped as a single Go binary — covers web apps, APKs and binaries, extensible with JSON and nuclei YAML templates. Used by bug bounty hunters wanting one-binary scanning across target types; the portable free scanner for quick triage.. (MIT) |
 | [Sniper](https://github.com/sm1ee/Sniper) | 14 | 2026 | 2026-11-11 ✅ | — fast Rust-native intercepting proxy with passive scanning and AI agent support. Used by web testers wanting a lightweight daily proxy; the Rust alternative for intercepting work. (MIT) |
 | [IndustrialXPL-Forge (IXF)](https://github.com/mrhenrike/IndustrialXPL-Forge) | 14 | 2026 | 2026-10-22 ✅ | — Large Python-first OT/ICS/SCADA security assessment and exploitation framework with hundreds of modules spanning dozens of vendors. Used by industrial penetration testers; one of the broadest open exploitation collections for OT. (BSD-3-Clause) |
+| [OIDA](https://github.com/f0rw4rd/oida) | 51 | 2026 | 2026-12-09 ✅ | Single-binary OT/ICS protocol scanner (Modbus, OPC UA, S7, DNP3, BACnet, HL7, DICOM), read-only by default. (AGPL-3.0, copyleft) |
 | [ONUS](https://github.com/maverickaayush/ONUS) | 12 | 2026 | 2026-08-30 ✅ | — Web vulnerability assessment platform orchestrating multiple scanners with deterministic CVSS v3.1 scoring and AI-assisted reporting. Used by security teams and pentesters; a consolidated assessment workflow. (MIT) |
 | [pentool](https://github.com/DrXOps/pentool) | 10 | 2026 | 2026-11-06 ✅ | — console-based Burp alternative with crawler, scanner and CI/CD mode. Used by terminal-first pentesters; the TUI web-testing workbench. (AGPL-3.0, copyleft) |
 | [WAVSS](https://github.com/Ammar-1993/wavss) | 10 | 2025 | 2026-10-22 ✅ | — audit-first web vulnerability scanner for common flaws like SQLi and XSS, with domain-ownership verification, DoS-avoidant pacing and PDF reports with remediation guidance. Used by auditors scanning client sites safely under strict rules of engagement; the audit-focused alternative to exploit-heavy scanners. (no license yet — verify before reuse) |

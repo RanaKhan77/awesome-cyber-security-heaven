@@ -1,6 +1,6 @@
 # 🆓 The Free Bazaar
 
-> **55 tools** · [← Back to the main list](../README.md) · Data verified **2026-11-14**
+> **56 tools** · [← Back to the main list](../README.md) · Data verified **2026-11-14**
 
 ## Curator's notes
 
@@ -23,7 +23,7 @@ Free-tier services and keyless data — the APIs and feeds you can call today wi
 | [EVTX-ATTACK-SAMPLES](https://github.com/sbousseaden/EVTX-ATTACK-SAMPLES) | 2.6k | 2019 | 2023-01-24 ⏳ | Windows Events Attack Samples |
 | [Destroylist](https://github.com/phishdestroy/destroylist) | 2.1k | 2025 | 2026-11-01 ✅ | Real-time phishing & scam domain blocklist - 205k+ curated threats, 1M+ community, free API, multiple formats |
 
-## Full inventory (55 tools)
+## Full inventory (56 tools)
 
 | Tool | ★ Stars | Created | Last push | License / tier |
 |---|---|---|---|---|
@@ -33,6 +33,7 @@ Free-tier services and keyless data — the APIs and feeds you can call today wi
 | [Penetration_Testing_POC](https://github.com/Mr-xn/Penetration_Testing_POC) | 7.6k | 2019 | 2026-11-14 ✅ | — long-running Chinese-language PoC archive: ~530 CVEs and ~1,800 linked GitHub PoCs across IoT, web apps, privilege escalation and PC software, auto-updated every six hours by an LLM-triaged GitHub Actions pipeline since 2019. Used by researchers and triage pipelines hunting public PoCs by CVE; the Chinese-source PoC index Western lists miss. (Apache-2.0) |
 | [Awesome Web Hacking](https://github.com/infoslack/awesome-web-hacking) | 7.4k | 2015 | 2026-10-29 ✅ | — curated web-security research: talks, papers and tooling. Used by web hunters collecting methodology resources. (MIT, curated list) |
 | [bounty-targets-data](https://github.com/arkadiyt/bounty-targets-data) | 4k | 2017 | 2026-11-14 ✅ | — hourly-updated data dumps of public bug bounty and VDP scopes from HackerOne, Bugcrowd, Intigriti and more, in machine-readable JSON. Used by bug hunters and recon pipelines tracking in-scope targets and scope changes automatically; the dataset most bounty automation is built on. (MIT, dataset) |
+| [Worldwide VDP](https://github.com/alfa-reza/worldwide-vdp) | 61 | 2026 | 2026-12-09 ✅ | Directory of 1,262 VDPs across 162 countries with safe-harbour and friction status, JSON source of truth. (CC BY-SA-4.0, dataset) |
 | [EVTX-ATTACK-SAMPLES](https://github.com/sbousseaden/EVTX-ATTACK-SAMPLES) | 2.6k | 2019 | 2023-01-24 ⏳ | — a large collection of real Windows event logs capturing ATT&CK techniques — test detections without a lab; frozen dataset by design. Used by detection engineers replaying attack artifacts in Windows event logs; the free sample corpus for rule testing. (GPL-3.0) |
 | [Destroylist](https://github.com/phishdestroy/destroylist) | 2k | 2025 | 2026-11-12 ✅ | — real-time phishing, scam and crypto-drainer domain blocklist: 205k+ manually curated plus 1M+ community-aggregated domains, DNS-verified and shipped as keyless hosts/AdGuard/RPZ/JSON feeds for any DNS firewall. Used by defenders blocking live phishing infrastructure at Pi-hole/AdGuard scale; the community blocklist for next-gen DNS filtering. (MIT) |
 | [Security Datasets](https://github.com/OTRF/Security-Datasets) | 1.8k | 2018 | 2024-03-20 ⏳ | — OTRF's library of pre-recorded adversary-emulation event logs (Mordor's successor home) for detection testing; frozen library by design. Used by detection engineers testing content against realistic telemetry; the free datasets for purple-team validation. |
