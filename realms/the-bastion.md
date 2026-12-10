@@ -1,6 +1,6 @@
 # 🛡️ The Bastion
 
-> **68 tools** · [← Back to the main list](../README.md) · Data verified **2026-11-06** (re-verified monthly)
+> **69 tools** · [← Back to the main list](../README.md) · Data verified **2026-11-06** (re-verified monthly)
 
 ## Curator's notes
 
@@ -26,7 +26,7 @@ The mirror image of the Armory: what you install so you never get popped. Kernel
 | [OpenSnitch](https://github.com/evilsocket/opensnitch) | 14.2k | 2017 | 2026-07-26 | OpenSnitch is a GNU/Linux interactive application firewall inspired by Little Snitch. |
 | [OpenNHP](https://github.com/OpenNHP/opennhp) | 13.9k | 2014 | 2026-10-22 ✅ | A lightweight, cryptography-powered, open-source toolkit built to enforce Zero Trust security for infrastructure, applications, and data in the AI-driven world. |
 
-## Full inventory (68 tools)
+## Full inventory (69 tools)
 
 | Tool | ★ Stars | Created | Last push | License / tier |
 |---|---|---|---|---|
@@ -57,6 +57,7 @@ The mirror image of the Armory: what you install so you never get popped. Kernel
 | [checksec.sh](https://github.com/slimm609/checksec.sh) | 2.4k | 2014 | 2026-10-28 ✅ | — one-shot binary hardening audit: NX, canaries, PIE, RELRO and fortify flags in a single run. Used by exploit developers and binary auditors checking hardening mitigations; the standard free one-liner for this job. (BSD-3-Clause) |
 | [Neo23x0 auditd config](https://github.com/Neo23x0/auditd) | 2k | 2018 | 2026-05-04 | — Florian Roth's hardened auditd rule set: the Linux logging baseline used across incident-response teams. Used by blue teams hardening Linux audit collection; the widely-forked open auditd baseline behind many SOC deployments. (Apache-2.0) |
 | [open-appsec](https://github.com/openappsec/openappsec) | 1.7k | 2022 | 2026-09-06 | — ML-driven prevention engine that stops OWASP Top 10 and zero-day web attacks without signatures. Used by security teams deploying machine-learning WAF protection; an open-source alternative to commercial ML-based WAF products. |
+| [PingWAF](https://github.com/shuaiZend/PingWAF) | 81 | 2026 | 2026-12-10 ✅ | — Rust WAF engine: 274-needle Aho-Corasick matching, libinjection-style gates, anomaly scoring, adaptive PoW+HMAC bot-defense challenge, blazehttp benchmark harness. (Apache-2.0) |
 | [SELinux](https://github.com/SELinuxProject/selinux) | 1.7k | 2014 | 2026-10-30 ✅ | — mandatory access control for Linux: policy-based confinement that survives a compromised application. Used by hardened enterprise Linux deployments; the mandatory access control standard in RHEL-family distributions. (GPL-2.0) |
 | [UUSEC WAF](https://github.com/Safe3/uusec-waf/) | 1.7k | 2022 | 2026-11-04 ✅ | — Open-source web application firewall and API security gateway from UUCORP. Used by defenders and sysadmins; a free WAF option for protecting web services. (BSD-2-Clause) |
 | [shellfirm](https://github.com/kaplanelad/shellfirm) | 951 | 2021 | 2026-10-29 ✅ | — a pre-execution guard for your shell: challenges dangerous commands (rm -rf, kubectl delete) before they run. Used by engineers protecting themselves from dangerous commands; a lightweight open guardrail before your shell executes rm -rf. (Apache-2.0) |

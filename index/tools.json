@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-09",
+ "generated": "2026-12-10",
  "source": "realms/ (W191 regeneration after 16-tool trend batch + ARTEX re-point)",
- "total_entries": 1513,
+ "total_entries": 1515,
  "entries": [
   {
    "name": "PayloadsAllTheThings",
@@ -10593,6 +10593,20 @@
    "section": "The Academy",
    "subsection": "",
    "description": "Zero-to-elite offensive-security curriculum: 44,600+ lines across 8 phases from OPSEC and foundations through web, network, binary exploitation and special operations, with 200+ ATT&CK-mapped techniques and compilable C/Rust payloads. Used by aspiring operators building real systems depth before tooling; the metal-up curriculum. (MIT, CC BY-SA-4.0 docs)"
+  },
+  {
+   "name": "PingWAF",
+   "url": "https://github.com/shuaiZend/PingWAF",
+   "section": "The Bastion",
+   "subsection": "",
+   "description": "Rust WAF engine with 274-needle Aho-Corasick signature matching, libinjection-style tautology gates, anomaly scoring and an adaptive proof-of-work + HMAC bot-defense challenge, plus a built-in blazehttp benchmark harness for measuring what it blocks. Used by defenders self-hosting a fast WAF with adaptive bot-defense, and by offensive teams who need a locally benchmarked hard target for WAF-bypass regression; the Rust WAF that ships its own report card. (Apache-2.0)"
+  },
+  {
+   "name": "OWASP-Hunting",
+   "url": "https://github.com/OWASP/OWASP-Hunting",
+   "section": "The Academy",
+   "subsection": "",
+   "description": "OWASP's curated bug-bounty and pentest hunting methodology: 65+ vulnerability categories with 85 ready payload files covering XSS, SQLi, SSRF, deserialization, prompt injection and MCP/LLM agent attacks, each mapped to affected products and countermeasures. Used by bug bounty hunters structuring their coverage category-by-category; the OWASP methodology that doubles as a payload seed corpus. (MIT)"
   }
  ]
 }

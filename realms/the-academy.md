@@ -1,6 +1,6 @@
 # 🎓 The Academy
 
-> **264 tools** · [← Back to the main list](../README.md) · Data verified **2026-11-06** (re-verified monthly)
+> **265 tools** · [← Back to the main list](../README.md) · Data verified **2026-11-06** (re-verified monthly)
 
 ## Curator's notes
 
@@ -23,7 +23,7 @@ Structured learning: curricula, roadmaps and free course catalogs. We favor main
 | [Android Security Awesome](https://github.com/ashishb/android-security-awesome) | 9.8k | 2014 | 2026-10-31 ✅ | A collection of android security related resources |
 | [LOLBAS](https://github.com/LOLBAS-Project/LOLBAS) | 8.9k | 2018 | 2026-09-26 | Living Off The Land Binaries And Scripts - (LOLBins and LOLScripts) |
 
-## Full inventory (264 tools)
+## Full inventory (265 tools)
 
 | Tool | ★ Stars | Created | Last push | License / tier |
 |---|---|---|---|---|
@@ -68,6 +68,7 @@ Structured learning: curricula, roadmaps and free course catalogs. We favor main
 | [OWASP API Security Project](https://owasp.org/projects/api-security-project) | — | — | — | — the API Top 10 and testing methodology: the standard reference for assessing API authentication, authorization and abuse cases. Used by API auditors mapping coverage against the canonical API risk list; the free OWASP guide every API assessment references. (CC BY-SA) |
 | [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/) | — | — | — | — concise, developer-friendly defensive guidance per topic; the fix side of every finding. Used by developers building defenses correctly; the free OWASP guidance engineers link in code reviews. |
 | [OWASP WSTG](https://owasp.org/www-project-web-security-testing-guide/) | — | — | — | — the Web Security Testing Guide — the methodology standard for thorough assessments. Used by auditors and pentesters as the canonical assessment methodology; the free OWASP guide commercial audits map to. |
+| [OWASP-Hunting](https://github.com/OWASP/OWASP-Hunting) | 71 | 2026 | 2026-12-10 ✅ | — OWASP's curated hunting methodology: 65+ categories and 85 payload files covering injection, deserialization, prompt-injection and MCP/LLM agent attacks with product mappings. (MIT) |
 | [PortSwigger Web Security Academy](https://portswigger.net/web-security) | — | — | — | — free, best-in-class web-hacking labs from the Burp Suite team; the standard web-security curriculum. Used by aspiring bug bounty hunters and web pentesters; the free training platform from the Burp Suite makers that rivals paid courses. |
 | [Professor Messer](https://www.professormesser.com) | — | — | — | — free complete video courses for Security+, Network+ and CySA+; the default free cert-prep resource. Used by certification students as the default free alternative to paid bootcamps. |
 | [pwn.college](https://pwn.college) | — | — | — | — ASU's free hands-on curriculum from Linux basics to kernel exploitation, with dojo challenges. Used by students mastering binary exploitation; Arizona State's free curriculum from basics to kernel pwn. |
