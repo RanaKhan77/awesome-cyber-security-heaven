@@ -9,9 +9,9 @@
 </p>
 
 > A hand-curated, license-aware map of the best free cybersecurity tools — from pentesting and bug bounty to OSINT, threat intel, DFIR, DevSecOps and AI/LLM security. Free, open-source and free-tier entries all earn their place. 🌟
-> **2026 edition** — 1533 tools, 14 realms, every entry link-verified 2026-11-17 (additions 2026-11-12, 2026-11-14, 2026-11-23, 2026-11-25, 2026-11-26, 2026-11-30, 2026-12-03). 📅
+> **2026 edition** — 1535 tools, 14 realms, every entry link-verified 2026-11-17 (additions 2026-11-12, 2026-11-14, 2026-11-23, 2026-11-25, 2026-11-26, 2026-11-30, 2026-12-03, 2026-12-09, 2026-12-10). 📅
 
-🧭 **1533 curated tools** · 🏰 **14 themed realms** · 🗓️ **2026 edition** · 🆓 **free, open-source & free-tier** · 🔬 **license-verified** · 🔄 **actively maintained** · 🧊 **dormant classics → Legacy Vault** · 💯 **no paywalls, no SaaS wrappers**
+🧭 **1535 curated tools** · 🏰 **14 themed realms** · 🗓️ **2026 edition** · 🆓 **free, open-source & free-tier** · 🔬 **license-verified** · 🔄 **actively maintained** · 🧊 **dormant classics → Legacy Vault** · 💯 **no paywalls, no SaaS wrappers**
 
 **Legend** — ⚖️ `(GPL-…)` / `(AGPL-…)` = copyleft license · 🎁 `(free tier)` / `(freemium)` = free tier of a
 commercial service · 🔒 `(free, proprietary)` = freeware, not open source · 🏠 `(maintainer's project)` =
@@ -402,6 +402,7 @@ Intro: Lock it down before they get in — auditing, hardening and host/network 
 - [OPNsense](https://github.com/opnsense/core) - Open-source firewall/router distro with IDS, VPN and reporting — a pfSense successor built on HardenedBSD. Used by network administrators as a full open-source firewall/router; the business-ready free alternative to commercial UTM appliances. (BSD-2)
 - [BunkerWeb](https://github.com/bunkerity/bunkerweb) - Next-gen open WAF built on nginx: HTTPS, bot mitigation and network protections on by default. Used by web admins wanting a next-gen open-source WAF in front of their sites; the self-hosted alternative to Cloudflare's managed WAF. (AGPL-3.0)
 - [open-appsec](https://github.com/openappsec/openappsec) - ML-driven prevention engine that stops OWASP Top 10 and zero-day web attacks without signatures. Used by security teams deploying machine-learning WAF protection; an open-source alternative to commercial ML-based WAF products.
+- [PingWAF](https://github.com/shuaiZend/PingWAF) - Rust WAF engine with 274-needle Aho-Corasick signature matching, libinjection-style tautology gates, anomaly scoring and an adaptive proof-of-work + HMAC bot-defense challenge, plus a built-in blazehttp benchmark harness for measuring what it blocks. Used by defenders self-hosting a fast WAF with adaptive bot-defense, and by offensive teams who need a locally benchmarked hard target for WAF-bypass regression; the Rust WAF that ships its own report card. (Apache-2.0)
 - [OpenRASP](https://github.com/baidu/openrasp) - Runtime application self-protection: instrument the app itself so attacks get blocked from the inside. Used by AppSec teams adding runtime self-protection to apps; the open-source alternative to commercial RASP vendors.
 
 - [OpenVPN](https://github.com/OpenVPN/openvpn) - The industry-standard open-source VPN daemon for site-to-site and remote-access tunnels. Used by IT teams everywhere; the open-source alternative to commercial VPN gateways. (GPL-2.0 core, component exceptions)
@@ -1188,6 +1189,7 @@ Intro: Learn the craft — free academies, knowledge bases, walkthroughs and car
 - [GTFOBins](https://github.com/GTFOBins/GTFOBins.github.io) - The living Linux binary-abuse matrix; the privilege-escalation bible. Used by pentesters finding Unix binary-abuse paths for privesc; the standard free lookup red teams quote. (GPL-3.0)
 - [LOLBAS](https://github.com/LOLBAS-Project/LOLBAS) - The Windows counterpart to GTFOBins: living-off-the-land binaries and scripts. Used by red teamers planning fileless attacks and defenders writing detections for them. (GPL-3.0)
 - [OWASP WSTG](https://owasp.org/www-project-web-security-testing-guide/) - The Web Security Testing Guide — the methodology standard for thorough assessments. Used by auditors and pentesters as the canonical assessment methodology; the free OWASP guide commercial audits map to.
+- [OWASP-Hunting](https://github.com/OWASP/OWASP-Hunting) - OWASP's curated bug-bounty and pentest hunting methodology: 65+ vulnerability categories with 85 ready payload files covering XSS, SQLi, SSRF, deserialization, prompt injection and MCP/LLM agent attacks, each mapped to affected products and countermeasures. Used by bug bounty hunters structuring their coverage category-by-category; the OWASP methodology that doubles as a payload seed corpus. (MIT)
 - [OWASP API Security Project](https://owasp.org/projects/api-security-project) - The API Top 10 and testing methodology: the standard reference for assessing API authentication, authorization and abuse cases. Used by API auditors mapping coverage against the canonical API risk list; the free OWASP guide every API assessment references. (CC BY-SA)
 - [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/) - Concise, developer-friendly defensive guidance per topic; the fix side of every finding. Used by developers building defenses correctly; the free OWASP guidance engineers link in code reviews.
 - [Professor Messer](https://www.professormesser.com) - Free complete video courses for Security+, Network+ and CySA+; the default free cert-prep resource. Used by certification students as the default free alternative to paid bootcamps.
