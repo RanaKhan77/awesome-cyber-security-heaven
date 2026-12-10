@@ -699,6 +699,7 @@ Intro: Public data, lawful purpose — OSINT frameworks, people-search, breach l
 
 ### 🌐 Website Monitoring & Analysis
 
+- [FORED.ID Audit & x402 DevSecOps](https://fored.id/audit) — Free 10-second live TLS, HSTS/CSP security headers, speed & SEO scanner plus 366 pay-per-call Base USDC (`x402` v2) & Streamable HTTP MCP ([x402.fored.id](https://x402.fored.id/)) DevSecOps APIs.
 - [web-check](https://github.com/lissy93/web-check) - All-in-one website OSINT dashboard — DNS, headers, tech, ports, TLS, whois and more — self-hostable in one Docker pull. Used by bug hunters and defenders getting a full technical profile of any site in one page; the free all-in-one site analyzer.
 - [changedetection.io](https://github.com/dgtlmoon/changedetection.io) - Self-hosted website change monitoring with selectors, visual diffs and dozens of notification targets. Used by investigators and ops teams monitoring pages for changes; the open-source alternative to commercial change-monitoring SaaS.
 
