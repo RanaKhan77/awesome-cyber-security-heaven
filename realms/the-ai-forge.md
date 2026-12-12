@@ -1,6 +1,6 @@
 # 🧠 The AI Forge
 
-> **56 tools** · [← Back to the main list](../README.md) · Data verified **2026-12-03** (W191 +10: trend-batch) (re-verified monthly)
+> **57 tools** · [← Back to the main list](../README.md) · Data verified **2026-12-12** (W212 +1: trend-batch) (re-verified monthly)
 
 ## Curator's notes
 
@@ -23,7 +23,7 @@ The AI-labour realm — security tools that put an LLM to work: red-team agents,
 | [PentestGPT](https://github.com/GreyDGL/PentestGPT) | 16.2k | 2023 | 2026-07-14 | Automated Penetration Testing Agentic Framework Powered by Large Language Models |
 | [garak](https://github.com/NVIDIA/garak) | 9.8k | 2023 | 2026-10-27 ✅ | the LLM vulnerability scanner |
 
-## Full inventory (56 tools)
+## Full inventory (57 tools)
 
 | Tool | ★ Stars | Created | Last push | License / tier |
 |---|---|---|---|---|
@@ -42,6 +42,7 @@ The AI-labour realm — security tools that put an LLM to work: red-team agents,
 | [redcell](https://github.com/martian56/redcell) | 505 | 2026 | 2026-12-02 ✅ | — multi-agent LLM red-team platform: an orchestrator plans the engagement and executor agents run real tools in a Kali container while you steer from an operator console; findings come out verified or dismissed with duplicate merging, and reports read like a person wrote them. Used by security teams running supervised agentic pentests; the operator-console red-team platform with LiteLLM model freedom. (MIT) |
 | [NeuroSploit](https://github.com/JoasASantos/NeuroSploit) | 1.6k | 2025 | 2026-12-09 ✅ | Rust autonomous-pentest harness with wire-check re-verification and cross-model voting. (MIT) |
 | [CyberPenda](https://github.com/n1majne3/CyberPenda) | 57 | 2026 | 2026-12-09 ✅ | Self-hosted pentest-agent workbench (Codex/Claude Code/Pi runtimes), TSecBench v1 #3. (MIT) |
+| [baco-scanner](https://github.com/CodeAtCode/baco-scanner) | 3 | 2026 | 2026-12-12 ✅ | — CLI security scanner combining static analysis with LLM-powered discovery and ticket-system cross-referencing: a Rust-core scanner for hunters who want an AI-assisted second pass over targets before filing. (GPL-3.0) |
 | [CyberStrike](https://github.com/CyberStrikeus/CyberStrike) | 3.6k | 2026 | 2026-11-13 ✅ | — open-source AI pentest agent running complete engagements from the terminal: WSTG-mapped sub-agents, traffic-analyzing browser, 7,600-document methodology library and 3-gate finding confirmation; 150+ LLM providers, local Ollama included. Used by offensive teams delegating scoped engagements to supervised agents; the open-core agentic pentest harness. (AGPL-3.0, copyleft) |
 | [deepteam](https://github.com/confident-ai/deepteam) | 3.1k | 2025 | 2026-10-23 ✅ | — red-teaming library for LLMs: simulated attacks with vulnerability scoring and reporting. Used by AI teams running red-teaming simulations on their LLMs; the open-source library for adversarial testing. (Apache-2.0) |
 | [Mantis](https://github.com/google/mantis) | 2.7k | 2026 | 2026-10-30 ✅ | — Google's ADK-based toolkit that lets AI coding agents autonomously find, reproduce and patch vulnerabilities in source code — LLM-driven SAST with a severity-calibration rubric and anti-hallucination triage. Used by security engineers researching agentic vuln discovery; the flagship example of agent-driven security code review (needs paid LLM APIs). (Apache-2.0) |

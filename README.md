@@ -9,7 +9,7 @@
 </p>
 
 > A hand-curated, license-aware map of the best free cybersecurity tools — from pentesting and bug bounty to OSINT, threat intel, DFIR, DevSecOps and AI/LLM security. Free, open-source and free-tier entries all earn their place. 🌟
-> **2026 edition** — 1535 tools, 14 realms, every entry link-verified 2026-11-17 (additions 2026-11-12, 2026-11-14, 2026-11-23, 2026-11-25, 2026-11-26, 2026-11-30, 2026-12-03, 2026-12-09, 2026-12-10). 📅
+> **2026 edition** — 1538 tools, 14 realms, every entry link-verified 2026-11-17 (additions 2026-11-12, 2026-11-14, 2026-11-23, 2026-11-25, 2026-11-26, 2026-11-30, 2026-12-03, 2026-12-09, 2026-12-10), 2026-12-12. 📅
 
 🧭 **1535 curated tools** · 🏰 **14 themed realms** · 🗓️ **2026 edition** · 🆓 **free, open-source & free-tier** · 🔬 **license-verified** · 🔄 **actively maintained** · 🧊 **dormant classics → Legacy Vault** · 💯 **no paywalls, no SaaS wrappers**
 
@@ -108,7 +108,7 @@ tier) plus activity badges. Every figure pulled from the live GitHub API (census
 | ![PDF](https://img.shields.io/badge/-PDF_dossier-red?logo=adobeacrobatreader\&logoColor=white) 🐳 [The Foundry](pdfs/awesome-cyber-security-heaven-foundry-devsecops-cloud-container-security-tools.pdf)              | DevSecOps · cloud · container security       |     4 |
 | ![PDF](https://img.shields.io/badge/-PDF_dossier-red?logo=adobeacrobatreader\&logoColor=white) 🔵 [The Sentinel Ops](pdfs/awesome-cyber-security-heaven-sentinel-ops-blue-team-soc-dfir-tools.pdf)                    | blue team · SOC · DFIR                       |     6 |
 | ![PDF](https://img.shields.io/badge/-PDF_dossier-red?logo=adobeacrobatreader\&logoColor=white) 🤖 [The Oracle's Domain](pdfs/awesome-cyber-security-heaven-oracles-ai-security-llm-security-tools.pdf)                | AI security · LLM security                   |     3 |
-| ![PDF](https://img.shields.io/badge/-PDF_dossier-red?logo=adobeacrobatreader\&logoColor=white) 🧠 [The AI Forge](pdfs/awesome-cyber-security-heaven-ai-forge-ai-dependent-security-tools.pdf)                         | AI-dependent security tools                  |     4 |
+| ![PDF](https://img.shields.io/badge/-PDF_dossier-red?logo=adobeacrobatreader\&logoColor=white) 🧠 [The AI Forge](pdfs/awesome-cyber-security-heaven-ai-forge-ai-dependent-security-tools.pdf)                         | AI-dependent security tools                  |     5 |
 | ![PDF](https://img.shields.io/badge/-PDF_dossier-red?logo=adobeacrobatreader\&logoColor=white) 🆓 [The Free Bazaar](pdfs/awesome-cyber-security-heaven-free-bazaar-free-cybersecurity-apis-feeds-data.pdf)            | free cybersecurity APIs · feeds · data       |     4 |
 | ![PDF](https://img.shields.io/badge/-PDF_dossier-red?logo=adobeacrobatreader\&logoColor=white) 🎓 [The Academy](pdfs/awesome-cyber-security-heaven-academy-cybersecurity-learning-resources-career-paths.pdf)         | learning resources · career paths            |     13 |
 | ![PDF](https://img.shields.io/badge/-PDF_dossier-red?logo=adobeacrobatreader\&logoColor=white) 🎯 [The Proving Grounds](pdfs/awesome-cyber-security-heaven-proving-grounds-ctf-practice-labs-hacking-training.pdf)    | CTF practice · labs · hacking training       |     6 |
@@ -517,6 +517,7 @@ Intro: Map the terrain before you move — subdomain, content and OSINT discover
 
 - [Amass](https://github.com/owasp-amass/amass) - Deep attack-surface mapping: DNS enumeration, scraping, archives, APIs and permutations in one OWASP project. Used by recon teams and bug bounty hunters for deep subdomain enumeration; the OWASP project that anchors most serious attack-surface pipelines.
 - [Discover](https://github.com/leebaird/discover) - Bash recon automation menu covering domain recon, scanning, enumeration and Metasploit payload workflows, maintained since 2013. Used by pentesters who want a menu-driven recon jumpstart on Ubuntu; the long-lived classic that keeps shipping updates. (MIT)
+- [google-dorks](https://github.com/Proviesec/google-dorks) - Curated Google dorks for web security and bug bounty: thousands of ready queries for exposed panels, files and sensitive paths. Used by hunters scaffolding dork sweeps without writing queries from scratch; the classic dork cheat-sheet kept current. (CC-BY-4.0)
 - [xurlfind3r](https://github.com/hueristiq/xurlfind3r) - Passive URL discovery across Wayback and other public archives — stdin/stdout pipeline shape, JSONL output, no target contact. Used by recon pipelines collecting known URLs before active crawling; the hueristiq passive-URL finder. (MIT)
 - [AutoAR](https://github.com/h0tak88r/AutoAR) - Recon-to-reporting platform: subdomain enumeration, nuclei scanning, DNS-takeover checks, JS secret mining, a CVE radar with PoC-day tracking and a built-in dashboard. Used by bug bounty hunters running continuous recon with fresh-CVE alerting; the Go platform that watches nuclei templates so you don't. (MIT)
 - [subfinder](https://github.com/projectdiscovery/subfinder) - Fast, passive subdomain discovery from dozens of sources; the standard first command of any engagement. Used by bug bounty hunters for fast passive subdomain discovery; the ProjectDiscovery staple of recon automation.
@@ -666,6 +667,7 @@ Intro: Public data, lawful purpose — OSINT frameworks, people-search, breach l
 
 ### 🧭 Frameworks & Crawlers
 
+- [n1xYosint](https://github.com/n11xY/n1xYosint) - Async, plugin-based OSINT recon for usernames, emails, phones, names and domains — 260+ sources with evidence-linked accounts and confidence scores. Used by investigators running multi-source identity sweeps; the pluggable tracker that keeps every hit tied to its evidence. (GPL-3.0)
 - [sn0int](https://github.com/kpcyrd/sn0int) - Semi-automatic OSINT framework with scriptable modules, its own package ecosystem and a database that remembers everything you've collected. Used by OSINT investigators scripting structured intel gathering; the semi-automatic OSINT framework for serious cases. (GPL-3.0)
 - [Photon](https://github.com/s0md3v/Photon) - Fast OSINT crawler that rips a target apart for emails, social profiles, intel files and metadata, with exportable reports. Used by OSINT researchers crawling targets for emails, socials and intel; the fast open crawler for investigations. (GPL-3.0)
 - [chiasmodon](https://github.com/chiasmod0n/chiasmodon) - Domain-centric OSINT: pivot from one domain to emails, subdomains, ASN and related-asset intelligence across multiple sources. Used by investigators pivoting from domains, emails and IPs across OSINT sources; the open alternative to commercial attribution tooling.
@@ -1061,6 +1063,7 @@ Intro: Secure the new surface — guardrails, model-file safety and signing for 
 Intro: Security tools with an LLM as the engine — red-team agents, pentest copilots and scenario
 generators. Every entry needs an LLM API key (yours or the target's); none are SaaS wrappers.
 
+- [baco-scanner](https://github.com/CodeAtCode/baco-scanner) - CLI security scanner combining static analysis with LLM-powered discovery and ticket-system cross-referencing: a Rust-core scanner for hunters who want an AI-assisted second pass over targets before filing. (GPL-3.0)
 - [PentAGI](https://github.com/vxcontrol/pentagi) - Fully autonomous AI-agent penetration testing: multi-agent workflows, browser control, reporting. Used by red teams experimenting with autonomous pentest agents; the open-source platform for agentic security testing. (MIT)
 - [Xorcise](https://github.com/xorcise-ai/xorcise) - Runs cyber-AI agents against prepared missions in isolated environments, with OpenTelemetry-based observability on every action. Used by teams evaluating agent capability and safety before deployment; the open gym for offensive AI agents. (Apache-2.0)
 - [Apex](https://github.com/pensarai/apex) - Autonomous offensive-security agents that run directly in the terminal, driving tools end-to-end on scoped targets. Used by pentesters delegating recon-to-exploit chains on authorized engagements; a terminal-native AI red-team operator. (Apache-2.0)

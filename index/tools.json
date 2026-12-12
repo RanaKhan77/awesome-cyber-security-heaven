@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-10",
+ "generated": "2026-12-12",
  "source": "realms/ (W191 regeneration after 16-tool trend batch + ARTEX re-point)",
- "total_entries": 1515,
+ "total_entries": 1518,
  "entries": [
   {
    "name": "PayloadsAllTheThings",
@@ -10607,6 +10607,27 @@
    "section": "The Academy",
    "subsection": "",
    "description": "OWASP's curated bug-bounty and pentest hunting methodology: 65+ vulnerability categories with 85 ready payload files covering XSS, SQLi, SSRF, deserialization, prompt injection and MCP/LLM agent attacks, each mapped to affected products and countermeasures. Used by bug bounty hunters structuring their coverage category-by-category; the OWASP methodology that doubles as a payload seed corpus. (MIT)"
+  },
+  {
+   "name": "baco-scanner",
+   "url": "https://github.com/CodeAtCode/baco-scanner",
+   "section": "The AI Forge",
+   "subsection": "",
+   "description": "CLI security scanner combining static analysis with LLM-powered discovery and ticket-system cross-referencing: a Rust-core scanner for hunters who want an AI-assisted second pass over targets before filing. (GPL-3.0)"
+  },
+  {
+   "name": "n1xYosint",
+   "url": "https://github.com/n11xY/n1xYosint",
+   "section": "The Shadow Bureau",
+   "subsection": "",
+   "description": "async, plugin-based OSINT recon for usernames, emails, phones, names and domains — 260+ sources with evidence-linked accounts and confidence scores. Used by investigators running multi-source identity sweeps; the pluggable tracker that k..."
+  },
+  {
+   "name": "google-dorks",
+   "url": "https://github.com/Proviesec/google-dorks",
+   "section": "The Cartographers",
+   "subsection": "",
+   "description": "curated Google dorks for web security and bug bounty: thousands of ready queries for exposed panels, files and sensitive paths. Used by hunters scaffolding dork sweeps without writing queries from scratch; the classic dork cheat-sheet ke..."
   }
  ]
 }
