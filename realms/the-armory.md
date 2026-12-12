@@ -1,6 +1,6 @@
 # ⚔️ The Armory
 
-> **278 tools** · [← Back to the main list](../README.md) · Data verified **2026-12-03** (W191 +1: Brutus)
+> **279 tools** · [← Back to the main list](../README.md) · Data verified **2026-12-12** (W213 +1: trend-batch)
 
 <p align="center">
   <a href="https://github.com/RanaKhan77/Website-Vulnerability-Scanner" target="_blank" rel="noopener">
@@ -314,6 +314,7 @@ The workhorse realm — what you load onto a VPS before a bug-bounty session. In
 | [SPLOITUS](https://sploitus.com/) | — | — | — | — Search engine indexing exploits and security tools. Used by pentesters and researchers; a fast exploit discovery service. (free, proprietary) |
 | [CFR](https://www.benf.org/other/cfr/) | — | — | — | — Java decompiler that converts compiled bytecode back into readable source. Used by reverse engineers and security researchers; a capable standalone decompiler. |
 | [Pentest Tools - Website Vulnerability Scanner](https://pentest-tools.com/website-vulnerability-scanning/website-scanner) | — | — | — | — Online scanner detecting SQLi, XSS, command injection, XXE, and 75+ other web app vulnerabilities. Used by pentesters and bug hunters; a hosted web vulnerability scanner. (free tier) |
+| [pentest-toolkit](https://github.com/divshettyy/pentest-toolkit) | 1 | 2026 | 2026-12-12 ✅ | — Scope-gated pentest and bug-bounty toolkit: 96 pt subcommands plus the hakuza engagement engine with duplicate-report pre-checks, latency-sized timeouts, a default-deny scope engine, and an independent finder-vs-verifier gate. (MIT) |
 
 
 ---

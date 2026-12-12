@@ -1,6 +1,6 @@
 # 🧠 The AI Forge
 
-> **57 tools** · [← Back to the main list](../README.md) · Data verified **2026-12-12** (W212 +1: trend-batch) (re-verified monthly)
+> **58 tools** · [← Back to the main list](../README.md) · Data verified **2026-12-12** (W212 +1, W213 +1: trend-batch) (re-verified monthly)
 
 ## Curator's notes
 
@@ -80,6 +80,7 @@ The AI-labour realm — security tools that put an LLM to work: red-team agents,
 | [Agentic-Bug-Hunter](https://github.com/awarexone/Agentic-Bug-Hunter) | 6.1k | 2024 | 2026-11-29 ✅ | — AI-powered bug bounty toolkit that works with or without subscriptions: provider auto-detection from Ollama to cloud APIs, a strict validation gate before anything is reported, and submission-ready report writers for HackerOne, Bugcrowd, Intigriti and Immunefi. Used by hunters automating the hunt-report loop across platforms; the subscription-free bug bounty agent. (MIT) |
 | [plonix](https://github.com/SergeyMalych/plonix) | 5 | 2026 | 2026-10-26 ✅ | — AI-native Rust MITM workbench with adaptive scope validation. Used by web security testers wanting an AI-native proxy; the Rust MITM workbench with LLM integration. (Apache-2.0) |
 | [RedPilot](https://github.com/geevarghesekthomas84-sys/redpilot) | 5 | 2026 | 2026-11-01 ✅ | — AI-orchestrated recon and scan pipeline chaining nuclei, nmap, ffuf, subfinder and httpx for authorized testing. Used by pentesters automating multi-tool recon under one AI orchestrator; the LLM-driven pipeline glue for standard recon stacks. (MIT) |
+| [ars0n-framework-v2](https://github.com/R-s0n/ars0n-framework-v2) | 923 | 2024 | 2026-12-12 ✅ | — AI-native bug-bounty framework: 50+ tool containers, a 159-tool MCP server, deny-wins scope engine with shared vector corpus, confusion-matrix-tested triage, and a canary oracle. (GPL-3.0) |
 | [TRISHUL](https://github.com/gravion-ux/TRISHUL) | 4 | 2026 | 2026-11-23 ✅ | — authorized-scope AI security testing platform with a real tool integration layer (httpx, nuclei, nmap and friends): the AI plans and the tools execute, everything fenced inside the declared scope. Used by testers piloting AI-driven engagements without giving up real-tool evidence. (MIT) |
 | [Hekate](https://github.com/PhaelAwesome/Hekate) | 1 | 2026 | 2026-10-20 ✅ | — Burp Suite passive extension with local-LLM triage and auto-validation to cut scanner false positives. Used by Burp users filtering scanner noise with local models; the open FP-reduction companion for Burp. (GPL-3.0) |
 |---|---|---|---|---|
