@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-12",
  "source": "realms/ (W191 regeneration after 16-tool trend batch + ARTEX re-point)",
- "total_entries": 1518,
+ "total_entries": 1520,
  "entries": [
   {
    "name": "PayloadsAllTheThings",
@@ -10628,6 +10628,20 @@
    "section": "The Cartographers",
    "subsection": "",
    "description": "curated Google dorks for web security and bug bounty: thousands of ready queries for exposed panels, files and sensitive paths. Used by hunters scaffolding dork sweeps without writing queries from scratch; the classic dork cheat-sheet ke..."
+  },
+  {
+   "name": "pentest-toolkit",
+   "url": "https://github.com/divshettyy/pentest-toolkit",
+   "section": "The Armory",
+   "subsection": "",
+   "description": "Scope-gated pentest and bug-bounty toolkit: 96 pt subcommands (77 scanners plus workflow ops) and the hakuza engagement engine with duplicate-report pre-checks before filing, latency-probe-sized scan timeouts, a default-deny scope engine that blocks CNAME-parked and parser-differential hosts, and an independent finder-vs-verifier confirmation gate. Used by bug bounty hunters who want the whole authorized-target workflow in one repo, from scope sync to validated submission; the toolkit that treats scope parsing as a first-class feature. (MIT)"
+  },
+  {
+   "name": "ars0n-framework-v2",
+   "url": "https://github.com/R-s0n/ars0n-framework-v2",
+   "section": "The AI Forge",
+   "subsection": "",
+   "description": "AI-native bug-bounty framework (the Go rewrite of the classic ars0n framework): 50+ tool containers orchestrated into Company/Wildcard/URL workflows, a 159-tool MCP server that lets AI agents drive entire hunting campaigns, a deny-wins scope engine validated by a shared cross-implementation test-vector corpus, per-class triage with confusion-matrix tests, and a deliberately-vulnerable canary oracle that proves your scanners can still pop a finding. Used by hunters delegating full recon-to-report campaigns to supervised AI agents; the GPL benchmark for agent-driven bug bounty infrastructure. (GPL-3.0)"
   }
  ]
 }
