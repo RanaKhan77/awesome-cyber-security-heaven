@@ -1,6 +1,6 @@
 # 🗺️ The Cartographers
 
-> **147 tools** · [← Back to the main list](../README.md) · Data verified **2026-11-26**
+> **148 tools** · [← Back to the main list](../README.md) · Data verified **2026-12-12** (W212 +1)
 
 ## Curator's notes
 
@@ -25,6 +25,7 @@ The mapping layer of offensive work — subdomain enumeration, certificate trans
 | [Discover](https://github.com/leebaird/discover) | 3.9k | 2013 | 2026-12-09 ✅ | Bash recon automation menu for domain recon, scanning and enumeration, maintained since 2013. (MIT) |
 | [xurlfind3r](https://github.com/hueristiq/xurlfind3r) | 739 | 2021 | 2026-12-09 ✅ | Passive URL discovery across Wayback and public archives, pipeline-shaped. (MIT) |
 | [AutoAR](https://github.com/h0tak88r/AutoAR) | 395 | 2024 | 2026-12-09 ✅ | Recon-to-reporting platform with CVE radar, nuclei template watch and DNS-takeover checks. (MIT) |
+| [google-dorks](https://github.com/Proviesec/google-dorks) | 1.4k | 2021 | 2026-12-12 ✅ | — curated Google dorks for web security and bug bounty: thousands of ready queries for exposed panels, files and sensitive paths. Used by hunters scaffolding dork sweeps without writing queries from scratch; the classic dork cheat-sheet kept current. (CC-BY-4.0) |
 
 ## Full inventory (147 tools)
 

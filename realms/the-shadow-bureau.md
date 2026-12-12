@@ -1,6 +1,6 @@
 # 🕵️ The Shadow Bureau
 
-> **139 tools** · [← Back to the main list](../README.md) · Data verified **2026-11-06** (re-verified monthly)
+> **140 tools** · [← Back to the main list](../README.md) · Data verified **2026-12-12** (W212 +1) (re-verified monthly)
 
 ## Curator's notes
 
@@ -26,7 +26,7 @@ Identifier intelligence without touching the target: stealer-log exposure lookup
 | [Osintgram](https://github.com/Datalux/Osintgram) | 15.1k | 2019 | 2026-10-20 ✅ | Osintgram is a OSINT tool on Instagram. It offers an interactive shell to perform analysis on Instagram accoun… |
 | [Photon](https://github.com/s0md3v/Photon) | 13.3k | 2018 | 2026-10-17 ✅ | Incredibly fast crawler designed for OSINT. |
 
-## Full inventory (139 tools)
+## Full inventory (140 tools)
 
 | Tool | ★ Stars | Created | Last push | License / tier |
 |---|---|---|---|---|
@@ -72,6 +72,7 @@ Identifier intelligence without touching the target: stealer-log exposure lookup
 | [insto](https://github.com/subzeroid/insto) | 133 | 2026 | 2026-11-01 ✅ | — Instagram OSINT tool that gathers profile information and media from public accounts. Used by investigators and researchers; an open-source utility for profiling Instagram targets. (MIT) |
 | [IntelHub](https://github.com/tomsec8/IntelHub) | 127 | 2025 | 2026-10-01 | — browser extension that runs OSINT analysis locally; no data leaves the analyst's machine. Used by analysts running quick multi-source OSINT lookups from the browser; the free aggregator extension for triage. (MIT) |
 | [awesome-osint-repos](https://github.com/osintshifu/awesome-osint-repos) | 92 | 2026 | 2026-11-05 ✅ | — Continuously updated directory of OSINT tools, skills, plugins and agent integrations. Used by OSINT researchers and investigators; a curated reference for building investigation workflows. (MIT) |
+| [n1xYosint](https://github.com/n11xY/n1xYosint) | 10 | 2026 | 2026-12-12 ✅ | — async, plugin-based OSINT recon for usernames, emails, phones, names and domains — 260+ sources with evidence-linked accounts and confidence scores. Used by investigators running multi-source identity sweeps; the pluggable tracker that keeps every hit tied to its evidence. (GPL-3.0) |
 | [darkweb-directory](https://github.com/adityaax/darkweb-directory) | 80 | 2025 | 2026-10-01 ✅ | — Curated .onion resource list categorized by news, forums, whistleblowing platforms, and search engines. Used by OSINT researchers and privacy users; an open-source starting point for dark web exploration. (MIT) |
 | [intel-codex](https://github.com/gl0bal01/intel-codex) | 67 | 2025 | 2026-10-31 ✅ | — Open-source field manual for OSINT, DFIR and cybersecurity investigations — operational SOPs, browsable online or clonable as an Obsidian vault. Used by OSINT investigators and DFIR responders following tested procedures; the free operational playbook library.. (MIT) |
 | [onion-links](https://github.com/evenblad3/onion-links) | 28 | 2025 | 2026-09-16 ⏳ | — Curated list of Tor services for researchers and privacy users, with NSFW tagging and safety review. Used by OSINT researchers and privacy advocates; an open-source, vetted directory of onion services. (MIT) |
