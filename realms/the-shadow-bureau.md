@@ -1,6 +1,6 @@
 # 🕵️ The Shadow Bureau
 
-> **140 tools** · [← Back to the main list](../README.md) · Data verified **2026-12-12** (W212 +1) (re-verified monthly)
+> **142 tools** · [← Back to the main list](../README.md) · Data verified **2026-12-15** (community PRs #24/#25: +2) (re-verified monthly)
 
 ## Curator's notes
 
@@ -26,7 +26,7 @@ Identifier intelligence without touching the target: stealer-log exposure lookup
 | [Osintgram](https://github.com/Datalux/Osintgram) | 15.1k | 2019 | 2026-10-20 ✅ | Osintgram is a OSINT tool on Instagram. It offers an interactive shell to perform analysis on Instagram accoun… |
 | [Photon](https://github.com/s0md3v/Photon) | 13.3k | 2018 | 2026-10-17 ✅ | Incredibly fast crawler designed for OSINT. |
 
-## Full inventory (140 tools)
+## Full inventory (142 tools)
 
 | Tool | ★ Stars | Created | Last push | License / tier |
 |---|---|---|---|---|
@@ -171,6 +171,8 @@ Identifier intelligence without touching the target: stealer-log exposure lookup
 | [FaceSeek](https://faceseek.online/) | — | — | — | — AI-powered reverse face search that finds matching images online. Used by OSINT investigators and researchers; a free facial search for identifying people. (free tier) |
 | [FaceCheck.ID](https://facecheck.id/) | — | — | — | — Face recognition search engine that matches uploaded photos to online images. Used by OSINT investigators and researchers; a free facial search for identifying people. (free tier) |
 | [Search4faces](https://search4faces.com/) | — | — | — | — Face search tool that finds matching photos in VK and OK social networks. Used by OSINT investigators and researchers; a free facial search for Russian social profiles. (free, proprietary) |
+| [isitcooked](https://github.com/ukraine/isitcooked) | 3 | 2026 | 2026-12-13 | — zero-dependency CLI and GitHub Action for passive pre-launch checks: security headers, SPF/DMARC, exposed /.env and /.git, public source maps; runs locally with no account or API key. Used by maintainers checking an app before shipping; the pre-launch passive checker. (MIT) |
+| [osec.one](https://osec.one/) | — | — | — | — free public-input web checks for SSL/TLS headers, SPF/DMARC/DKIM, WAF detection and GitHub Actions SHA pinning; no sign-up required. Used by anyone getting a public security posture of a site in one page. (free, proprietary) |
 
 
 ---
