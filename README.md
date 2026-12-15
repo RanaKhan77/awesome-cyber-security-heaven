@@ -513,6 +513,7 @@ Intro: See what's coming — intel platforms, knowledge bases, ransomware tracke
 - [VulnWatch](https://vulnwatch.tech/) - Cybersecurity platform dedicated to tracking vulnerabilities, monitoring emerging security threats, and providing insights. Used by security analysts and defenders; a free vulnerability and threat tracking service. (free, proprietary)
 - [WhiteIntel](https://whiteintel.io/) - Dark web monitoring service tracking exposed data and credentials across underground sources. Used by defenders and organizations; a free-tier early warning for leaked credentials. (free tier)
 - [Zero Day Initiative (ZDI)](https://www.zerodayinitiative.com/) - Trend Micro's bug bounty program publishing vulnerability advisories and zero-day disclosures; used by defenders tracking unpatched flaws. (free, proprietary)
+- [HC IntelLab](https://hellocyberlab.io/) - Capture intel from web pages with a browser extension and link actors, malware and observables to evidence and ATT&CK. Used by CTI analysts building evidence-backed actor profiles. (free tier, proprietary) (maintainer's project)
 
 ## 🗺️ The Cartographers — Recon, OSINT & Attack-Surface Mapping Tools
 Intro: Map the terrain before you move — subdomain, content and OSINT discovery for bug bounty and asset management.
