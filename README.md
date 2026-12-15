@@ -1190,6 +1190,7 @@ Intro: Free (or free-tier) data sources every security program should be using �
 - [SatNOGS DB](https://db.satnogs.org/) - Open database of satellite frequencies, modulations, and operational status maintained by the SatNOGS community for planning satellite signal reception. Used by ground-station operators and satellite researchers; a community-curated frequency reference.
 - [urlcap](https://urlcap.com/?utm_source=chatgpt.com) - HTTP capture and analysis API for inspecting requests and responses, extracting structured data, and detecting bots. Used by developers and defenders; a free-tier feed for web traffic analysis. (free tier)
 - [WhoisFreaks](https://whoisfreaks.com/) - Domain WHOIS, historical WHOIS, and DNS intelligence API for tracking ownership and registration timelines. Used by investigators and developers; a free-tier feed for domain attribution. (free tier)
+- [AutoCat Solana Token Risk](https://autocatsol.com/) - Free read-only Solana token risk check: RugCheck score, mint and freeze authority, top holder, Token-2022 transfer fee. Used before a swap. (maintainer's project)
 
 ## 🎓 The Academy — Cybersecurity Learning Resources & Career Paths
 Intro: Learn the craft — free academies, knowledge bases, walkthroughs and career roadmaps.
