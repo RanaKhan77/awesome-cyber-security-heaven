@@ -1,14 +1,14 @@
 # 🧠 The AI Forge
 
-> **58 tools** · [← Back to the main list](../README.md) · Data verified **2026-12-12** (W212 +1, W213 +1: trend-batch) (re-verified monthly)
+> **61 tools** · [← Back to the main list](../README.md) · Data verified **2026-12-15** (W219 +3: trend-batch) (re-verified monthly)
 
 ## Curator's notes
 
 The AI-labour realm — security tools that put an LLM to work: red-team agents, pentest copilots, exercise generators. Every entry needs an LLM API key to function, which we mark as a feature, not a paywall — the tool is free, the brain is rented. We watch this realm closest of all: AI tooling churns faster than any other category on the list.
 
-## Maintenance snapshot (2026-11-14)
+## Maintenance snapshot (2026-12-15)
 
-- **Active in the last 30 days:** 31 of 37 tracked GitHub repos (84%)
+- **Active in the last 30 days:** 34 of 40 tracked GitHub repos (85%)
 - **Quiet classics (no push in 12+ months, still listed):** none
 - **Earliest entries:** PentestGPT (2023), promptfoo (2023), garak (2023)
 
@@ -83,6 +83,9 @@ The AI-labour realm — security tools that put an LLM to work: red-team agents,
 | [ars0n-framework-v2](https://github.com/R-s0n/ars0n-framework-v2) | 923 | 2024 | 2026-12-12 ✅ | — AI-native bug-bounty framework: 50+ tool containers, a 159-tool MCP server, deny-wins scope engine with shared vector corpus, confusion-matrix-tested triage, and a canary oracle. (GPL-3.0) |
 | [TRISHUL](https://github.com/gravion-ux/TRISHUL) | 4 | 2026 | 2026-11-23 ✅ | — authorized-scope AI security testing platform with a real tool integration layer (httpx, nuclei, nmap and friends): the AI plans and the tools execute, everything fenced inside the declared scope. Used by testers piloting AI-driven engagements without giving up real-tool evidence. (MIT) |
 | [Hekate](https://github.com/PhaelAwesome/Hekate) | 1 | 2026 | 2026-10-20 ✅ | — Burp Suite passive extension with local-LLM triage and auto-validation to cut scanner false positives. Used by Burp users filtering scanner noise with local models; the open FP-reduction companion for Burp. (GPL-3.0) |
+| [PentestAgent](https://github.com/GH05TCREW/pentestagent) | 3381 | 2025 | 2026-12-07 ✅ | — AI agent framework for black-box security testing in bug bounty, red-team and pentest workflows: LiteLLM support for any provider, Playwright browser automation, a TUI for driving targets, and optional Docker sandboxing with base or Kali images that ship metasploit, sqlmap and nmap preinstalled. Used by testers delegating authorized black-box engagements to a supervised agent; the long-running open framework that made agentic pentesting a docker pull. (MIT) |
+| [RedWitness](https://github.com/capture0x/redwitness) | 180 | 2026 | 2026-12-14 ✅ | — AI penetration-testing platform for LLM applications: every scan runs inside a signed authorization scope, a judge model must quote the exact words from the reply it condemns, and each suspected finding is replayed in fresh conversations before it counts as verified, with findings mapped to OWASP LLM Top 10, MITRE ATLAS and NIST AI RMF and client-ready PDF/Word reports. Used by teams red-teaming chatbots, RAG pipelines and AI agents they own; the evidence-first LLM-app scanner that refuses unaudited claims. (AGPL-3.0, copyleft) |
+| [Vigilo](https://github.com/certeu/vigilo) | 98 | 2026 | 2026-12-14 ✅ | — AI-driven security assessment of your own applications from CERT-EU: white-box agent teams review source and prove findings against a running copy, grey-box agents assess live apps with nothing but an address and a test login, and every finding carries reproducible evidence, independent verification, severity rationale, remediation, a retest procedure and defender-side WAF rules, with what-was-not-covered stated up front. Used by government and enterprise teams getting evidence-backed reports on the applications they run; the CERT-EU answer to hallucinating AI scanners. (EUPL-1.2) |
 |---|---|---|---|---|
 | [mobile-security-mcp](https://pypi.org/project/mobile-security-mcp/) | — | — | — | — MCP server that gives AI agents automated access to Android reverse-engineering tools like apktool and jadx. Used by mobile security researchers; a novel AI-driven analysis bridge. |
 | [Frida Game Hacking MCP](https://pypi.org/project/iflow-mcp_0xhackerfren-frida-game-hacking-mcp/) | — | — | — | — Model Context Protocol server that turns AI agents into game hacking assistants using Frida for memory operations, function hooking, and code patching. Used by AI-assisted reverse engineers; an experimental bridge between LLM agents and live process manipulation. |

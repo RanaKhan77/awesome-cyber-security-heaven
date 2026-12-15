@@ -1,6 +1,6 @@
 # ⚔️ The Armory
 
-> **279 tools** · [← Back to the main list](../README.md) · Data verified **2026-12-12** (W213 +1: trend-batch)
+> **280 tools** · [← Back to the main list](../README.md) · Data verified **2026-12-15** (W219 +1: trend-batch)
 
 <p align="center">
   <a href="https://github.com/RanaKhan77/Website-Vulnerability-Scanner" target="_blank" rel="noopener">
@@ -14,9 +14,9 @@
 
 The workhorse realm — what you load onto a VPS before a bug-bounty session. Injection proof engines, parameter mining, crawl-and-fuzz chains dominate. We license-check hard here because copyleft contamination matters when findings end up in commercial reports.
 
-## Maintenance snapshot (2026-11-14)
+## Maintenance snapshot (2026-12-15)
 
-- **Active in the last 30 days:** 90 of 230 tracked GitHub repos (39%)
+- **Active in the last 30 days:** 91 of 231 tracked GitHub repos (39%)
 - **Quiet classics (no push in 12+ months, still listed):** 73 tools (marked ⏳ in the table) — 18-month Legacy Vault review queued for the quarterly pass
 - **Earliest entries:** graudit (2009), WhatWeb (2010), JTAGenum (2010)
 
@@ -315,6 +315,7 @@ The workhorse realm — what you load onto a VPS before a bug-bounty session. In
 | [CFR](https://www.benf.org/other/cfr/) | — | — | — | — Java decompiler that converts compiled bytecode back into readable source. Used by reverse engineers and security researchers; a capable standalone decompiler. |
 | [Pentest Tools - Website Vulnerability Scanner](https://pentest-tools.com/website-vulnerability-scanning/website-scanner) | — | — | — | — Online scanner detecting SQLi, XSS, command injection, XXE, and 75+ other web app vulnerabilities. Used by pentesters and bug hunters; a hosted web vulnerability scanner. (free tier) |
 | [pentest-toolkit](https://github.com/divshettyy/pentest-toolkit) | 1 | 2026 | 2026-12-12 ✅ | — Scope-gated pentest and bug-bounty toolkit: 96 pt subcommands plus the hakuza engagement engine with duplicate-report pre-checks, latency-sized timeouts, a default-deny scope engine, and an independent finder-vs-verifier gate. (MIT) |
+| [Rekono](https://github.com/pablosnt/rekono) | 631 | 2021 | 2026-12-06 ✅ | — Offensive-security automation platform that chains hacking tools for you: discovered hosts feed port scans, detected technologies get checked for known vulnerabilities, and vulnerabilities are matched against public exploit databases, all deduplicated in one database with email and Telegram alerts when something worth attention appears, plus scheduled scans to keep watching an attack surface. Used by pentesters automating the recon-to-leads sequence every engagement starts with; the Kali-packaged platform that turns tool chaining into a project workflow. (GPL-3.0) |
 
 
 ---
