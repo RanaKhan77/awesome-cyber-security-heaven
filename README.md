@@ -496,6 +496,7 @@ Intro: See what's coming — intel platforms, knowledge bases, ransomware tracke
 - [Fortinet Threat Research](https://www.fortinet.com/blog/threat-research) - FortiGuard Labs research blog covering emerging threats, malware analysis, and vulnerability intelligence; read by security operations teams. (free, proprietary)
 - [Google Online Security Blog](https://security.googleblog.com/) - Google's security team blog covering vulnerabilities, security features, and threat research; read by practitioners and researchers. (free, proprietary)
 - [Google Project Zero](https://googleprojectzero.blogspot.com/) - Blog publishing deep technical analyses of zero-day vulnerabilities and exploitation techniques; read by elite researchers. (free, proprietary)
+- [HC IntelLab](https://hellocyberlab.io/) - Capture intel from web pages with a browser extension and link actors, malware and observables to evidence and ATT&CK. Used by CTI analysts building evidence-backed actor profiles. (free tier, proprietary) (maintainer's project)
 - [IBM X-Force Exchange](https://exchange.xforce.ibmcloud.com/) - Free community threat intelligence research platform offering IOC search and malware analysis data. Used by CTI analysts and researchers; a long-standing free exchange for threat data. (free tier)
 - [Malwarebytes Labs](https://www.malwarebytes.com/blog) - Blog covering malware research, threat analysis, and security news; read by practitioners tracking emerging threats. (free, proprietary)
 - [Mandiant Blog](https://www.mandiant.com/resources/blog) - Mandiant's research blog providing frontline threat intelligence and incident response insights; used by defenders tracking major breaches. (free, proprietary)
@@ -513,7 +514,6 @@ Intro: See what's coming — intel platforms, knowledge bases, ransomware tracke
 - [VulnWatch](https://vulnwatch.tech/) - Cybersecurity platform dedicated to tracking vulnerabilities, monitoring emerging security threats, and providing insights. Used by security analysts and defenders; a free vulnerability and threat tracking service. (free, proprietary)
 - [WhiteIntel](https://whiteintel.io/) - Dark web monitoring service tracking exposed data and credentials across underground sources. Used by defenders and organizations; a free-tier early warning for leaked credentials. (free tier)
 - [Zero Day Initiative (ZDI)](https://www.zerodayinitiative.com/) - Trend Micro's bug bounty program publishing vulnerability advisories and zero-day disclosures; used by defenders tracking unpatched flaws. (free, proprietary)
-- [HC IntelLab](https://hellocyberlab.io/) - Capture intel from web pages with a browser extension and link actors, malware and observables to evidence and ATT&CK. Used by CTI analysts building evidence-backed actor profiles. (free tier, proprietary) (maintainer's project)
 
 ## 🗺️ The Cartographers — Recon, OSINT & Attack-Surface Mapping Tools
 Intro: Map the terrain before you move — subdomain, content and OSINT discovery for bug bounty and asset management.
