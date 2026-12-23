@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-23",
  "source": "realms/ (W191 regeneration after 16-tool trend batch + ARTEX re-point)",
- "total_entries": 1535,
+ "total_entries": 1540,
  "entries": [
   {
    "name": "PayloadsAllTheThings",
@@ -10742,6 +10742,36 @@
    "section": "The Armory",
    "subsection": "",
    "description": "agent-driven Servo/GPUI Rust browser for API reverse-engineering and fenced red-team scanning: 26 differential-confirming probe modules behind a capture-not-send fence with a loopback-only auto-start gate. (MIT)"
+  },
+  {
+   "name": "agent-opfor",
+   "url": "https://github.com/KeyValueSoftwareSystems/agent-opfor",
+   "section": "The Armory",
+   "description": ""
+  },
+  {
+   "name": "ruoyi-scan",
+   "url": "https://github.com/xiabai2008/ruoyi-scan",
+   "section": "The Armory",
+   "description": ""
+  },
+  {
+   "name": "agentsploit",
+   "url": "https://github.com/agentsploit/agentsploit",
+   "section": "The Armory",
+   "description": ""
+  },
+  {
+   "name": "Rampart",
+   "url": "https://github.com/NitinReddy-A/Rampart",
+   "section": "The Armory",
+   "description": ""
+  },
+  {
+   "name": "AgentCapture",
+   "url": "https://github.com/Tcotl/AgentCapture",
+   "section": "The Sentinel Ops",
+   "description": ""
   }
  ]
 }

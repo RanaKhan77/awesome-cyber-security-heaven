@@ -1,6 +1,6 @@
 # ⚔️ The Armory
 
-> **285 tools** · [← Back to the main list](../README.md) · Data verified **2026-12-23** (W225 +2: trend-batch)
+> **290 tools** · [← Back to the main list](../README.md) · Data verified **2026-12-23** (W227 +4: trend-batch; fixes stale header counts)
 
 <p align="center">
   <a href="https://github.com/RanaKhan77/Website-Vulnerability-Scanner" target="_blank" rel="noopener">
@@ -16,7 +16,7 @@ The workhorse realm — what you load onto a VPS before a bug-bounty session. In
 
 ## Maintenance snapshot (2026-12-23)
 
-- **Active in the last 30 days:** 96 of 236 tracked GitHub repos (41%)
+- **Active in the last 30 days:** 100 of 240 tracked GitHub repos (42%)
 - **Quiet classics (no push in 12+ months, still listed):** 73 tools (marked ⏳ in the table) — 18-month Legacy Vault review queued for the quarterly pass
 - **Earliest entries:** graudit (2009), WhatWeb (2010), JTAGenum (2010)
 
@@ -31,7 +31,7 @@ The workhorse realm — what you load onto a VPS before a bug-bounty session. In
 | [MobSF](https://github.com/MobSF/Mobile-Security-Framework-MobSF) | 22.1k | 2015 | 2026-11-01 ✅ | Mobile Security Framework (MobSF) is an automated, all-in-one mobile application (Android/iOS/Windows) pen-tes… |
 | [RustScan](https://github.com/bee-san/RustScan) | 20.7k | 2020 | 2026-10-20 ✅ | 🤖 The Modern Port Scanner 🤖 |
 
-## Full inventory (279 tools)
+## Full inventory (290 tools)
 
 | Tool | ★ Stars | Created | Last push | License / tier |
 |---|---|---|---|---|
@@ -53,6 +53,7 @@ The workhorse realm — what you load onto a VPS before a bug-bounty session. In
 | [Gophish](https://github.com/gophish/gophish) | 14.4k | 2013 | 2024-09-23 ⏳ | — Open-source phishing toolkit for awareness training and authorized testing campaigns. Used by security teams; a popular free phishing simulation platform. |
 | [RouterSploit](https://github.com/threat9/routersploit) | 13.3k | 2016 | 2026-05-05 ✅ | — Exploitation framework targeting routers, IoT, and embedded devices. Used by penetration testers and red teams; a popular offensive tool for network devices. |
 | [THC-Hydra](https://github.com/vanhauser-thc/thc-hydra) | 12.5k | 2014 | 2026-11-08 ✅ | — the classic parallelized login cracker for 50+ protocols; password audits only on systems you own or are paid to test. Used by pentesters for authorized login audits across 50+ protocols; the classic parallelized cracker with no commercial equal. (AGPL-3.0) |
+| [agent-opfor](https://github.com/KeyValueSoftwareSystems/agent-opfor) | 599 | 2026 | 2026-12-23 ✅ | — Adversary emulation for AI agents and MCP servers, from a security company: 506 attack-pattern YAMLs with 78 pass/fail evaluator criteria covering tool poisoning, audit bypass, credential exposure and intent subversion, judged by early-stop evaluators. Used by AI-infra defenders red-teaming their agent stacks; the richest machine-readable AI-agent attack taxonomy published. (Apache-2.0 in substance) |
 | [Brutus](https://github.com/praetorian-inc/brutus) | 346 | 2025 | 2026-12-03 ✅ | — multi-protocol authentication testing in a zero-dependency Go binary: 43 protocols from SSH and RDP to MongoDB, Redis and SNMP, with account-enumeration oracles, embedded bad-SSH-key checks and SOCKS5 proxying, pipeable from nmap, naabu and Nerva output. Used by pentesters auditing credentials across discovered services in authorized engagements; the modern replacement for the Hydra era from Praetorian. (Apache-2.0) |
 | [hetty](https://github.com/dstotijn/hetty) | 12.5k | 2019 | 2026-07-21 ✅ | — HTTP toolkit for security research: an intercepting proxy with scope rules, request composer and replay, and a GraphQL management API in one self-hosted Go binary. Used by security researchers and bug hunters who want a scriptable, self-hosted proxy workbench; the open-source HTTP research toolkit. (MIT) |
 | [Sliver](https://github.com/BishopFox/sliver) | 12.3k | 2019 | 2026-11-08 ✅ | — Command-and-control framework for adversary simulation and red teaming. Used by red teams and security researchers; a modern offensive C2 platform. (GPL-3.0) |
@@ -127,6 +128,7 @@ The workhorse realm — what you load onto a VPS before a bug-bounty session. In
 | [PEzor](https://github.com/phra/PEzor) | 2.1k | 2020 | 2024-02-03 ⏳ | — Open-source packer for executable files designed to evade antivirus detection through obfuscation and encryption. Used by red teamers and malware analysts; a straightforward PE packing utility. (GPL-3.0) |
 | [HTTPLeaks](https://github.com/cure53/HTTPLeaks) | 2.1k | 2015 | 2026-09-09 ✅ | — Reference listing all possible ways a website can leak HTTP requests to external destinations. Used by web security researchers; an educational leak-vector catalogue. (BSD-2-Clause) |
 | [reverse-shell](https://github.com/lukechilds/reverse-shell) | 2.1k | 2017 | 2026-02-18 ✅ | — Reverse shell as a service that generates one-liner payloads for establishing reverse shells on target hosts. Used by pentesters and red teamers; a convenient payload generator. (MIT) |
+| [ruoyi-scan](https://github.com/xiabai2008/ruoyi-scan) | 90 | 2026 | 2026-12-22 ✅ | — Dedicated RuoYi/JeecgBoot/Yudao framework scanner: 90+ plugins returning three-state verdicts (CONFIRMED / SAFE / UNKNOWN+reason) over 37 CVE/CNVD endpoint probes, chain steps with abort policies, a self-built vulnerability lab and login-wall screens that never fake a clean result. Used by pentesters on Chinese-framework-heavy engagements; the family scanner with the strictest verdict contract in its niche. (MIT) |
 | [rever-browser](https://github.com/greekr4/rever-browser) | 86 | 2026 | 2026-12-23 ✅ | — agent-driven Servo/GPUI Rust browser for API reverse-engineering and fenced red-team scanning: 26 differential-confirming probe modules (SSTI nonce-prime-product, SQLi echo-stripped boolean pairs, IDOR raw-socket cookie replay) behind a capture-not-send fence with a loopback-only auto-start gate. Used by hunters reverse-engineering API surfaces with agents in a real browser; the probe-design reference of the 2026 cohort. (MIT) |
 | [SysWhispers](https://github.com/jthuraisamy/SysWhispers) | 2k | 2019 | 2023-01-01 ⏳ | — Syscall generator for evasion, enabling direct system calls to bypass user-mode hooks placed by EDR solutions. Used by red teamers and malware researchers; a foundational direct-syscall tool. (Apache-2.0) |
 | [Reaver](https://github.com/t6x/reaver-wps-fork-t6x) | 2k | 2015 | 2025-10-31 ⏳ | — Implements a brute-force attack against Wi-Fi Protected Setup registrar PINs to recover WPA/WPA2 passphrases. Used by wireless penetration testers; a classic WPS attack tool. |
@@ -197,6 +199,8 @@ The workhorse realm — what you load onto a VPS before a bug-bounty session. In
 | [UnlockECU](https://github.com/jglim/UnlockECU) | 461 | 2020 | 2026-06-04 ✅ | — Open-source ECU seed-key unlocking tool that bypasses security access mechanisms for diagnostic work. Used by automotive researchers; a practical unlock utility. (MIT) |
 | [nano](https://github.com/s0md3v/nano) | 448 | 2018 | 2020-02-18 ⏳ | — Family of code-golfed PHP shells designed to be tiny and evasive. Used by red teamers; a minimal webshell collection for constrained payloads. |
 | [authz0](https://github.com/hahwul/authz0) | 429 | 2022 | 2026-10-14 ✅ | — CLI broken-access-control tester that replays the same URL set under multiple roles' credentials from a YAML template and flags unauthorized responses. Used by pentesters proving BOLA/authz gaps in minutes instead of hours; role-pair replay made repeatable. (MIT) |
+| [agentsploit](https://github.com/agentsploit/agentsploit) | 23 | 2026 | 2026-12-23 ✅ | — Offensive security framework for AI agents and MCP servers: tool-poisoning screens over every model-readable tool surface, lethal-trifecta checks, canary-verified prompt-injection ladders and a 168-case benchmark corpus. Used by AI-platform security testers probing MCP fleets; the focused attacker-side counterpart to defensive MCP scanners. (Apache-2.0) |
+| [Rampart](https://github.com/NitinReddy-A/Rampart) | 17 | 2025 | 2026-12-23 ✅ | — Self-hostable AppSec agent that finds, proves and helps fix web vulnerabilities with an oracle-validation ladder: negative controls, double reproduction, computed command-injection proofs and a public coverage manifest grading every check by evidence tier. Used by solo AppSec engineers who want scanner findings they can trust; the prove-then-report agent with stdlib-only dependencies. (Apache-2.0) |
 | [AuthzDiff](https://github.com/EmreKTuylek/authzdiff) | 0 | 2026 | 2026-12-09 ✅ | Single-file IDOR/BOLA/BFLA tester that replays HAR traffic as user B and anonymous with measured precision. (MIT) |
 | [Webshell-Sniper](https://github.com/WangYihang/Webshell-Sniper) | 427 | 2017 | 2026-10-26 ✅ | — Terminal tool to manage a compromised website via webshell interaction. Used by penetration testers; a post-exploitation webshell management utility. (GPL-3.0) |
 | [SigPloit](https://github.com/SigPloiter/SigPloit) | 406 | 2017 | 2019-12-17 ⏳ | — Telecom signaling exploitation framework covering SS7, GTP, Diameter and SIP protocols for testing mobile operator interconnects. Used by telecom security researchers; a multi-protocol signaling testbed. (MIT) |

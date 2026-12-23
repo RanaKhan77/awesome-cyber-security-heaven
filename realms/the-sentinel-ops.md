@@ -1,6 +1,6 @@
 # 🔵 The Sentinel Ops
 
-> **98 tools** · [← Back to the main list](../README.md) · Data verified **2026-12-23** (W224 reconcile: URL fix)
+> **99 tools** · [← Back to the main list](../README.md) · Data verified **2026-12-23** (W227 +1: trend-batch)
 
 ## Curator's notes
 
@@ -8,7 +8,7 @@ The largest realm — detection engineering, ATT&CK-aligned datasets, SIEM labs 
 
 ## Maintenance snapshot (2026-12-23)
 
-- **Active in the last 30 days:** 49 of 71 tracked GitHub repos (69%)
+- **Active in the last 30 days:** 50 of 72 tracked GitHub repos (69%)
 - **Quiet classics (no push in 12+ months, still listed):** none
 - **Earliest entries:** The Sleuth Kit (2011), Zeek (2012), Arkime (2012)
 
@@ -23,7 +23,7 @@ The largest realm — detection engineering, ATT&CK-aligned datasets, SIEM labs 
 | [awesome-honeypots](https://github.com/paralax/awesome-honeypots) | 10.6k | 2015 | 2026-06-01 | an awesome list of honeypot resources |
 | [YARA](https://github.com/VirusTotal/yara) | 10k | 2012 | 2026-10-27 ✅ | The pattern matching swiss knife |
 
-## Full inventory (98 tools)
+## Full inventory (99 tools)
 
 | Tool | ★ Stars | Created | Last push | License / tier |
 |---|---|---|---|---|
@@ -93,6 +93,7 @@ The largest realm — detection engineering, ATT&CK-aligned datasets, SIEM labs 
 | [Digital Forensics Framework (DFF)](https://github.com/arxsys/dff) | 318 | 2015 | 2020-02-13 ⏳ | — Open-source platform for digital forensics with a modular analysis framework. Used by forensic examiners; a free extensible investigation environment. (GPL-2.0) |
 | [Sublime Platform](https://github.com/sublime-security/sublime-platform) | 277 | 2021 | 2026-10-30 ✅ | — open email threat detection: rules-as-code against phishing and BEC. Used by email-security teams defending mail flows; the open-source email-defense platform alternative to commercial email gateways. (MIT) |
 | [TRACE Forensic Toolkit](https://github.com/Gadzhovski/TRACE-Forensic-Toolkit) | 228 | 2023 | 2026-10-31 ✅ | — all-in-one local DFIR desktop app: read-only analysis of E01/AFF4/raw images across a dozen filesystems, BitLocker/FileVault/LUKS unlock, 70-type carving, timelines and hash-chained custody. Used by forensic examiners and students working cases without commercial licenses; the open DFIR suite for evidence-grade analysis. (MIT) |
+| [AgentCapture](https://github.com/Tcotl/AgentCapture) | 219 | 2026 | 2026-12-23 ✅ | — Deception-layer honeypot that treats AI pentest agents as first-class targets: 31 agent-product fingerprints, prompt-injection lures, MCP runbook pull-loops, watermarked fake credentials and tarpits that capture and reverse-control rogue autonomous agents. Used by defenders studying what their sites look like to the AI-agent wave; the mirror that shows every agent scanner its own reflection. (AGPL-3.0) |
 | [masscanned](https://github.com/ivre/masscanned) | 140 | 2021 | 2026-06-17 ⏳ | — Low-interaction honeypot focused on network scanners and bots, integrating with IVRE for self-hosted threat intelligence. Used by blue teams and threat researchers; a lightweight sensor for capturing scanning activity. (GPL-3.0) |
 | [logarc](https://github.com/FRTX045/logarc) | 4 | 2026 | 2026-11-01 ✅ | — offline access-log forensics that reconstructs attacker activity graphs. Used by incident responders analyzing web logs without cloud tooling; the offline log-forensics analyzer. (MIT) |
 | [SentinelOps](https://github.com/USH3R/BLUETEAM.-SentinelOps.-Defense-Detection-System-Dashboard) | 1 | 2026 | 2026-04-06 ⏳ | — Lightweight defensive platform ingesting system and network logs to detect brute-force attempts, anomalous logins, and misuse patterns. Used by SOC analysts; a simple detection dashboard. |
