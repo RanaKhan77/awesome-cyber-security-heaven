@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-23",
  "source": "realms/ (W191 regeneration after 16-tool trend batch + ARTEX re-point)",
- "total_entries": 1529,
+ "total_entries": 1534,
  "entries": [
   {
    "name": "PayloadsAllTheThings",
@@ -10705,6 +10705,36 @@
    "section": "The Shadow Bureau",
    "subsection": "",
    "description": "Zero-dependency CLI and GitHub Action that run passive pre-launch checks (security headers, SPF/DMARC, exposed /.env and /.git, public source maps) locally with no API key; use before shipping an AI-built or vibe-coded app. (maintainer's project)"
+  },
+  {
+   "name": "recon (pueo-labs)",
+   "url": "https://github.com/pueo-labs/recon",
+   "section": "The Armory",
+   "description": "Passive, zero-credential technology fingerprinting from DNS, certificate transparency, M365 OIDC and Google identity: 890 vendor fingerprints with documented references, matched through a Bayesian confidence model that grades every source's trust and treats absence as signal. Used by recon leads mapping an org's real SaaS stack without sending a single packet to the target; the passive vendor-mapping catalog that grades its own evidence. (Apache-2.0)"
+  },
+  {
+   "name": "ARES",
+   "url": "https://github.com/Mafifrizi/ARES",
+   "section": "The Armory",
+   "description": "Operator-directed red-team engagement platform: 83 offensive modules (AD kerberoast/dcsync, Windows credential access, cloud privesc, EDR bypass) behind a dual-layer scope firewall and a honesty-gate FindingValidator that refuses phantom exploits, with an MCP gateway carrying confirmation tokens. Used by red-team leads running scoped internal engagements where every finding must fail closed; the orchestration layer that treats unproven findings as errors. (MIT)"
+  },
+  {
+   "name": "myrtia",
+   "url": "https://github.com/francordel/myrtia",
+   "section": "The AI Forge",
+   "description": "Agent-native red teaming for LLMs: a council of attacker models (planner, attacker, verifier, optimizer) deliberating live over 18 built-in attack packs with garak/PyRIT/HarmBench corpora and graph topologies for debate and cascades. Used by AI-security engineers probing model robustness with multi-agent debate instead of single-shot prompts; the council-of-attackers console that labels its own judge scores as signals, not vulnerabilities. (Apache-2.0)"
+  },
+  {
+   "name": "Awesome AI Pentesting",
+   "url": "https://github.com/skyvanguard/awesome-ai-pentesting",
+   "section": "The Free Bazaar",
+   "description": "Curated catalog of AI-pentesting tooling: 232 entries across autonomous agents, MCP security servers, vuln analysis, red/blue team, CTF solvers and fuzzing, with a weekly link-CI that demotes stale repos to an honest Unmaintained section. Used by engineers picking an AI agent or MCP server for security work; the maintained index of the AI-offense tooling wave. (MIT, curated list)"
+  },
+  {
+   "name": "Awesome AI Agent Attacks",
+   "url": "https://github.com/webpro255/awesome-ai-agent-attacks",
+   "section": "The Academy",
+   "description": "Sourced timeline of real AI-agent attacks 2024-2026: 489 dated incidents with target, impact, root cause, CVE and citations, plus a taxonomy of 25 recurring patterns (config-as-code execution, tool poisoning, approval bypass, supply-chain credential cascades). Used by defenders and researchers studying how agents actually got attacked; the incident record of the AI-agent era with receipts attached. (MIT, curated list)"
   }
  ]
 }

@@ -1,6 +1,6 @@
 # 🎓 The Academy
 
-> **267 tools** · [← Back to the main list](../README.md) · Data verified **2026-12-23** (W224 +2: trend-batch) (re-verified monthly)
+> **268 tools** · [← Back to the main list](../README.md) · Data verified **2026-12-23** (W225 +1: trend-batch) (re-verified monthly)
 
 ## Curator's notes
 
@@ -8,7 +8,7 @@ Structured learning: curricula, roadmaps and free course catalogs. We favor main
 
 ## Maintenance snapshot (2026-12-23)
 
-- **Active in the last 30 days:** 11 of 32 tracked GitHub repos (34%)
+- **Active in the last 30 days:** 12 of 33 tracked GitHub repos (36%)
 - **Quiet classics (no push in 12+ months, still listed):** SecuriBench Micro
 - **Earliest entries:** Android Security Awesome (2014), Infosec Reference (2014), SecuriBench Micro (2014)
 
@@ -66,6 +66,7 @@ Structured learning: curricula, roadmaps and free course catalogs. We favor main
 | [IppSec](https://ippsec.rocks) | — | — | — | — the legendary HTB walkthrough archive; watch a master work through every box, searchable by technique. Used by HTB learners studying full walkthroughs; the free video walkthroughs that taught a generation of pentesters. |
 | [Awesome Google VRP Writeups](https://github.com/xdavidhu/awesome-google-vrp-writeups) | 1.7k | 2020 | 2026-12-22 ✅ | — Curated archive of Google VRP writeups with date, bounty amount and author on every entry. Used by VRP hunters studying how real Google bugs were found and what they paid; the Google-VRP case archive with the price tags left on. (no license; curated list) |
 | [Bug Bounty Hunting Prompts](https://github.com/mdpsec/bug-bounty-hunting-prompts) | 1.1k | 2026 | 2026-12-21 ✅ | — Phase 0-10 hunting prompts from a $200k+ career with standalone gates like bb-triage-gate and bb-self-duplicate-check that kill weak findings and duplicate reports early. Used by hunters wiring structured triage gates into an LLM pipeline; the prompt pack encoding a veteran's report-discipline. (MIT) |
+| [Awesome AI Agent Attacks](https://github.com/webpro255/awesome-ai-agent-attacks) | 98 | 2026 | 2026-12-18 ✅ | — Sourced timeline of real AI-agent attacks 2024-2026: 489 dated incidents with target, impact, root cause and citations, plus a taxonomy of 25 recurring patterns. Used by defenders studying how agents actually got attacked; the incident record of the AI-agent era with receipts attached. (MIT, curated list) |
 | [LiveOverflow](https://www.youtube.com/@LiveOverflow) | — | — | — | — deep-dive security videos that explain *why* things break — the channel every hacker watched. Used by learners building deep intuition for exploitation; the free video series on hacking fundamentals. |
 | [OWASP API Security Project](https://owasp.org/projects/api-security-project) | — | — | — | — the API Top 10 and testing methodology: the standard reference for assessing API authentication, authorization and abuse cases. Used by API auditors mapping coverage against the canonical API risk list; the free OWASP guide every API assessment references. (CC BY-SA) |
 | [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/) | — | — | — | — concise, developer-friendly defensive guidance per topic; the fix side of every finding. Used by developers building defenses correctly; the free OWASP guidance engineers link in code reviews. |

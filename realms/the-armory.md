@@ -1,6 +1,6 @@
 # ⚔️ The Armory
 
-> **283 tools** · [← Back to the main list](../README.md) · Data verified **2026-12-23** (W224 +3: trend-batch + reconcile)
+> **285 tools** · [← Back to the main list](../README.md) · Data verified **2026-12-23** (W225 +2: trend-batch)
 
 <p align="center">
   <a href="https://github.com/RanaKhan77/Website-Vulnerability-Scanner" target="_blank" rel="noopener">
@@ -16,7 +16,7 @@ The workhorse realm — what you load onto a VPS before a bug-bounty session. In
 
 ## Maintenance snapshot (2026-12-23)
 
-- **Active in the last 30 days:** 94 of 234 tracked GitHub repos (40%)
+- **Active in the last 30 days:** 96 of 236 tracked GitHub repos (41%)
 - **Quiet classics (no push in 12+ months, still listed):** 73 tools (marked ⏳ in the table) — 18-month Legacy Vault review queued for the quarterly pass
 - **Earliest entries:** graudit (2009), WhatWeb (2010), JTAGenum (2010)
 
@@ -317,6 +317,8 @@ The workhorse realm — what you load onto a VPS before a bug-bounty session. In
 | [pentest-toolkit](https://github.com/divshettyy/pentest-toolkit) | 1 | 2026 | 2026-12-12 ✅ | — Scope-gated pentest and bug-bounty toolkit: 96 pt subcommands plus the hakuza engagement engine with duplicate-report pre-checks, latency-sized timeouts, a default-deny scope engine, and an independent finder-vs-verifier gate. (MIT) |
 | [Rekono](https://github.com/pablosnt/rekono) | 631 | 2021 | 2026-12-06 ✅ | — Offensive-security automation platform that chains hacking tools for you: discovered hosts feed port scans, detected technologies get checked for known vulnerabilities, and vulnerabilities are matched against public exploit databases, all deduplicated in one database with email and Telegram alerts when something worth attention appears, plus scheduled scans to keep watching an attack surface. Used by pentesters automating the recon-to-leads sequence every engagement starts with; the Kali-packaged platform that turns tool chaining into a project workflow. (GPL-3.0) |
 | [adhammer](https://github.com/icedracon/adhammer) | 135 | 2026 | 2026-12-22 ✅ | — Evidence-first Active Directory assessment in Rust: 61 audit rules held to a validation ledger whose CI fails when a claim exceeds what the code proves. Used by AD auditors who want findings tied to captured evidence; the Rust AD assessor that refuses overclaims. (MIT) |
+| [recon (pueo-labs)](https://github.com/pueo-labs/recon) | 6 | 2026 | 2026-12-23 ✅ | — Passive, zero-credential technology fingerprinting from DNS, CT logs, M365 OIDC and Google identity: 890 vendor fingerprints with documented references matched through a Bayesian confidence model that grades source trust. Used by recon leads mapping an org's SaaS stack without a packet to the target; the passive vendor-mapping catalog that grades its own evidence. (Apache-2.0) |
+| [ARES](https://github.com/Mafifrizi/ARES) | 1.2k | 2026 | 2026-12-21 ✅ | — Operator-directed red-team engagement platform: 83 offensive modules behind a dual-layer scope firewall and a honesty-gate FindingValidator that refuses phantom exploits. Used by red-team leads running scoped internal engagements where findings fail closed; the orchestration layer that treats unproven findings as errors. (MIT) |
 | [bountyproof](https://github.com/jorge-asenjo/bountyproof) | 0 | 2026 | 2026-12-22 ✅ | — Multi-agent bug-bounty pipeline for Claude Code: platform radar (HackerOne/Intigriti/YesWeHack) with scope-diff watching, a deterministic 1,279-line scope-guard before every network command, and an evidence judge that requires a benign alternative and a discriminating artifact before drafting a report. Used by bug bounty hunters automating the lead-to-report loop; the strictest open evidence gate in a bounty agent. (MIT) |
 | [REDLOG](https://github.com/guan4tou2/REDLOG) | 0 | 2026 | 2026-12-22 ✅ | — Tamper-evident operation logger for red teams: hash-chained SQLite recording of shell commands, mitmproxy HTTP traffic and screenshots per engagement, with pivot and anti-forensics auto-detection, scope monitoring and OpenTimestamps anchoring. Used by operators who need third-party-verifiable evidence trails; Ghostwriter-compatible event export. (MIT) |
 

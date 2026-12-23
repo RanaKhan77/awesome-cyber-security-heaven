@@ -1,6 +1,6 @@
 # 🧠 The AI Forge
 
-> **64 tools** · [← Back to the main list](../README.md) · Data verified **2026-12-23** (W224 +3: trend-batch + reconcile) (re-verified monthly)
+> **65 tools** · [← Back to the main list](../README.md) · Data verified **2026-12-23** (W225 +1: trend-batch) (re-verified monthly)
 
 ## Curator's notes
 
@@ -8,7 +8,7 @@ The AI-labour realm — security tools that put an LLM to work: red-team agents,
 
 ## Maintenance snapshot (2026-12-23)
 
-- **Active in the last 30 days:** 37 of 43 tracked GitHub repos (86%)
+- **Active in the last 30 days:** 38 of 44 tracked GitHub repos (86%)
 - **Quiet classics (no push in 12+ months, still listed):** none
 - **Earliest entries:** PentestGPT (2023), promptfoo (2023), garak (2023)
 
@@ -71,6 +71,7 @@ The AI-labour realm — security tools that put an LLM to work: red-team agents,
 | [WonderSuite Ai Bug Bounty](https://github.com/sfr-development/WonderSuite-Ai-Bug-Bounty) | 51 | 2026 | 2026-10-26 ✅ | — desktop-native AI offensive research engine with stealth browser and MCP agents. Used by bug bounty researchers automating recon-to-report workflows; the desktop AI engine for offensive research. (MIT) |
 | [ARTEX](https://github.com/BaaRai/ARTEX) | 30.0k | 2026 | 2026-12-03 ✅ | — self-hosted multi-agent LLM pentest platform: a planner chains attacks across a shared asset graph while workers run real tools behind a recording proxy and approval gates, with typed evidence at every step. Used by red teams running supervised multi-agent engagements; the restored original ARTEX orchestrator, active again at scale. (AGPL-3.0, copyleft) |
 | [ARTEX-CC](https://github.com/SREsAreHumanToo/ARTEX-CC) | 642 | 2026 | 2026-12-23 ✅ | — Runs upstream ARTEX's pentest model through your Claude subscription: 73 MCP tools cover asset graph, finding management, coverage recording, traffic capture and reports, with no separate API key. Used by hunters driving ARTEX's hands from their own Claude seat; the MCP bridge from a subscription to a full pentest platform. (AGPL-3.0, copyleft) |
+| [myrtia](https://github.com/francordel/myrtia) | 41 | 2026 | 2026-12-18 ✅ | — Agent-native red teaming for LLMs: a council of attacker models deliberating live over 18 attack packs with garak/PyRIT/HarmBench corpora. Used by AI-security engineers probing model robustness with multi-agent debate; the council-of-attackers console that labels judge scores as signals, not vulnerabilities. (Apache-2.0) |
 | [Xorcise](https://github.com/xorcise-ai/xorcise) | 32 | 2026 | 2026-10-30 ✅ | — runs cyber-AI agents against prepared missions in isolated environments, with OpenTelemetry-based observability. Used by teams evaluating agent capability and safety before deployment; the open gym for offensive AI agents. (Apache-2.0) |
 | [ReClass.NET-MCP](https://github.com/NateWeav/ReClass.NET-MCP) | 25 | 2025 | 2025-12-31 ⏳ | — MCP integration for ReClass.NET that exposes memory read/write, class/node management, and process inspection to AI coding assistants. Used by reverse engineers; an experimental bridge between LLM tooling and live memory analysis. |
 | [ida-mcp](https://github.com/HexRaysSA/ida-mcp) | 1.7k | 2026 | 2026-10-28 ✅ | — the official Hex-Rays MCP server for IDA Pro: exposes decompilation, disassembly and cross-references to AI agents for assisted reverse engineering. Used by reverse engineers pairing LLMs with the industry-standard disassembler; the vendor-official bridge between agents and IDA. (MIT) |

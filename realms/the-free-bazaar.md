@@ -1,6 +1,6 @@
 # 🆓 The Free Bazaar
 
-> **57 tools** · [← Back to the main list](../README.md) · Data verified **2026-12-23** (W224 +1: trend-batch)
+> **58 tools** · [← Back to the main list](../README.md) · Data verified **2026-12-23** (W225 +1: trend-batch)
 
 ## Curator's notes
 
@@ -8,7 +8,7 @@ Free-tier services and keyless data — the APIs and feeds you can call today wi
 
 ## Maintenance snapshot (2026-12-23)
 
-- **Active in the last 30 days:** 16 of 26 tracked GitHub repos (62%)
+- **Active in the last 30 days:** 17 of 27 tracked GitHub repos (63%)
 - **Quiet classics (no push in 12+ months, still listed):** EVTX-ATTACK-SAMPLES, Security Datasets, MITRE Cyber Analytics Repository, Boss of the SOC (BOTS), cyber-threat-intel-rss-feeds
 - **Earliest entries:** SecLists (2012), Awesome Pentest (2014), Awesome Web Hacking (2015)
 
@@ -35,6 +35,7 @@ Free-tier services and keyless data — the APIs and feeds you can call today wi
 | [bounty-targets-data](https://github.com/arkadiyt/bounty-targets-data) | 4k | 2017 | 2026-11-14 ✅ | — hourly-updated data dumps of public bug bounty and VDP scopes from HackerOne, Bugcrowd, Intigriti and more, in machine-readable JSON. Used by bug hunters and recon pipelines tracking in-scope targets and scope changes automatically; the dataset most bounty automation is built on. (MIT, dataset) |
 | [Worldwide VDP](https://github.com/alfa-reza/worldwide-vdp) | 61 | 2026 | 2026-12-09 ✅ | Directory of 1,262 VDPs across 162 countries with safe-harbour and friction status, JSON source of truth. (CC BY-SA-4.0, dataset) |
 | [Awesome Hacker Search Engines](https://github.com/edoardottt/awesome-hacker-search-engines) | 11.7k | 2022 | 2026-12-22 ✅ | — Curated catalog of hacker search engines organized by recon phase: servers, vulnerabilities, exploits, attack surface, code, email, domains, URLs, DNS, certificates. Used by hunters picking the free lookup surface per phase; the search-engine map recon workflows start from. (MIT, curated list) |
+| [Awesome AI Pentesting](https://github.com/skyvanguard/awesome-ai-pentesting) | 157 | 2026 | 2026-12-19 ✅ | — Curated catalog of AI-pentesting tooling: 232 entries across autonomous agents, MCP security servers, vuln analysis, red/blue team and CTF solvers, with weekly link-CI demoting stale repos to an Unmaintained section. Used by engineers picking an AI agent or MCP server for security work; the maintained index of the AI-offense tooling wave. (MIT, curated list) |
 | [EVTX-ATTACK-SAMPLES](https://github.com/sbousseaden/EVTX-ATTACK-SAMPLES) | 2.6k | 2019 | 2023-01-24 ⏳ | — a large collection of real Windows event logs capturing ATT&CK techniques — test detections without a lab; frozen dataset by design. Used by detection engineers replaying attack artifacts in Windows event logs; the free sample corpus for rule testing. (GPL-3.0) |
 | [Destroylist](https://github.com/phishdestroy/destroylist) | 2k | 2025 | 2026-11-12 ✅ | — real-time phishing, scam and crypto-drainer domain blocklist: 205k+ manually curated plus 1M+ community-aggregated domains, DNS-verified and shipped as keyless hosts/AdGuard/RPZ/JSON feeds for any DNS firewall. Used by defenders blocking live phishing infrastructure at Pi-hole/AdGuard scale; the community blocklist for next-gen DNS filtering. (MIT) |
 | [Security Datasets](https://github.com/OTRF/Security-Datasets) | 1.8k | 2018 | 2024-03-20 ⏳ | — OTRF's library of pre-recorded adversary-emulation event logs (Mordor's successor home) for detection testing; frozen library by design. Used by detection engineers testing content against realistic telemetry; the free datasets for purple-team validation. |
