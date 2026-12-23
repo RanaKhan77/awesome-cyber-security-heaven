@@ -1,14 +1,14 @@
 {
  "generated": "2026-12-23",
  "source": "realms/ (W191 regeneration after 16-tool trend batch + ARTEX re-point)",
- "total_entries": 1534,
+ "total_entries": 1535,
  "entries": [
   {
    "name": "PayloadsAllTheThings",
    "url": "https://github.com/swisskyrepo/PayloadsAllTheThings",
    "section": "The Academy",
    "subsection": "",
-   "description": "the curated payload and methodology repo \u2014 copy, paste, understand, learn. Used by pentesters grabbing working payloads fast; the community cookbook for every a..."
+   "description": "the curated payload and methodology repo — copy, paste, understand, learn. Used by pentesters grabbing working payloads fast; the community cookbook for every a..."
   },
   {
    "name": "GTFOBins",
@@ -260,7 +260,7 @@
    "url": "https://www.youtube.com/@LiveOverflow",
    "section": "The Academy",
    "subsection": "",
-   "description": "deep-dive security videos that explain why things break \u2014 the channel every hacker watched. Used by learners building deep intuition for exploitation; the free ..."
+   "description": "deep-dive security videos that explain why things break — the channel every hacker watched. Used by learners building deep intuition for exploitation; the free ..."
   },
   {
    "name": "OWASP API Security Project",
@@ -281,7 +281,7 @@
    "url": "https://owasp.org/www-project-web-security-testing-guide/",
    "section": "The Academy",
    "subsection": "",
-   "description": "the Web Security Testing Guide \u2014 the methodology standard for thorough assessments. Used by auditors and pentesters as the canonical assessment methodology; the..."
+   "description": "the Web Security Testing Guide — the methodology standard for thorough assessments. Used by auditors and pentesters as the canonical assessment methodology; the..."
   },
   {
    "name": "PortSwigger Web Security Academy",
@@ -309,7 +309,7 @@
    "url": "https://www.hoppersroppers.org/",
    "section": "The Academy",
    "subsection": "",
-   "description": "free structured courses from computing fundamentals to security \u2014 the patient beginner's path. Used by beginners building computing and security fundamentals; t..."
+   "description": "free structured courses from computing fundamentals to security — the patient beginner's path. Used by beginners building computing and security fundamentals; t..."
   },
   {
    "name": "SEED Labs",
@@ -431,7 +431,7 @@
    "description": "Former Cisco instructor producing cybersecurity, networking, and career content plus expert interviews. Used by aspiring and practicing professionals; a widely ..."
   },
   {
-   "name": "Kim Zetter\u2019s Zero Day",
+   "name": "Kim Zetter’s Zero Day",
    "url": "https://www.zetter-zeroday.com/",
    "section": "The Academy",
    "subsection": "",
@@ -508,7 +508,7 @@
    "description": "A thorough guide explaining cross-site scripting types, causes, and defenses. Used by developers and testers; a clear reference for understanding XSS."
   },
   {
-   "name": "Cross-Site Scripting \u2013 Application Security \u2013 Google",
+   "name": "Cross-Site Scripting – Application Security – Google",
    "url": "https://www.google.com/intl/sw/about/appsecurity/learning/xss/",
    "section": "The Academy",
    "subsection": "",
@@ -627,7 +627,7 @@
    "description": "A blog advisory on Java and Python FTP injection flaws enabling firewall bypass. Used by security researchers; a notable write-up on protocol injection."
   },
   {
-   "name": "SMTP over XXE \u2212 how to send emails using Java's XML parser",
+   "name": "SMTP over XXE − how to send emails using Java's XML parser",
    "url": "https://shiftordie.de/blog/2017/02/18/smtp-over-xxe/",
    "section": "The Academy",
    "subsection": "",
@@ -893,7 +893,7 @@
    "description": "A recorded talk on deep dive dark web OSINT by Kirby Plessas. Used by OSINT investigators; a video learning resource on dark web research."
   },
   {
-   "name": "The most complete guide to finding anyone\u2019s email",
+   "name": "The most complete guide to finding anyone’s email",
    "url": "https://www.blurbiz.io/blog/the-most-complete-guide-to-finding-anyones-email",
    "section": "The Academy",
    "subsection": "",
@@ -1040,7 +1040,7 @@
    "description": "A W3C WebAppSec GitHub issue discussing protections against dynamic module import in CSP. Used by standards followers and researchers; an authoritative design d..."
   },
   {
-   "name": "Airbnb \u2013 When Bypassing JSON Encoding, XSS Filter, WAF, CSP, and Auditor turns into Eight Vulnerabilities",
+   "name": "Airbnb – When Bypassing JSON Encoding, XSS Filter, WAF, CSP, and Auditor turns into Eight Vulnerabilities",
    "url": "https://buer.haus/2017/03/08/airbnb-when-bypassing-json-encoding-xss-filter-waf-csp-and-auditor-turns-into-eight-vulnerabilities/",
    "section": "The Academy",
    "subsection": "",
@@ -1089,7 +1089,7 @@
    "description": "A Zhihu article covering neat tricks to bypass CSRF protection mechanisms. Used by web pentesters; a Chinese-language technique collection on CSRF evasion."
   },
   {
-   "name": "If HttpOnly You Could Still CSRF\u2026 Of CORS you can!",
+   "name": "If HttpOnly You Could Still CSRF… Of CORS you can!",
    "url": "https://medium.com/@_graphx/if-httponly-you-could-still-csrf-of-cors-you-can-5d7ee2c7443",
    "section": "The Academy",
    "subsection": "",
@@ -1222,7 +1222,7 @@
    "description": "A write-up of an XSS in Google Colaboratory plus a CSP bypass. Used by bug-bounty hunters; a real-world case study of defense evasion."
   },
   {
-   "name": "XSS-Auditor \u2014 the protector of unprotected and the deceiver of protected.",
+   "name": "XSS-Auditor — the protector of unprotected and the deceiver of protected.",
    "url": "https://medium.com/bugbountywriteup/xss-auditor-the-protector-of-unprotected-f900a5e15b7b",
    "section": "The Academy",
    "subsection": "",
@@ -1362,7 +1362,7 @@
    "description": "A HackerOne report of an SSRF in Exchange leading to root access on all instances. Used by bug-bounty hunters; a high-impact real-world disclosure."
   },
   {
-   "name": "Into the Borg \u2013 SSRF inside Google production network",
+   "name": "Into the Borg – SSRF inside Google production network",
    "url": "https://opnsec.com/2018/07/into-the-borg-ssrf-inside-google-production-network/",
    "section": "The Academy",
    "subsection": "",
@@ -1425,7 +1425,7 @@
    "description": "A write-up of stored XSS and SSRF in Google via the Dataset Publishing Language. Used by bug-bounty hunters; a concrete real-world disclosure."
   },
   {
-   "name": "How I hacked Google\u2019s bug tracking system itself for $15,600 in bounties",
+   "name": "How I hacked Google’s bug tracking system itself for $15,600 in bounties",
    "url": "https://medium.com/free-code-camp/messing-with-the-google-buganizer-system-for-15-600-in-bounties-58f86cc9f9a5",
    "section": "The Academy",
    "subsection": "",
@@ -1446,7 +1446,7 @@
    "description": "A PortSwigger research post on JSON hijacking for the modern web. Used by web security researchers; a deep technical write-up."
   },
   {
-   "name": "\u041e\u0441\u043e\u0431\u0435\u043d\u043d\u043e\u0441\u0442\u0438 Safari \u0432 client-side \u0430\u0442\u0430\u043a\u0430\u0445",
+   "name": "Особенности Safari в client-side атаках",
    "url": "https://bo0om.ru/safari-client-side",
    "section": "The Academy",
    "subsection": "",
@@ -1502,7 +1502,7 @@
    "description": "HackerOne report showing arbitrary IPC messages via overriding Function.prototype.apply. Used by browser bug hunters; a real-world vulnerability disclosure writ..."
   },
   {
-   "name": "SSD Advisory \u2013 Chrome Turbofan Remote Code Execution",
+   "name": "SSD Advisory – Chrome Turbofan Remote Code Execution",
    "url": "https://blogs.securiteam.com/index.php/archives/3379",
    "section": "The Academy",
    "subsection": "",
@@ -1768,7 +1768,7 @@
    "description": "Write-up of exploiting ACME TLS-SNI-01 to issue Let's Encrypt certs for any domain via shared hosting. Used by researchers; a notable protocol flaw case study."
   },
   {
-   "name": "TL:DR: VPN leaks users\u2019 IPs via WebRTC. I\u2019ve tested seventy VPN providers and 16 of them leaks users\u2019 IPs via WebRTC (23%)",
+   "name": "TL:DR: VPN leaks users’ IPs via WebRTC. I’ve tested seventy VPN providers and 16 of them leaks users’ IPs via WebRTC (23%)",
    "url": "https://voidsec.com/vpn-leak/",
    "section": "The Academy",
    "subsection": "",
@@ -1849,7 +1849,7 @@
    "url": "https://github.com/morluto/rea",
    "section": "The AI Forge",
    "subsection": "",
-   "description": "open-source MCP coding agent that reproduces any web app's features from a live URL \u2014 the viral reference for agentic AI engineering, MCP-native and self-hosted..."
+   "description": "open-source MCP coding agent that reproduces any web app's features from a live URL — the viral reference for agentic AI engineering, MCP-native and self-hosted..."
   },
   {
    "name": "strix",
@@ -1898,7 +1898,7 @@
    "url": "https://github.com/SnailSploit/Claude-Red",
    "section": "The AI Forge",
    "subsection": "",
-   "description": "curated library of offensive-security skills for Claude Code \u2014 recon, exploitation and post-exploitation skill modules behind a red-team CLI wrapper. Used by pe..."
+   "description": "curated library of offensive-security skills for Claude Code — recon, exploitation and post-exploitation skill modules behind a red-team CLI wrapper. Used by pe..."
   },
   {
    "name": "Shannon",
@@ -1926,7 +1926,7 @@
    "url": "https://github.com/samugit83/redamon",
    "section": "The AI Forge",
    "subsection": "",
-   "description": "autonomous AI pentest framework chaining recon \u2192 exploit \u2192 triage \u2192 code-fix with human approval gates, a Neo4j attack-surface graph and bidirectional MCP suppo..."
+   "description": "autonomous AI pentest framework chaining recon → exploit → triage → code-fix with human approval gates, a Neo4j attack-surface graph and bidirectional MCP suppo..."
   },
   {
    "name": "redcell",
@@ -1954,7 +1954,7 @@
    "url": "https://github.com/google/mantis",
    "section": "The AI Forge",
    "subsection": "",
-   "description": "Google's ADK-based toolkit that lets AI coding agents autonomously find, reproduce and patch vulnerabilities in source code \u2014 LLM-driven SAST with a severity-ca..."
+   "description": "Google's ADK-based toolkit that lets AI coding agents autonomously find, reproduce and patch vulnerabilities in source code — LLM-driven SAST with a severity-ca..."
   },
   {
    "name": "codex-security",
@@ -2241,7 +2241,7 @@
    "url": "https://github.com/robertdavidgraham/masscan",
    "section": "The Armory",
    "subsection": "",
-   "description": "the fastest TCP port scanner on earth; scan the whole internet in minutes \u2014 on networks you're authorized to test. Used by researchers and recon teams for inter..."
+   "description": "the fastest TCP port scanner on earth; scan the whole internet in minutes — on networks you're authorized to test. Used by researchers and recon teams for inter..."
   },
   {
    "name": "MobSF",
@@ -2290,7 +2290,7 @@
    "url": "https://github.com/zaproxy/zaproxy",
    "section": "The Armory",
    "subsection": "",
-   "description": "the open-source intercepting proxy and scanner \u2014 a full free Burp alternative with CI/CD integration and a big add-on ecosystem. Used by web pentesters, QA team..."
+   "description": "the open-source intercepting proxy and scanner — a full free Burp alternative with CI/CD integration and a big add-on ecosystem. Used by web pentesters, QA team..."
   },
   {
    "name": "Evilginx2",
@@ -2402,7 +2402,7 @@
    "url": "https://github.com/sensepost/objection",
    "section": "The Armory",
    "subsection": "",
-   "description": "Frida-powered runtime exploration toolkit for mobile apps \u2014 inspect and manipulate iOS/Android at runtime. Used by mobile pentesters for runtime exploration wit..."
+   "description": "Frida-powered runtime exploration toolkit for mobile apps — inspect and manipulate iOS/Android at runtime. Used by mobile pentesters for runtime exploration wit..."
   },
   {
    "name": "BYOB (Build Your Own Botnet)",
@@ -2451,7 +2451,7 @@
    "url": "https://github.com/aircrack-ng/aircrack-ng",
    "section": "The Armory",
    "subsection": "",
-   "description": "the complete WiFi security audit suite: capture, inject and audit \u2014 the wireless standard for two decades. Used by WiFi security auditors worldwide; the complet..."
+   "description": "the complete WiFi security audit suite: capture, inject and audit — the wireless standard for two decades. Used by WiFi security auditors worldwide; the complet..."
   },
   {
    "name": "MITRE Caldera",
@@ -2472,7 +2472,7 @@
    "url": "https://github.com/urbanadventurer/WhatWeb",
    "section": "The Armory",
    "subsection": "",
-   "description": "identifies what a website is built with \u2014 frameworks, CMSs, servers and versions \u2014 in one command. Used by recon teams to fingerprint what a site runs on; the s..."
+   "description": "identifies what a website is built with — frameworks, CMSs, servers and versions — in one command. Used by recon teams to fingerprint what a site runs on; the s..."
   },
   {
    "name": "Responder",
@@ -2626,7 +2626,7 @@
    "url": "https://github.com/internetwache/GitTools",
    "section": "The Armory",
    "subsection": "",
-   "description": "recovers an exposed `.git` directory into full source and commit history \u2014 audit your servers before attackers do. Used by bug bounty hunters to recover exposed..."
+   "description": "recovers an exposed `.git` directory into full source and commit history — audit your servers before attackers do. Used by bug bounty hunters to recover exposed..."
   },
   {
    "name": "tplmap",
@@ -2731,7 +2731,7 @@
    "url": "https://github.com/Ettercap/ettercap",
    "section": "The Armory",
    "subsection": "",
-   "description": "the veteran MITM analysis suite for ARP poisoning, sniffing and protocol dissection \u2014 bettercap's classic sibling. Used by network pentesters and students learn..."
+   "description": "the veteran MITM analysis suite for ARP poisoning, sniffing and protocol dissection — bettercap's classic sibling. Used by network pentesters and students learn..."
   },
   {
    "name": "Slowloris",
@@ -2948,7 +2948,7 @@
    "url": "https://github.com/wireghoul/graudit",
    "section": "The Armory",
    "subsection": "",
-   "description": "grep-based rough source-code auditor: one shell script + 26 regex signature databases (php, sql, xss, secrets, java, python\u2026) for first-pass static review. Used..."
+   "description": "grep-based rough source-code auditor: one shell script + 26 regex signature databases (php, sql, xss, secrets, java, python…) for first-pass static review. Used..."
   },
   {
    "name": "ctftool",
@@ -2965,7 +2965,7 @@
    "description": "self-hosted API-security platform that builds a continuous API inventory from mirrored runtime traffic and runs business-logic tests (BOLA, BFLA, OWASP API Top ..."
   },
   {
-   "name": "Iait\u014d",
+   "name": "Iaitō",
    "url": "https://github.com/hteso/iaito",
    "section": "The Armory",
    "subsection": "",
@@ -3102,7 +3102,7 @@
    "url": "https://github.com/goshs-labs/goshs",
    "section": "The Armory",
    "subsection": "",
-   "description": "hardened HTTP file-transfer server built for engagements: upload/download, authentication, access control and TLS \u2014 the modern replacement for `python -m http.s..."
+   "description": "hardened HTTP file-transfer server built for engagements: upload/download, authentication, access control and TLS — the modern replacement for `python -m http.s..."
   },
   {
    "name": "BYOVD Research",
@@ -3158,7 +3158,7 @@
    "url": "https://github.com/h5i-dev/h5i",
    "section": "The Armory",
    "subsection": "",
-   "description": "agent-native web-security workspace: deterministic recon, secrets scanning, DOM post-message auditing and CI regression checks \u2014 fully usable without any LLM ke..."
+   "description": "agent-native web-security workspace: deterministic recon, secrets scanning, DOM post-message auditing and CI regression checks — fully usable without any LLM ke..."
   },
   {
    "name": "KillerBee",
@@ -3277,7 +3277,7 @@
    "url": "https://github.com/Ostorlab/oxo",
    "section": "The Armory",
    "subsection": "",
-   "description": "pip-installable security-scanning orchestrator that composes Docker-image agents (nmap, nuclei, ZAP, subfinder\u2026) into typed asset scan graphs with a CLI + Graph..."
+   "description": "pip-installable security-scanning orchestrator that composes Docker-image agents (nmap, nuclei, ZAP, subfinder…) into typed asset scan graphs with a CLI + Graph..."
   },
   {
    "name": "bXSS",
@@ -3403,7 +3403,7 @@
    "url": "https://github.com/clickswave/crossfyre-toolchain",
    "section": "The Armory",
    "subsection": "",
-   "description": "Recon-to-scan toolchain of five Rust engines \u2014 subdomain discovery, port scanning, content fuzzing, fingerprinting and vulnerability checks \u2014 plus a self-hosted..."
+   "description": "Recon-to-scan toolchain of five Rust engines — subdomain discovery, port scanning, content fuzzing, fingerprinting and vulnerability checks — plus a self-hosted..."
   },
   {
    "name": "pphack",
@@ -3536,7 +3536,7 @@
    "url": "https://github.com/slayzbsss/Hakscan",
    "section": "The Armory",
    "subsection": "",
-   "description": "Fast, self-contained vulnerability scanner shipped as a single Go binary \u2014 covers web apps, APKs and binaries, extensible with JSON and nuclei YAML templates. U..."
+   "description": "Fast, self-contained vulnerability scanner shipped as a single Go binary — covers web apps, APKs and binaries, extensible with JSON and nuclei YAML templates. U..."
   },
   {
    "name": "Sniper",
@@ -3697,7 +3697,7 @@
    "url": "https://github.com/soliofski/SoliTools",
    "section": "The Armory",
    "subsection": "",
-   "description": "High-accuracy web security scanner in Go built on the rule that a finding must be worth a human's time \u2014 precision beats recall at every decision point. Used by..."
+   "description": "High-accuracy web security scanner in Go built on the rule that a finding must be worth a human's time — precision beats recall at every decision point. Used by..."
   },
   {
    "name": "sqli-scanner",
@@ -4208,7 +4208,7 @@
    "url": "https://github.com/drwetter/testssl.sh",
    "section": "The Bastion",
    "subsection": "",
-   "description": "command-line TLS/SSL configuration auditor: protocols, ciphers, chains, vulnerabilities, grading \u2014 no agent required. Used by TLS auditors and pentesters everyw..."
+   "description": "command-line TLS/SSL configuration auditor: protocols, ciphers, chains, vulnerabilities, grading — no agent required. Used by TLS auditors and pentesters everyw..."
   },
   {
    "name": "ClamAV",
@@ -4250,7 +4250,7 @@
    "url": "https://github.com/opnsense/core",
    "section": "The Bastion",
    "subsection": "",
-   "description": "open-source firewall/router distro with IDS, VPN and reporting \u2014 a pfSense successor built on HardenedBSD. Used by network administrators as a full open-source ..."
+   "description": "open-source firewall/router distro with IDS, VPN and reporting — a pfSense successor built on HardenedBSD. Used by network administrators as a full open-source ..."
   },
   {
    "name": "CISO Assistant",
@@ -4635,14 +4635,14 @@
    "url": "https://github.com/mxrch/GHunt",
    "section": "The Cartographers",
    "subsection": "",
-   "description": "investigate a Google account's public footprint (photos, reviews, services) from an email \u2014 for authorized OSINT; respect ToS. Used by OSINT investigators profi..."
+   "description": "investigate a Google account's public footprint (photos, reviews, services) from an email — for authorized OSINT; respect ToS. Used by OSINT investigators profi..."
   },
   {
    "name": "theHarvester",
    "url": "https://github.com/laramies/theHarvester",
    "section": "The Cartographers",
    "subsection": "",
-   "description": "emails, subdomains, hosts and names from public sources \u2014 the OSINT starter kit. Used by pentesters in the recon phase harvesting emails, names and subdomains; ..."
+   "description": "emails, subdomains, hosts and names from public sources — the OSINT starter kit. Used by pentesters in the recon phase harvesting emails, names and subdomains; ..."
   },
   {
    "name": "katana",
@@ -4698,7 +4698,7 @@
    "url": "https://github.com/blacklanternsecurity/bbot",
    "section": "The Cartographers",
    "subsection": "",
-   "description": "recursive, modular OSINT/scanning framework \u2014 spider the whole attack surface with one command. Used by attack-surface teams running modular, recursive recon; t..."
+   "description": "recursive, modular OSINT/scanning framework — spider the whole attack surface with one command. Used by attack-surface teams running modular, recursive recon; t..."
   },
   {
    "name": "httpx",
@@ -4726,7 +4726,7 @@
    "url": "https://github.com/six2dez/reconftw",
    "section": "The Cartographers",
    "subsection": "",
-   "description": "fully automated recon framework orchestrating ~100 external tools (subfinder, nuclei, nmap, gitleaks\u2026) into one configurable pipeline with OSINT, cloud-enum and..."
+   "description": "fully automated recon framework orchestrating ~100 external tools (subfinder, nuclei, nmap, gitleaks…) into one configurable pipeline with OSINT, cloud-enum and..."
   },
   {
    "name": "feroxbuster",
@@ -4740,7 +4740,7 @@
    "url": "https://github.com/xmendez/wfuzz",
    "section": "The Cartographers",
    "subsection": "",
-   "description": "the web fuzzer that replaces any part of a request with a payload \u2014 parameters, headers, paths, verbs. Used by web pentesters fuzzing any part of an HTTP reques..."
+   "description": "the web fuzzer that replaces any part of a request with a payload — parameters, headers, paths, verbs. Used by web pentesters fuzzing any part of an HTTP reques..."
   },
   {
    "name": "naabu",
@@ -4950,7 +4950,7 @@
    "url": "https://github.com/codingo/VHostScan",
    "section": "The Cartographers",
    "subsection": "",
-   "description": "enumerates virtual hosts on a shared IP \u2014 discover the neighbors your target lives with. Used by pentesters discovering virtual hosts on shared infrastructure; ..."
+   "description": "enumerates virtual hosts on a shared IP — discover the neighbors your target lives with. Used by pentesters discovering virtual hosts on shared infrastructure; ..."
   },
   {
    "name": "Awesome Censys Queries",
@@ -4992,7 +4992,7 @@
    "url": "https://github.com/edoardottt/lit-bb-hack-tools",
    "section": "The Cartographers",
    "subsection": "",
-   "description": "monorepo of 26 small stdin/stdout CLI utilities that reshape and pivot recon output \u2014 subdomain-takeover checks, redirect chains, JS and parameter mining. Used ..."
+   "description": "monorepo of 26 small stdin/stdout CLI utilities that reshape and pivot recon output — subdomain-takeover checks, redirect chains, JS and parameter mining. Used ..."
   },
   {
    "name": "nerva",
@@ -5034,7 +5034,7 @@
    "url": "https://github.com/mdpsec/huntdeck",
    "section": "The Cartographers",
    "subsection": "",
-   "description": "self-hosted bug bounty scope tracker: pulls your HackerOne, Bugcrowd, Intigriti and YesWeHack programs with your own credentials and ranks what changed \u2014 new sc..."
+   "description": "self-hosted bug bounty scope tracker: pulls your HackerOne, Bugcrowd, Intigriti and YesWeHack programs with your own credentials and ranks what changed — new sc..."
   },
   {
    "name": "reKover",
@@ -5139,7 +5139,7 @@
    "url": "https://digi.ninja/projects/cewl.php",
    "section": "The Cartographers",
    "subsection": "",
-   "description": "custom wordlist generation by spidering target sites \u2014 the content-aware dictionary for authorized assessments. Used by pentesters building custom wordlists fro..."
+   "description": "custom wordlist generation by spidering target sites — the content-aware dictionary for authorized assessments. Used by pentesters building custom wordlists fro..."
   },
   {
    "name": "DNSdumpster",
@@ -5230,7 +5230,7 @@
    "url": "https://github.com/projectdiscovery/awesome-search-queries",
    "section": "The Cartographers",
    "subsection": "",
-   "description": "community-curated search queries for specific products \u2014 Grafana, Jenkins, Kubernetes dashboards and more \u2014 ready to paste into any search engine for exposure h..."
+   "description": "community-curated search queries for specific products — Grafana, Jenkins, Kubernetes dashboards and more — ready to paste into any search engine for exposure h..."
   },
   {
    "name": "knockpy",
@@ -5748,7 +5748,7 @@
    "url": "https://github.com/nccgroup/ScoutSuite",
    "section": "The Foundry",
    "subsection": "",
-   "description": "the classic multi-cloud security auditor with a friendly HTML report \u2014 quiet upstream, still the reference. Used by cloud auditors assessing multi-cloud securit..."
+   "description": "the classic multi-cloud security auditor with a friendly HTML report — quiet upstream, still the reference. Used by cloud auditors assessing multi-cloud securit..."
   },
   {
    "name": "Brakeman",
@@ -6084,7 +6084,7 @@
    "url": "https://github.com/danielmiessler/SecLists",
    "section": "The Free Bazaar",
    "subsection": "",
-   "description": "the security tester's wordlist collection: usernames, passwords, URLs, fuzz payloads \u2014 the one corpus everyone uses. Used by every pentester and bug hunter for ..."
+   "description": "the security tester's wordlist collection: usernames, passwords, URLs, fuzz payloads — the one corpus everyone uses. Used by every pentester and bug hunter for ..."
   },
   {
    "name": "Awesome Pentest",
@@ -6126,7 +6126,7 @@
    "url": "https://github.com/sbousseaden/EVTX-ATTACK-SAMPLES",
    "section": "The Free Bazaar",
    "subsection": "",
-   "description": "a large collection of real Windows event logs capturing ATT&CK techniques \u2014 test detections without a lab; frozen dataset by design. Used by detection engineers..."
+   "description": "a large collection of real Windows event logs capturing ATT&CK techniques — test detections without a lab; frozen dataset by design. Used by detection engineers..."
   },
   {
    "name": "Destroylist",
@@ -6301,7 +6301,7 @@
    "url": "https://www.first.org/epss",
    "section": "The Free Bazaar",
    "subsection": "",
-   "description": "exploit-prediction scores for every CVE \u2014 probability-based patch prioritization, free data. Used by risk teams scoring exploitation probability for patch prior..."
+   "description": "exploit-prediction scores for every CVE — probability-based patch prioritization, free data. Used by risk teams scoring exploitation probability for patch prior..."
   },
   {
    "name": "GreyNoise",
@@ -6329,7 +6329,7 @@
    "url": "https://nvd.nist.gov",
    "section": "The Free Bazaar",
    "subsection": "",
-   "description": "the National Vulnerability Database feeds and API (free API key) \u2014 the backbone of CVE enrichment. Used by every security team for CVE enrichment; the free NIST..."
+   "description": "the National Vulnerability Database feeds and API (free API key) — the backbone of CVE enrichment. Used by every security team for CVE enrichment; the free NIST..."
   },
   {
    "name": "OpenSanctions",
@@ -6469,7 +6469,7 @@
    "url": "https://github.com/elder-plinius/CL4R1T4S",
    "section": "The Oracle's Domain",
    "subsection": "",
-   "description": "the community archive of leaked and reverse-engineered system prompts from ChatGPT, Claude, Gemini, Grok, Cursor and other major models \u2014 provenance-tagged and ..."
+   "description": "the community archive of leaked and reverse-engineered system prompts from ChatGPT, Claude, Gemini, Grok, Cursor and other major models — provenance-tagged and ..."
   },
   {
    "name": "Awesome Threat Intelligence",
@@ -6525,7 +6525,7 @@
    "url": "https://github.com/protectai/modelscan",
    "section": "The Oracle's Domain",
    "subsection": "",
-   "description": "scan model files (pickle, safetensors) for malicious code before you load them \u2014 supply-chain defense for ML. Used by AI security teams scanning model files for..."
+   "description": "scan model files (pickle, safetensors) for malicious code before you load them — supply-chain defense for ML. Used by AI security teams scanning model files for..."
   },
   {
    "name": "Fickling",
@@ -6553,14 +6553,14 @@
    "url": "https://github.com/NVIDIA/SkillSpector",
    "section": "The Oracle's Domain",
    "subsection": "",
-   "description": "NVIDIA's security scanner for AI agent skills: detects vulnerabilities, malicious patterns and prompt injection in skills before you install them \u2014 their 31k-sk..."
+   "description": "NVIDIA's security scanner for AI agent skills: detects vulnerabilities, malicious patterns and prompt injection in skills before you install them — their 31k-sk..."
   },
   {
    "name": "AI-Infra-Guard",
    "url": "https://github.com/Tencent/AI-Infra-Guard",
    "section": "The Oracle's Domain",
    "subsection": "",
-   "description": "full-stack AI red-teaming platform that scans AI ecosystems \u2014 model-serving infrastructure like Ollama, vLLM and ComfyUI deployments \u2014 for exposed services, wea..."
+   "description": "full-stack AI red-teaming platform that scans AI ecosystems — model-serving infrastructure like Ollama, vLLM and ComfyUI deployments — for exposed services, wea..."
   },
   {
    "name": "agent-scan",
@@ -6735,7 +6735,7 @@
    "url": "https://github.com/RhinoSecurityLabs/cloudgoat",
    "section": "The Proving Grounds",
    "subsection": "",
-   "description": "Rhino Security's \"vulnerable by design\" AWS scenarios \u2014 deploy, attack, tear down. Used by cloud security learners practicing AWS attacks safely; Rhino Security..."
+   "description": "Rhino Security's \"vulnerable by design\" AWS scenarios — deploy, attack, tear down. Used by cloud security learners practicing AWS attacks safely; Rhino Security..."
   },
   {
    "name": "HEVD",
@@ -6868,7 +6868,7 @@
    "url": "https://github.com/adamdoupe/WackoPicko",
    "section": "The Proving Grounds",
    "subsection": "",
-   "description": "the vulnerable app built for testing vulnerability scanners \u2014 a frozen-by-design calibration target for your tooling. Used by researchers and instructors demons..."
+   "description": "the vulnerable app built for testing vulnerability scanners — a frozen-by-design calibration target for your tooling. Used by researchers and instructors demons..."
   },
   {
    "name": "lfi-labs",
@@ -7029,7 +7029,7 @@
    "url": "http://www.itsecgames.com/",
    "section": "The Proving Grounds",
    "subsection": "",
-   "description": "the \"buggy web application\" with 100+ vulnerability flavors \u2014 an old-school playground that still teaches. Used by instructors demonstrating 100+ web bug classe..."
+   "description": "the \"buggy web application\" with 100+ vulnerability flavors — an old-school playground that still teaches. Used by instructors demonstrating 100+ web bug classe..."
   },
   {
    "name": "Crackmes.one",
@@ -7064,7 +7064,7 @@
    "url": "https://ctftime.org",
    "section": "The Proving Grounds",
    "subsection": "",
-   "description": "the global CTF calendar, team rankings and writeup index \u2014 the hub of the sport. Used by CTF teams tracking events and rankings worldwide; the free calendar of ..."
+   "description": "the global CTF calendar, team rankings and writeup index — the hub of the sport. Used by CTF teams tracking events and rankings worldwide; the free calendar of ..."
   },
   {
    "name": "CyberDefenders",
@@ -7134,7 +7134,7 @@
    "url": "https://hackxor.net/",
    "section": "The Proving Grounds",
    "subsection": "",
-   "description": "a realistic web-app hacking game with a story arc \u2014 WebGoat with sharper teeth. Used by aspiring web hackers playing a realistic first-person hacking game; the ..."
+   "description": "a realistic web-app hacking game with a story arc — WebGoat with sharper teeth. Used by aspiring web hackers playing a realistic first-person hacking game; the ..."
   },
   {
    "name": "LetsDefend",
@@ -7190,7 +7190,7 @@
    "url": "https://picoctf.org",
    "section": "The Proving Grounds",
    "subsection": "",
-   "description": "CMU's beginner-friendly CTF \u2014 the best first flag anyone can capture. Used by high-school and university students in CMU's free beginner CTF; the on-ramp for co..."
+   "description": "CMU's beginner-friendly CTF — the best first flag anyone can capture. Used by high-school and university students in CMU's free beginner CTF; the on-ramp for co..."
   },
   {
    "name": "pwnable.kr",
@@ -7260,7 +7260,7 @@
    "url": "https://tryhackme.com",
    "section": "The Proving Grounds",
    "subsection": "",
-   "description": "guided rooms from your first command to advanced red/blue paths \u2014 the friendliest on-ramp. Used by newcomers learning security step by step; the guided-labs pla..."
+   "description": "guided rooms from your first command to advanced red/blue paths — the friendliest on-ramp. Used by newcomers learning security step by step; the guided-labs pla..."
   },
   {
    "name": "VulnHub",
@@ -7435,7 +7435,7 @@
    "url": "https://github.com/SigmaHQ/sigma",
    "section": "The Sentinel Ops",
    "subsection": "",
-   "description": "vendor-neutral SIEM detection rules \u2014 \"Snort for logs\", convertible to Splunk/Sentinel/Elastic. Used by detection engineers writing portable detection rules; th..."
+   "description": "vendor-neutral SIEM detection rules — \"Snort for logs\", convertible to Splunk/Sentinel/Elastic. Used by detection engineers writing portable detection rules; th..."
   },
   {
    "name": "awesome-honeypots",
@@ -7449,7 +7449,7 @@
    "url": "https://github.com/VirusTotal/yara",
    "section": "The Sentinel Ops",
    "subsection": "",
-   "description": "the pattern-matching language for malware identification \u2014 if you write detections, you write YARA. Used by malware analysts everywhere to classify samples; the..."
+   "description": "the pattern-matching language for malware identification — if you write detections, you write YARA. Used by malware analysts everywhere to classify samples; the..."
   },
   {
    "name": "Awesome Incident Response",
@@ -7512,7 +7512,7 @@
    "url": "https://github.com/DominicBreuker/pspy",
    "section": "The Sentinel Ops",
    "subsection": "",
-   "description": "watch process and file events on any Linux box without root \u2014 catch cron-based persistence in the act. Used by pentesters and CTF players watching process activ..."
+   "description": "watch process and file events on any Linux box without root — catch cron-based persistence in the act. Used by pentesters and CTF players watching process activ..."
   },
   {
    "name": "ThreatMapper",
@@ -7547,7 +7547,7 @@
    "url": "https://github.com/volatilityfoundation/volatility3",
    "section": "The Sentinel Ops",
    "subsection": "",
-   "description": "memory forensics framework \u2014 RAM malware has nowhere to hide. Used by DFIR analysts extracting artifacts from memory images; the framework that defined open mem..."
+   "description": "memory forensics framework — RAM malware has nowhere to hide. Used by DFIR analysts extracting artifacts from memory images; the framework that defined open mem..."
   },
   {
    "name": "BlueTeam-Tools",
@@ -7722,7 +7722,7 @@
    "url": "https://github.com/certsocietegenerale/FIR",
    "section": "The Sentinel Ops",
    "subsection": "",
-   "description": "Fast Incident Response from Soci\u00e9t\u00e9 G\u00e9n\u00e9rale: ticketing built for IR workflows. Used by incident-response teams managing cases; the open-source IR platform for ..."
+   "description": "Fast Incident Response from Société Générale: ticketing built for IR workflows. Used by incident-response teams managing cases; the open-source IR platform for ..."
   },
   {
    "name": "msticpy",
@@ -7771,7 +7771,7 @@
    "url": "https://github.com/hackademix/noscript",
    "section": "The Sentinel Ops",
    "subsection": "",
-   "description": "the browser extension that blocks JavaScript and plugin content by default \u2014 client-side hardening's origin story. Used by privacy-focused users blocking script..."
+   "description": "the browser extension that blocks JavaScript and plugin content by default — client-side hardening's origin story. Used by privacy-focused users blocking script..."
   },
   {
    "name": "ElastAlert2",
@@ -7827,7 +7827,7 @@
    "url": "https://github.com/activecm/rita",
    "section": "The Sentinel Ops",
    "subsection": "",
-   "description": "detects C2 beaconing in Zeek logs \u2014 traffic analysis that finds the quiet intruders. Used by threat hunters finding C2 beaconing in DNS and flows; the free open..."
+   "description": "detects C2 beaconing in Zeek logs — traffic analysis that finds the quiet intruders. Used by threat hunters finding C2 beaconing in DNS and flows; the free open..."
   },
   {
    "name": "malware-jail",
@@ -8086,7 +8086,7 @@
    "url": "https://github.com/soxoj/maigret",
    "section": "The Shadow Bureau",
    "subsection": "",
-   "description": "builds a full dossier from a single username across thousands of sites; powerful people-OSINT \u2014 authorized investigations only. Used by OSINT investigators gene..."
+   "description": "builds a full dossier from a single username across thousands of sites; powerful people-OSINT — authorized investigations only. Used by OSINT investigators gene..."
   },
   {
    "name": "changedetection.io",
@@ -8100,7 +8100,7 @@
    "url": "https://github.com/lissy93/web-check",
    "section": "The Shadow Bureau",
    "subsection": "",
-   "description": "all-in-one website OSINT dashboard \u2014 DNS, headers, tech, ports, TLS, whois and more \u2014 self-hostable in one Docker pull. Used by bug hunters and defenders gettin..."
+   "description": "all-in-one website OSINT dashboard — DNS, headers, tech, ports, TLS, whois and more — self-hostable in one Docker pull. Used by bug hunters and defenders gettin..."
   },
   {
    "name": "PhoneInfoga",
@@ -8114,7 +8114,7 @@
    "url": "https://github.com/Datalux/Osintgram",
    "section": "The Shadow Bureau",
    "subsection": "",
-   "description": "interactive Instagram OSINT (followers, public emails/phones, geotags, posting patterns); requires an Instagram account \u2014 authorized research only. Used by inve..."
+   "description": "interactive Instagram OSINT (followers, public emails/phones, geotags, posting patterns); requires an Instagram account — authorized research only. Used by inve..."
   },
   {
    "name": "Photon",
@@ -8226,14 +8226,14 @@
    "url": "https://github.com/bellingcat/telegram-phone-number-checker",
    "section": "The Shadow Bureau",
    "subsection": "",
-   "description": "check which phone numbers are connected to Telegram accounts and pull usernames and names; needs your own Telegram session \u2014 authorized research only. Used by i..."
+   "description": "check which phone numbers are connected to Telegram accounts and pull usernames and names; needs your own Telegram session — authorized research only. Used by i..."
   },
   {
    "name": "MailAccess",
    "url": "https://github.com/KatrielMoses/MailAccess",
    "section": "The Shadow Bureau",
    "subsection": "",
-   "description": "email-exposure toolkit that flags breach appearances and stealer-log presence for an address \u2014 authorized investigations only. Used by investigators during auth..."
+   "description": "email-exposure toolkit that flags breach appearances and stealer-log presence for an address — authorized investigations only. Used by investigators during auth..."
   },
   {
    "name": "WhatBreach",
@@ -8268,7 +8268,7 @@
    "url": "https://github.com/soxoj/socid-extractor",
    "section": "The Shadow Bureau",
    "subsection": "",
-   "description": "the extraction engine behind Maigret: turn any profile URL into structured identifiers \u2014 internal user IDs, linked accounts and hidden page metadata. Used by OS..."
+   "description": "the extraction engine behind Maigret: turn any profile URL into structured identifiers — internal user IDs, linked accounts and hidden page metadata. Used by OS..."
   },
   {
    "name": "GitFive",
@@ -8331,7 +8331,7 @@
    "url": "https://github.com/vflame6/leaker",
    "section": "The Shadow Bureau",
    "subsection": "",
-   "description": "one terminal command, ten public breach databases \u2014 passive checks for whether an email or domain appears in known leaks. Used by OSINT researchers searching br..."
+   "description": "one terminal command, ten public breach databases — passive checks for whether an email or domain appears in known leaks. Used by OSINT researchers searching br..."
   },
   {
    "name": "SoIG",
@@ -8387,7 +8387,7 @@
    "url": "https://github.com/gl0bal01/intel-codex",
    "section": "The Shadow Bureau",
    "subsection": "",
-   "description": "Open-source field manual for OSINT, DFIR and cybersecurity investigations \u2014 operational SOPs, browsable online or clonable as an Obsidian vault. Used by OSINT i..."
+   "description": "Open-source field manual for OSINT, DFIR and cybersecurity investigations — operational SOPs, browsable online or clonable as an Obsidian vault. Used by OSINT i..."
   },
   {
    "name": "onion-links",
@@ -8443,7 +8443,7 @@
    "url": "https://ip.thc.org",
    "section": "The Shadow Bureau",
    "subsection": "",
-   "description": "free, keyless JSON API for reverse DNS, subdomain and CNAME lookups on any IP \u2014 the quick IP pivot. Used by analysts quickly checking IP reputation and attribut..."
+   "description": "free, keyless JSON API for reverse DNS, subdomain and CNAME lookups on any IP — the quick IP pivot. Used by analysts quickly checking IP reputation and attribut..."
   },
   {
    "name": "LeakLens",
@@ -9066,7 +9066,7 @@
    "url": "https://github.com/keepassxreboot/keepassxc",
    "section": "The Vault",
    "subsection": "",
-   "description": "cross-platform, offline, no-cloud password manager \u2014 the security-community standard. Used by security-conscious professionals storing credentials offline; the ..."
+   "description": "cross-platform, offline, no-cloud password manager — the security-community standard. Used by security-conscious professionals storing credentials offline; the ..."
   },
   {
    "name": "trufflehog",
@@ -9122,7 +9122,7 @@
    "url": "https://github.com/AlessandroZ/LaZagne",
    "section": "The Vault",
    "subsection": "",
-   "description": "audits which passwords your workstations remember \u2014 browsers, mail clients, OS stores \u2014 for authorized inventory and exposure checks only. Used by pentesters in..."
+   "description": "audits which passwords your workstations remember — browsers, mail clients, OS stores — for authorized inventory and exposure checks only. Used by pentesters in..."
   },
   {
    "name": "detect-secrets",
@@ -9304,7 +9304,7 @@
    "url": "https://github.com/projectdiscovery/uncover",
    "section": "The Watchtower",
    "subsection": "",
-   "description": "query exposed services across Shodan, Censys and friends in one sweep \u2014 the instant exposure check. Used by recon teams querying exposure across search engines ..."
+   "description": "query exposed services across Shodan, Censys and friends in one sweep — the instant exposure check. Used by recon teams querying exposure across search engines ..."
   },
   {
    "name": "OpenCVE",
@@ -9391,7 +9391,7 @@
    "description": "the open Suricata/Snort rule feed from Proofpoint; thousands of community-maintained detection rules. Used by Suricata and Snort defenders everywhere; the free ..."
   },
   {
-   "name": "ICHI \u2014 Internet Cyber Health Index",
+   "name": "ICHI — Internet Cyber Health Index",
    "url": "https://ichi.global",
    "section": "The Watchtower",
    "subsection": "",
@@ -9605,7 +9605,7 @@
    "url": "https://github.com/skylot/jadx",
    "section": "The Workshop",
    "subsection": "",
-   "description": "the standard Java/Android decompiler: dex-to-java source recovery with both GUI and CLI \u2014 the first stop for APK and JAR analysis. Used by Android reverse engin..."
+   "description": "the standard Java/Android decompiler: dex-to-java source recovery with both GUI and CLI — the first stop for APK and JAR analysis. Used by Android reverse engin..."
   },
   {
    "name": "x64dbg",
@@ -9640,14 +9640,14 @@
    "url": "https://github.com/openssl/openssl",
    "section": "The Workshop",
    "subsection": "",
-   "description": "the TLS library the internet runs on \u2014 and the CLI for keys, certs, CSRs and everything crypto. Used by literally everyone through the TLS it provides; the open..."
+   "description": "the TLS library the internet runs on — and the CLI for keys, certs, CSRs and everything crypto. Used by literally everyone through the TLS it provides; the open..."
   },
   {
    "name": "Apktool",
    "url": "https://github.com/iBotPeaches/Apktool",
    "section": "The Workshop",
    "subsection": "",
-   "description": "disassemble and rebuild Android APKs: decode resources to near-original form, patch smali, repackage and sign \u2014 the Android RE classic. Used by mobile pentester..."
+   "description": "disassemble and rebuild Android APKs: decode resources to near-original form, patch smali, repackage and sign — the Android RE classic. Used by mobile pentester..."
   },
   {
    "name": "radare2",
@@ -9668,7 +9668,7 @@
    "url": "https://github.com/Ciphey/Ciphey",
    "section": "The Workshop",
    "subsection": "",
-   "description": "automated decoder: paste ciphertext, get plaintext plus the method used \u2014 evidence triage in seconds. Used by CTF players and analysts auto-decoding ciphertext;..."
+   "description": "automated decoder: paste ciphertext, get plaintext plus the method used — evidence triage in seconds. Used by CTF players and analysts auto-decoding ciphertext;..."
   },
   {
    "name": "Cutter",
@@ -9703,7 +9703,7 @@
    "url": "https://github.com/secdev/scapy",
    "section": "The Workshop",
    "subsection": "",
-   "description": "packet crafting without limits: forge, sniff, dissect and send anything \u2014 the Python network Swiss-army knife. Used by network researchers crafting packets in P..."
+   "description": "packet crafting without limits: forge, sniff, dissect and send anything — the Python network Swiss-army knife. Used by network researchers crafting packets in P..."
   },
   {
    "name": "Detect It Easy",
@@ -9745,7 +9745,7 @@
    "url": "https://github.com/bee-san/pyWhat",
    "section": "The Workshop",
    "subsection": "",
-   "description": "identify anything: hashes, keys, URLs, PII \u2014 the \"what is this string?\" answer. Used by analysts identifying arbitrary blobs and strings; the free 'what is this..."
+   "description": "identify anything: hashes, keys, URLs, PII — the \"what is this string?\" answer. Used by analysts identifying arbitrary blobs and strings; the free 'what is this..."
   },
   {
    "name": "Faraday",
@@ -9857,7 +9857,7 @@
    "url": "https://github.com/jtpereyda/boofuzz",
    "section": "The Workshop",
    "subsection": "",
-   "description": "network protocol fuzzing framework descended from Sulley \u2014 script your protocol and hardware bug hunts. Used by protocol fuzzers finding crashes in network serv..."
+   "description": "network protocol fuzzing framework descended from Sulley — script your protocol and hardware bug hunts. Used by protocol fuzzers finding crashes in network serv..."
   },
   {
    "name": "ReClass.NET",
@@ -9899,7 +9899,7 @@
    "url": "https://github.com/reconmap/reconmap",
    "section": "The Workshop",
    "subsection": "",
-   "description": "Collaboration-first security-operations platform: plan engagements, run and parse recon commands, AI-assist the summaries and export client-ready reports \u2014 buil..."
+   "description": "Collaboration-first security-operations platform: plan engagements, run and parse recon commands, AI-assist the summaries and export client-ready reports — buil..."
   },
   {
    "name": "GnuPG",
@@ -10438,7 +10438,7 @@
    "url": "https://github.com/f0rw4rd/oida",
    "section": "The Armory",
    "subsection": "",
-   "description": "OT/ICS protocol scanner in the NetExec mold: one CLI to scan, fuzz and assess Modbus, OPC UA, Siemens S7, DNP3, BACnet, EtherNet/IP, HL7, DICOM and more \u2014 read-only by default, writes need --confirm. Used by industrial-security teams assessing authorized OT networks; the single-binary ICS assessment tool. (AGPL-3.0, copyleft)"
+   "description": "OT/ICS protocol scanner in the NetExec mold: one CLI to scan, fuzz and assess Modbus, OPC UA, Siemens S7, DNP3, BACnet, EtherNet/IP, HL7, DICOM and more — read-only by default, writes need --confirm. Used by industrial-security teams assessing authorized OT networks; the single-binary ICS assessment tool. (AGPL-3.0, copyleft)"
   },
   {
    "name": "REDLOG",
@@ -10466,7 +10466,7 @@
    "url": "https://github.com/hueristiq/xurlfind3r",
    "section": "The Cartographers",
    "subsection": "",
-   "description": "Passive URL discovery across Wayback and other public archives \u2014 stdin/stdout pipeline shape, JSONL output, no target contact. Used by recon pipelines collecting known URLs before active crawling; the hueristiq passive-URL finder. (MIT)"
+   "description": "Passive URL discovery across Wayback and other public archives — stdin/stdout pipeline shape, JSONL output, no target contact. Used by recon pipelines collecting known URLs before active crawling; the hueristiq passive-URL finder. (MIT)"
   },
   {
    "name": "AutoAR",
@@ -10515,7 +10515,7 @@
    "url": "https://github.com/PabloLec/RecoverPy",
    "section": "The Sentinel Ops",
    "subsection": "",
-   "description": "Recovers deleted files by searching raw partitions for byte patterns, inspecting matching blocks and saving what remains \u2014 no filesystem interpretation, just the blocks that are still there. Used by DFIR technicians salvaging remnants of deleted files; the block-level content recovery tool. (GPL-3.0, copyleft)"
+   "description": "Recovers deleted files by searching raw partitions for byte patterns, inspecting matching blocks and saving what remains — no filesystem interpretation, just the blocks that are still there. Used by DFIR technicians salvaging remnants of deleted files; the block-level content recovery tool. (GPL-3.0, copyleft)"
   },
   {
    "name": "0security",
@@ -10536,7 +10536,7 @@
    "url": "https://github.com/n1majne3/CyberPenda",
    "section": "The AI Forge",
    "subsection": "",
-   "description": "Self-hosted pentest-agent workbench that runs Codex, Claude Code or Pi runtimes behind project scope, approvals and a sandbox runner \u2014 ranked #3 on Tencent's TSecBench v1 agentic leaderboard. Used by red teams supervising agent pentests on their own hardware; the multi-runtime agent workbench. (MIT)"
+   "description": "Self-hosted pentest-agent workbench that runs Codex, Claude Code or Pi runtimes behind project scope, approvals and a sandbox runner — ranked #3 on Tencent's TSecBench v1 agentic leaderboard. Used by red teams supervising agent pentests on their own hardware; the multi-runtime agent workbench. (MIT)"
   },
   {
    "name": "WebKiller",
@@ -10557,7 +10557,7 @@
    "url": "https://github.com/alfa-reza/worldwide-vdp",
    "section": "The Free Bazaar",
    "subsection": "",
-   "description": "Curated directory of 1,262 vulnerability-disclosure programs across 162 countries \u2014 734 active VDPs and bug bounties with safe-harbour and submit-friction status, structured JSON as the single source of truth. Used by hunters picking disclosure targets by country and policy quality; the verification-dated VDP dataset. (CC BY-SA-4.0, dataset)"
+   "description": "Curated directory of 1,262 vulnerability-disclosure programs across 162 countries — 734 active VDPs and bug bounties with safe-harbour and submit-friction status, structured JSON as the single source of truth. Used by hunters picking disclosure targets by country and policy quality; the verification-dated VDP dataset. (CC BY-SA-4.0, dataset)"
   },
   {
    "name": "The BlackHAT Roadmap",
@@ -10592,7 +10592,7 @@
    "url": "https://github.com/n11xY/n1xYosint",
    "section": "The Shadow Bureau",
    "subsection": "",
-   "description": "async, plugin-based OSINT recon for usernames, emails, phones, names and domains \u2014 260+ sources with evidence-linked accounts and confidence scores. Used by investigators running multi-source identity sweeps; the pluggable tracker that k..."
+   "description": "async, plugin-based OSINT recon for usernames, emails, phones, names and domains — 260+ sources with evidence-linked accounts and confidence scores. Used by investigators running multi-source identity sweeps; the pluggable tracker that k..."
   },
   {
    "name": "google-dorks",
@@ -10735,6 +10735,13 @@
    "url": "https://github.com/webpro255/awesome-ai-agent-attacks",
    "section": "The Academy",
    "description": "Sourced timeline of real AI-agent attacks 2024-2026: 489 dated incidents with target, impact, root cause, CVE and citations, plus a taxonomy of 25 recurring patterns (config-as-code execution, tool poisoning, approval bypass, supply-chain credential cascades). Used by defenders and researchers studying how agents actually got attacked; the incident record of the AI-agent era with receipts attached. (MIT, curated list)"
+  },
+  {
+   "name": "rever-browser",
+   "url": "https://github.com/greekr4/rever-browser",
+   "section": "The Armory",
+   "subsection": "",
+   "description": "agent-driven Servo/GPUI Rust browser for API reverse-engineering and fenced red-team scanning: 26 differential-confirming probe modules behind a capture-not-send fence with a loopback-only auto-start gate. (MIT)"
   }
  ]
 }

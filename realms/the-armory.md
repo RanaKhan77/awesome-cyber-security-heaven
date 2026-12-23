@@ -31,7 +31,7 @@ The workhorse realm — what you load onto a VPS before a bug-bounty session. In
 | [MobSF](https://github.com/MobSF/Mobile-Security-Framework-MobSF) | 22.1k | 2015 | 2026-11-01 ✅ | Mobile Security Framework (MobSF) is an automated, all-in-one mobile application (Android/iOS/Windows) pen-tes… |
 | [RustScan](https://github.com/bee-san/RustScan) | 20.7k | 2020 | 2026-10-20 ✅ | 🤖 The Modern Port Scanner 🤖 |
 
-## Full inventory (278 tools)
+## Full inventory (279 tools)
 
 | Tool | ★ Stars | Created | Last push | License / tier |
 |---|---|---|---|---|
@@ -127,6 +127,7 @@ The workhorse realm — what you load onto a VPS before a bug-bounty session. In
 | [PEzor](https://github.com/phra/PEzor) | 2.1k | 2020 | 2024-02-03 ⏳ | — Open-source packer for executable files designed to evade antivirus detection through obfuscation and encryption. Used by red teamers and malware analysts; a straightforward PE packing utility. (GPL-3.0) |
 | [HTTPLeaks](https://github.com/cure53/HTTPLeaks) | 2.1k | 2015 | 2026-09-09 ✅ | — Reference listing all possible ways a website can leak HTTP requests to external destinations. Used by web security researchers; an educational leak-vector catalogue. (BSD-2-Clause) |
 | [reverse-shell](https://github.com/lukechilds/reverse-shell) | 2.1k | 2017 | 2026-02-18 ✅ | — Reverse shell as a service that generates one-liner payloads for establishing reverse shells on target hosts. Used by pentesters and red teamers; a convenient payload generator. (MIT) |
+| [rever-browser](https://github.com/greekr4/rever-browser) | 86 | 2026 | 2026-12-23 ✅ | — agent-driven Servo/GPUI Rust browser for API reverse-engineering and fenced red-team scanning: 26 differential-confirming probe modules (SSTI nonce-prime-product, SQLi echo-stripped boolean pairs, IDOR raw-socket cookie replay) behind a capture-not-send fence with a loopback-only auto-start gate. Used by hunters reverse-engineering API surfaces with agents in a real browser; the probe-design reference of the 2026 cohort. (MIT) |
 | [SysWhispers](https://github.com/jthuraisamy/SysWhispers) | 2k | 2019 | 2023-01-01 ⏳ | — Syscall generator for evasion, enabling direct system calls to bypass user-mode hooks placed by EDR solutions. Used by red teamers and malware researchers; a foundational direct-syscall tool. (Apache-2.0) |
 | [Reaver](https://github.com/t6x/reaver-wps-fork-t6x) | 2k | 2015 | 2025-10-31 ⏳ | — Implements a brute-force attack against Wi-Fi Protected Setup registrar PINs to recover WPA/WPA2 passphrases. Used by wireless penetration testers; a classic WPS attack tool. |
 | [Ghostwriter](https://github.com/GhostManager/Ghostwriter) | 2k | 2019 | 2026-11-06 ✅ | — Reporting and engagement management platform for offensive security teams. Used by red teams and pentesters; a structured way to track engagements and deliver findings. (BSD-3-Clause) |
