@@ -1,14 +1,14 @@
 # 🔭 The Watchtower
 
-> **47 tools** · [← Back to the main list](../README.md) · Data verified **2026-11-06** (re-verified monthly)
+> **48 tools** · [← Back to the main list](../README.md) · Data verified **2026-12-23** (W224 reconcile +1)
 
 ## Curator's notes
 
 Feeds, frameworks and enrichment for the SOC's morning routine. Threat-intel platforms, IOC pipelines and detection-as-data. Most entries here are pipelines rather than point tools — chaining them is the whole game.
 
-## Maintenance snapshot (2026-11-06)
+## Maintenance snapshot (2026-12-23)
 
-- **Active in the last 30 days:** 12 of 18 tracked GitHub repos (67%)
+- **Active in the last 30 days:** 13 of 19 tracked GitHub repos (68%)
 - **Quiet classics (no push in 12+ months, still listed):** none
 - **Earliest entries:** SpiderFoot (2012), cve-search (2012), MISP (2013)
 
@@ -75,6 +75,7 @@ Feeds, frameworks and enrichment for the SOC's morning routine. Threat-intel pla
 | [The Record by Recorded Future](https://therecord.media/) | — | — | — | — Intelligence-driven reporting on attackers, vulnerabilities, and global security incidents backed by Recorded Future. Used by defenders and analysts; a reliable news source for threat awareness. |
 | [NSFOCUS](https://nti.nsfocus.com/) | — | — | — | — NSFOCUS threat intelligence portal providing IOC and threat data. Used by SOC analysts and defenders; a vendor threat intel resource. (free tier) |
 | [ssltest](https://www.ssllabs.com/ssltest/) | — | — | — | — Online service performing deep analysis of SSL web server configuration. Used by sysadmins and security testers; the standard TLS configuration grader. (free, proprietary) |
+| [HC IntelLab](https://hellocyberlab.io/) | — | — | — | — Capture intel from web pages with a browser extension and link actors, malware and observables to evidence and ATT&CK. Used by CTI analysts building evidence-backed actor profiles. (free tier, proprietary) (maintainer's project) |
 
 
 

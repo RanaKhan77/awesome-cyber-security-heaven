@@ -1,14 +1,14 @@
 # 🎓 The Academy
 
-> **265 tools** · [← Back to the main list](../README.md) · Data verified **2026-11-06** (re-verified monthly)
+> **267 tools** · [← Back to the main list](../README.md) · Data verified **2026-12-23** (W224 +2: trend-batch) (re-verified monthly)
 
 ## Curator's notes
 
 Structured learning: curricula, roadmaps and free course catalogs. We favor maintained, community-trusted material over link farms; archived classics stay listed when they remain the reference everyone cites.
 
-## Maintenance snapshot (2026-11-06)
+## Maintenance snapshot (2026-12-23)
 
-- **Active in the last 30 days:** 9 of 30 tracked GitHub repos (30%)
+- **Active in the last 30 days:** 11 of 32 tracked GitHub repos (34%)
 - **Quiet classics (no push in 12+ months, still listed):** SecuriBench Micro
 - **Earliest entries:** Android Security Awesome (2014), Infosec Reference (2014), SecuriBench Micro (2014)
 
@@ -64,6 +64,8 @@ Structured learning: curricula, roadmaps and free course catalogs. We favor main
 | [Hacker101](https://www.hacker101.com/) | — | — | — | — HackerOne's free web-security course: video lessons plus an always-on CTF for bug-bounty practice. Used by aspiring bounty hunters starting on HackerOne; the free training with bounties attached. |
 | [Hacksplaining](https://www.hacksplaining.com/) | — | — | — | — interactive security lessons for developers: exploit each vulnerability class, then patch it yourself. Used by developers learning web vulns interactively; the free lesson series engineering teams assign. |
 | [IppSec](https://ippsec.rocks) | — | — | — | — the legendary HTB walkthrough archive; watch a master work through every box, searchable by technique. Used by HTB learners studying full walkthroughs; the free video walkthroughs that taught a generation of pentesters. |
+| [Awesome Google VRP Writeups](https://github.com/xdavidhu/awesome-google-vrp-writeups) | 1.7k | 2020 | 2026-12-22 ✅ | — Curated archive of Google VRP writeups with date, bounty amount and author on every entry. Used by VRP hunters studying how real Google bugs were found and what they paid; the Google-VRP case archive with the price tags left on. (no license; curated list) |
+| [Bug Bounty Hunting Prompts](https://github.com/mdpsec/bug-bounty-hunting-prompts) | 1.1k | 2026 | 2026-12-21 ✅ | — Phase 0-10 hunting prompts from a $200k+ career with standalone gates like bb-triage-gate and bb-self-duplicate-check that kill weak findings and duplicate reports early. Used by hunters wiring structured triage gates into an LLM pipeline; the prompt pack encoding a veteran's report-discipline. (MIT) |
 | [LiveOverflow](https://www.youtube.com/@LiveOverflow) | — | — | — | — deep-dive security videos that explain *why* things break — the channel every hacker watched. Used by learners building deep intuition for exploitation; the free video series on hacking fundamentals. |
 | [OWASP API Security Project](https://owasp.org/projects/api-security-project) | — | — | — | — the API Top 10 and testing methodology: the standard reference for assessing API authentication, authorization and abuse cases. Used by API auditors mapping coverage against the canonical API risk list; the free OWASP guide every API assessment references. (CC BY-SA) |
 | [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/) | — | — | — | — concise, developer-friendly defensive guidance per topic; the fix side of every finding. Used by developers building defenses correctly; the free OWASP guidance engineers link in code reviews. |

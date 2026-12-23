@@ -1,14 +1,14 @@
 # 🗺️ The Cartographers
 
-> **148 tools** · [← Back to the main list](../README.md) · Data verified **2026-12-12** (W212 +1)
+> **152 tools** · [← Back to the main list](../README.md) · Data verified **2026-12-23** (W224 +5: reconcile)
 
 ## Curator's notes
 
 The mapping layer of offensive work — subdomain enumeration, certificate transparency, DNS archaeology and attack-surface diffing. The projectdiscovery suite lives here, alongside the classic recon one-liners every bounty hunter memorizes.
 
-## Maintenance snapshot (2026-11-14)
+## Maintenance snapshot (2026-12-23)
 
-- **Active in the last 30 days:** 43 of 83 tracked GitHub repos (52%)
+- **Active in the last 30 days:** 48 of 88 tracked GitHub repos (55%)
 - **Quiet classics (no push in 12+ months, still listed):** 18 tools (marked ⏳ in the table) — 18-month Legacy Vault review queued for the quarterly pass
 - **Earliest entries:** dnsrecon (2010), theHarvester (2011), dirsearch (2013)
 
@@ -142,7 +142,7 @@ The mapping layer of offensive work — subdomain enumeration, certificate trans
 | [Kismet](https://kismetwireless.net/) | — | — | — | — Wireless network detector, sniffer, and intrusion detection system. Used by wireless analysts and wardrivers; a long-standing free passive Wi-Fi discovery platform. |
 | [FOFA](https://fofa.so/?locale=en) | — | — | — | — Cyberspace search engine for discovering internet-facing assets and services. Used by recon specialists and researchers; a broad attack-surface search platform. (free tier) |
 | [OpenBuckets](https://openbuckets.io/) | — | — | — | — Search engine for misconfigured public cloud storage buckets across providers. Used by security researchers; a fast exposure discovery service. (free, proprietary) |
-| [VirusTotal domain information](https://www.virustotal.com/en/documentation/searching/#getting-domain-information) | — | — | — | — VirusTotal documentation for searching domain information. Used by analysts and recon specialists; a reference for domain intelligence queries. (free tier) |
+| [VirusTotal domain information](https://docs.virustotal.com/) | — | — | — | — VirusTotal documentation for searching domain information. Used by analysts and recon specialists; a reference for domain intelligence queries. (free tier) |
 | [grayhatwarfare](https://buckets.grayhatwarfare.com/) | — | — | — | — Search engine indexing publicly exposed cloud storage buckets for reconnaissance. Used by security researchers and bug-bounty hunters; a useful exposure-discovery resource. (free tier) |
 | [Finding The Real Origin IPs Hiding Behind CloudFlare or TOR](https://www.secjuice.com/finding-real-ips-of-origin-servers-behind-cloudflare-or-tor/) | — | — | — | — Article on finding real origin IPs hiding behind Cloudflare or TOR. Used by recon specialists; a practical guide to origin discovery. |
 | [SaaSFort](https://saasfort.com/scan) | — | — | — | — Runs a free 60-second external NIS2 and security posture scan with an A-F grade and no signup. Used by compliance-minded teams; a quick external exposure check. (free tier) |
@@ -179,6 +179,11 @@ The mapping layer of offensive work — subdomain enumeration, certificate trans
 | [Twitch Following](https://cactus.tools/twitch/following) | — | — | — | — Free tool listing a Twitch channel's following accounts. Used by OSINT researchers and investigators; a quick social-media relationship mapping aid. (free, proprietary) |
 | [Twitch Tools](https://twitch-tools.rootonline.de/followerlist_viewer.php) | — | — | — | — Free viewer for a Twitch channel's follower list. Used by OSINT investigators and researchers; a quick social-media audience reconnaissance aid. (free, proprietary) |
 | [Twitchmetrics.net](https://www.twitchmetrics.net/) | — | — | — | — Free analytics site showing Twitch channel statistics. Used by OSINT researchers and streamers; a quick social-media channel reconnaissance aid. (free, proprietary) |
+| [Discover](https://github.com/leebaird/discover) | 4.0k | 2013 | 2026-12-21 ✅ | — Bash recon automation menu covering domain recon, scanning, enumeration and Metasploit payload workflows, maintained since 2013. Used by pentesters who want a menu-driven recon jumpstart on Ubuntu; the long-lived classic that keeps shipping updates. (MIT) |
+| [google-dorks](https://github.com/Proviesec/google-dorks) | 1.4k | 2021 | 2026-10-16 ✅ | — Curated Google dorks for web security and bug bounty: thousands of ready queries for exposed panels, files and sensitive paths. Used by hunters scaffolding dork sweeps without writing queries from scratch; the classic dork cheat-sheet kept current. (CC-BY-4.0) |
+| [xurlfind3r](https://github.com/hueristiq/xurlfind3r) | 746 | 2021 | 2026-12-07 ✅ | — Passive URL discovery across Wayback and other public archives — stdin/stdout pipeline shape, JSONL output, no target contact. Used by recon pipelines collecting known URLs before active crawling; the hueristiq passive-URL finder. (MIT) |
+| [AutoAR](https://github.com/h0tak88r/AutoAR) | 395 | 2024 | 2026-12-23 ✅ | — Recon-to-reporting platform: subdomain enumeration, nuclei scanning, DNS-takeover checks, JS secret mining, a CVE radar with PoC-day tracking and a built-in dashboard. Used by bug bounty hunters running continuous recon with fresh-CVE alerting; the Go platform that watches nuclei templates so you don't. (MIT) |
+| [twtData Trends Archive](https://twtdata.com/twitter-trends/) | — | — | — | — Dated archive of X trending topics by country: the past week free, older days with a Trend Archive subscription. Used by OSINT researchers to check what trended in a place on a given day. (free, proprietary) |
 
 
 ---

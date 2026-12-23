@@ -1,14 +1,14 @@
 # 🛡️ The Bastion
 
-> **69 tools** · [← Back to the main list](../README.md) · Data verified **2026-11-06** (re-verified monthly)
+> **70 tools** · [← Back to the main list](../README.md) · Data verified **2026-12-23** (W224 reconcile +1)
 
 ## Curator's notes
 
 The mirror image of the Armory: what you install so you never get popped. Kernel-level audit, mandatory-access-control lineages (SELinux, OpenBSD PF), host hardening and firewall tooling — the unglamorous layer that stops real breaches.
 
-## Maintenance snapshot (2026-11-06)
+## Maintenance snapshot (2026-12-23)
 
-- **Active in the last 30 days:** 31 of 43 tracked GitHub repos (72%)
+- **Active in the last 30 days:** 32 of 44 tracked GitHub repos (73%)
 - **Quiet classics (no push in 12+ months, still listed):** OpenRASP
 - **Earliest entries:** Fail2ban (2011), OpenVPN (2012), ClamAV (2012)
 
@@ -100,6 +100,7 @@ The mirror image of the Armory: what you install so you never get popped. Kernel
 | [sqlchop](https://sqlchop.chaitin.cn/) | — | — | — | — SQL injection detection engine offered as a web service by Chaitin. Used by defenders and developers; a hosted SQLi detection check. (free, proprietary) |
 | [xsschop](https://xsschop.chaitin.cn/) | — | — | — | — XSS detection engine offered as a web service by Chaitin. Used by defenders and developers; a hosted cross-site scripting detection check. (free, proprietary) |
 | [Csper](https://csper.io) | — | — | — | — Set of tools for building, evaluating and monitoring Content-Security-Policy to prevent and detect cross-site scripting. Used by web security engineers; a practical CSP management suite. (free tier) |
+| [Soloknuckle](https://github.com/z99wE/soloknuckle) | 0 | 2026 | 2026-12-20 ✅ | — Local production-hygiene gate for AI-assisted development: secret scanning, a destructive-command firewall, mutation and flaky-test scoring, dependency typosquat checks and AI-authorship measurement, run from one engine across CLI, CI gates, git hooks and an MCP server the agent must call. Every check returns a machine-readable verdict the model cannot argue with; zero config, no API key, everything runs locally. Used by teams letting coding agents touch production code; enforcement, not advice. (ISC) |
 
 
 

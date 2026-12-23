@@ -1,12 +1,12 @@
 # 🔵 The Sentinel Ops
 
-> **98 tools** · [← Back to the main list](../README.md) · Data verified **2026-11-06** (re-verified monthly)
+> **98 tools** · [← Back to the main list](../README.md) · Data verified **2026-12-23** (W224 reconcile: URL fix)
 
 ## Curator's notes
 
 The largest realm — detection engineering, ATT&CK-aligned datasets, SIEM labs and DFIR toolkits. The fingerprinting standards (JA3, HASSH) live here: archived upstream, still canonical, still cited in nearly every detection paper.
 
-## Maintenance snapshot (2026-11-06)
+## Maintenance snapshot (2026-12-23)
 
 - **Active in the last 30 days:** 49 of 71 tracked GitHub repos (69%)
 - **Quiet classics (no push in 12+ months, still listed):** none
@@ -121,7 +121,7 @@ The largest realm — detection engineering, ATT&CK-aligned datasets, SIEM labs 
 | [PhotoRec](https://www.cgsecurity.org/wiki/PhotoRec) | — | — | — | — File recovery software that carves deleted files from disks and memory cards. Used by forensics examiners and recovery specialists; a free companion to TestDisk. |
 | [Foremost](https://foremost.sourceforge.net/) | — | — | — | — File carving tool that recovers data from disk images based on file headers. Used by forensic investigators; a classic free carving utility. |
 | [Pdf-parser](https://blog.didierstevens.com/programs/pdf-tools/) | — | — | — | — Didier Stevens' PDF analysis tools for extracting and examining content from suspicious PDF files. Used by malware analysts; a trusted free PDF forensics toolkit. |
-| [PEView](https://www.aldeid.com/wiki/PEview) | — | — | — | — Portable executable file viewer for inspecting PE headers and structure during malware analysis. Used by reverse engineers; a simple free static analysis viewer. |
+| [PEView](https://web.archive.org/web/2026/https://web.archive.org/web/2026/https://web.archive.org/web/2026/https://www.aldeid.com/wiki/PEview) | — | — | — | — Portable executable file viewer for inspecting PE headers and structure during malware analysis. Used by reverse engineers; a simple free static analysis viewer. |
 | [AIDE (Advanced Intrusion Detection Environment)](https://aide.github.io/) | — | — | — | — File integrity monitoring tool creating cryptographic checksums of system files and detecting unauthorized modifications. Used by blue teams; a classic host-based integrity baseline. (GPL-2.0) |
 | [The DFIR Report](https://thedfirreport.com/) | — | — | — | — Real-world incident response case studies with detailed timelines, IOCs, and attacker TTPs. Used by blue teamers and threat hunters; an essential reference for detection and response. |
 | [CAINE](https://www.caine-live.net/) | — | — | — | — Digital forensics live Linux distribution. Used by forensic investigators; a ready-to-run environment for evidence analysis. |

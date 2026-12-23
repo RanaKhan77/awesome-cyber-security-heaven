@@ -1,14 +1,14 @@
 # 🕵️ The Shadow Bureau
 
-> **142 tools** · [← Back to the main list](../README.md) · Data verified **2026-12-15** (community PRs #24/#25: +2) (re-verified monthly)
+> **143 tools** · [← Back to the main list](../README.md) · Data verified **2026-12-23** (community PRs #24/#25: +2; W224 reconcile +1) (re-verified monthly)
 
 ## Curator's notes
 
 Identifier intelligence without touching the target: stealer-log exposure lookups, phone footprints, historical web archives, username correlation. Passive by design — nothing here alerts the subject of a query.
 
-## Maintenance snapshot (2026-11-06)
+## Maintenance snapshot (2026-12-23)
 
-- **Active in the last 30 days:** 27 of 49 tracked GitHub repos (55%)
+- **Active in the last 30 days:** 28 of 50 tracked GitHub repos (56%)
 - **Quiet classics (no push in 12+ months, still listed):** GitFive, chiasmodon
 - **Earliest entries:** Nipe (2015), check-if-email-exists (2017), Mitaka (2018)
 
@@ -156,7 +156,7 @@ Identifier intelligence without touching the target: stealer-log exposure lookup
 | [Photo Album Finder](https://cse.google.com/cse/publicurl?cx=013991603413798772546:bldnx392j6u) | — | — | — | — Google Custom Search Engine that finds public photo albums by keyword. Used by OSINT investigators and researchers; a free search for locating shared image collections. (free, proprietary) |
 | [Pictriev](http://pictriev.com/) | — | — | — | — Face-recognition reverse search that returns matching faces from uploaded photos. Used by OSINT investigators and researchers; a free facial search for identifying people. (free, proprietary) |
 | [Ethereum Block Explorer](https://etherscan.io/) | — | — | — | — Etherscan block explorer with a free API for Ethereum address and transaction data. Used by blockchain investigators and analysts; a free lookup for tracing on-chain activity. (free tier) |
-| [Blockchain Explorer](https://www.blockchain.com/explorer) | — | — | — | — Blockchain.com explorer for looking up Bitcoin and Ethereum addresses and transactions. Used by investigators and analysts; a free tool for tracing cryptocurrency activity. (free, proprietary) |
+| [Blockchain Explorer](https://www.Blockchain.com/explorer) | — | — | — | — Blockchain.com explorer for looking up Bitcoin and Ethereum addresses and transactions. Used by investigators and analysts; a free tool for tracing cryptocurrency activity. (free, proprietary) |
 | [Blockcypher](https://live.blockcypher.com/) | — | — | — | — BlockCypher explorer and API for querying blockchain addresses and transactions. Used by blockchain investigators and developers; a free lookup for tracing crypto activity. (free tier) |
 | [SoChain](https://sochain.com/) | — | — | — | — SoChain blockchain explorer and API for querying addresses and transactions. Used by investigators and developers; a free lookup for tracing cryptocurrency activity. (free tier) |
 | [ICIJ Offshore Leaks Database](https://offshoreleaks.icij.org/) | — | — | — | — ICIJ searchable database of leaked offshore records on people and companies. Used by investigative journalists and researchers; a free resource for tracing offshore entities. (free, proprietary) |
@@ -173,6 +173,7 @@ Identifier intelligence without touching the target: stealer-log exposure lookup
 | [Search4faces](https://search4faces.com/) | — | — | — | — Face search tool that finds matching photos in VK and OK social networks. Used by OSINT investigators and researchers; a free facial search for Russian social profiles. (free, proprietary) |
 | [isitcooked](https://github.com/ukraine/isitcooked) | 3 | 2026 | 2026-12-13 | — zero-dependency CLI and GitHub Action for passive pre-launch checks: security headers, SPF/DMARC, exposed /.env and /.git, public source maps; runs locally with no account or API key. Used by maintainers checking an app before shipping; the pre-launch passive checker. (MIT) |
 | [osec.one](https://osec.one/) | — | — | — | — free public-input web checks for SSL/TLS headers, SPF/DMARC/DKIM, WAF detection and GitHub Actions SHA pinning; no sign-up required. Used by anyone getting a public security posture of a site in one page. (free, proprietary) |
+| [IGDataHub](https://igdatahub.com/) | — | — | — | — Public Instagram profile lookup showing followers, engagement rate and top posts. Used by OSINT researchers to check an account's reach and activity. (free tier, proprietary, maintainer's project) |
 
 
 ---

@@ -1,14 +1,14 @@
 # 🎯 The Proving Grounds
 
-> **105 tools** · [← Back to the main list](../README.md) · Data verified **2026-11-14** (re-verified monthly)
+> **106 tools** · [← Back to the main list](../README.md) · Data verified **2026-12-23** (W224 +1: trend-batch) (re-verified monthly)
 
 ## Curator's notes
 
 Legal targets to practice on — vulnerable-by-design apps, CTF platforms, lab ranges. Practice targets are verified live before listing (dead practice apps are worse than none — they teach tool errors, not vulns).
 
-## Maintenance snapshot (2026-11-14)
+## Maintenance snapshot (2026-12-23)
 
-- **Active in the last 30 days:** 17 of 48 tracked GitHub repos (35%)
+- **Active in the last 30 days:** 18 of 49 tracked GitHub repos (37%)
 - **Quiet classics (no push in 12+ months, still listed):** Metasploitable 3, HEVD, APTSimulator, OWASP NodeGoat, DIVA Android, DVIA-v2, AzureGoat, 0l4bs, WackoPicko, lfi-labs, DVHMA, CryptOMG, damnvulnerable.me, SentinelTestbed
 - **Earliest entries:** WackoPicko (2010), CryptOMG (2012), pwntools (2013)
 
@@ -88,6 +88,7 @@ Legal targets to practice on — vulnerable-by-design apps, CTF platforms, lab r
 | [ExploitMe Mobile](http://securitycompass.github.io/AndroidLabs/index.html) | — | — | — | — the SecurityCompass mobile labs. Used by mobile security learners practicing iPhone and Android labs; the free mobile range. (free service) |
 | [Firing Range](https://public-firing-range.appspot.com/) | — | — | — | — Google's XSS testbed: the original scanner benchmarking target. Used by XSS researchers testing payloads systematically; Google's free testbed for cross-site scripting classes. (Apache-2.0) |
 | [Gandalf](https://gandalf.lakera.ai) | — | — | — | — Lakera's free prompt-injection game; learn AI-security attacks hands-on, level by level. Used by teams learning prompt injection hands-on; Lakera's free AI-security game. |
+| [bugbounty-lab101](https://github.com/DevCop95/bugbounty-lab101) | 608 | 2026 | 2026-12-20 ✅ | — Bug bounty workspace for H1 researchers: 400+ tool registry under scope rules, WSL2-verified defensive checks and legacy VM practice boxes in one Bash-driven lab. Used by H1 hunters standing up a governed local workspace; the turnkey workbench that keeps tool sprawl honest. (MIT) |
 | [Google Gruyere](http://google-gruyere.appspot.com/) | — | — | — | — Google's cheese-themed vulnerable web app: exploit XSS, XSRF and information disclosure in the cloud. Used by beginners hunting their first web bugs; Google's free vulnerable-app tutorial. |
 | [Hack The Box](https://www.hackthebox.com) | — | — | — | — the platform for ranked machines, pro labs and active-dir ranges; the industry's proving ground. Used by aspiring OSCP candidates and professional pentesters keeping sharp; the leading freemium training range. (free tier) |
 | [Hack This Site](https://www.hackthissite.org/) | — | — | — | — the community wargames veteran: missions, articles and forums since the early 2000s. Used by a generation of learners starting out; the veteran free training community. |
