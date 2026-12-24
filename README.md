@@ -9,9 +9,9 @@
 </p>
 
 > A hand-curated, license-aware map of the best free cybersecurity tools — from pentesting and bug bounty to OSINT, threat intel, DFIR, DevSecOps and AI/LLM security. Free, open-source and free-tier entries all earn their place. 🌟
-> **2026 edition** — 1540 tools, 14 realms, every entry link-verified 2026-11-17 (additions 2026-11-12, 2026-11-14, 2026-11-23, 2026-11-25, 2026-11-26, 2026-11-30, 2026-12-03, 2026-12-09, 2026-12-10, 2026-12-12, 2026-12-15, 2026-12-23. 📅
+> **2026 edition** — 1541 tools, 14 realms, every entry link-verified 2026-11-17 (additions 2026-11-12, 2026-11-14, 2026-11-23, 2026-11-25, 2026-11-26, 2026-11-30, 2026-12-03, 2026-12-09, 2026-12-10, 2026-12-12, 2026-12-15, 2026-12-23, 2026-12-24. 📅
 
-🧭 **1540 curated tools** · 🏰 **14 themed realms** · 🗓️ **2026 edition** · 🆓 **free, open-source & free-tier** · 🔬 **license-verified** · 🔄 **actively maintained** · 🧊 **dormant classics → Legacy Vault** · 💯 **no paywalls, no SaaS wrappers**
+🧭 **1541 curated tools** · 🏰 **14 themed realms** · 🗓️ **2026 edition** · 🆓 **free, open-source & free-tier** · 🔬 **license-verified** · 🔄 **actively maintained** · 🧊 **dormant classics → Legacy Vault** · 💯 **no paywalls, no SaaS wrappers**
 
 **Legend** — ⚖️ `(GPL-…)` / `(AGPL-…)` = copyleft license · 🎁 `(free tier)` / `(freemium)` = free tier of a
 commercial service · 🔒 `(free, proprietary)` = freeware, not open source · 🏠 `(maintainer's project)` =
@@ -1143,6 +1143,7 @@ generators. Every entry needs an LLM API key (yours or the target's); none are S
 - [mobile-security-mcp](https://pypi.org/project/mobile-security-mcp/) - MCP server that gives AI agents automated access to Android reverse-engineering tools like apktool and jadx. Used by mobile security researchers; a novel AI-driven analysis bridge.
 - [ReClass.NET-MCP](https://github.com/NateWeav/ReClass.NET-MCP) - MCP integration for ReClass.NET that exposes memory read/write, class/node management, and process inspection to AI coding assistants. Used by reverse engineers; an experimental bridge between LLM tooling and live memory analysis.
 - [ida-mcp](https://github.com/HexRaysSA/ida-mcp) - The official Hex-Rays MCP server for IDA Pro: exposes decompilation, disassembly and cross-references to AI agents for assisted reverse engineering. Used by reverse engineers pairing LLMs with the industry-standard disassembler; the vendor-official bridge between agents and IDA. (MIT)
+- [AiSOC](https://github.com/beenuar/AiSOC) - Self-hosted AI Security Operations Center: alert fusion, LLM-agent triage and MITRE ATT&CK investigation with a replayable decision ledger for every agent step, running with no API keys; ships an MCP server for Claude, Cursor and Continue. Used by defenders standing up AI-assisted triage over their own SIEM telemetry; the 9.5k-star open AI SOC. (AGPL-3.0, copyleft)
 
 ## 🆓 The Free Bazaar — Free Cybersecurity APIs, Feeds & Data
 Intro: Free (or free-tier) data sources every security program should be using — no budget required.

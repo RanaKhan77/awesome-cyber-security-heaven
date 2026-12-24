@@ -1,6 +1,6 @@
 # 🧠 The AI Forge
 
-> **65 tools** · [← Back to the main list](../README.md) · Data verified **2026-12-23** (W225 +1: trend-batch) (re-verified monthly)
+> **66 tools** · [← Back to the main list](../README.md) · Data verified **2026-12-24** (W225 +1: trend-batch; W230 +1: beenuar/AiSOC upstream, live-verified) (re-verified monthly)
 
 ## Curator's notes
 
@@ -93,6 +93,7 @@ The AI-labour realm — security tools that put an LLM to work: red-team agents,
 | [Frida Game Hacking MCP](https://pypi.org/project/iflow-mcp_0xhackerfren-frida-game-hacking-mcp/) | — | — | — | — Model Context Protocol server that turns AI agents into game hacking assistants using Frida for memory operations, function hooking, and code patching. Used by AI-assisted reverse engineers; an experimental bridge between LLM agents and live process manipulation. |
 | [WebKiller](https://github.com/ultrasecurity/webkiller) | 757 | 2018 | 2026-12-01 ✅ | — Desktop agentic recon-and-exploit engine with a two-phase module design: passive signal pass (subdomains, JS secrets, archives) then per-vuln confirm modules (XSS/SQLi/SSTI/SSRF/JWT/GraphQL), all behind a live-tunable request governor and an adaptive block sensor. Used by pentesters wanting signal-before-exploit confirmation; the confirm-layer architecture is its best idea. (PolyForm-NC, noncommercial) |
 | [secai](https://github.com/maulanawirawan/secai) | 2 | 2026 | 2026-12-21 ✅ | — Evidence-first security scanner: 113 detection skills under a Rust core with an L0-L5 evidence ladder where nothing below 'deterministically verified' is reportable, plus 239 offline triage tools and CVE intel auto-sync. Used by hunters who want proof-graded findings instead of scanner noise; the evidence-ladder reference implementation. (PolyForm-NC, noncommercial) |
+| [AiSOC](https://github.com/beenuar/AiSOC) | 9.5k | 2026 | 2026-12-24 ✅ | — self-hosted AI Security Operations Center: alert fusion, LLM-agent triage, ATT&CK investigation and a replayable decision ledger for every agent step; ships an MCP server for Claude, Cursor and Continue, runs with no API keys. (AGPL-3.0, copyleft) |
 
 
 ---
