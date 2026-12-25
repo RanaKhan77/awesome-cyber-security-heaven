@@ -1071,6 +1071,7 @@ Intro: Secure the new surface — guardrails, model-file safety and signing for 
 - [AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard) - Full-stack AI red-teaming platform that scans AI ecosystems — model-serving infrastructure like Ollama, vLLM and ComfyUI deployments — for exposed services, weak authentication and known vulnerabilities. Used by teams securing self-hosted AI infrastructure; Tencent's open-source take on AI-stack attack-surface scanning. (Apache-2.0)
 - [agent-scan](https://github.com/snyk/agent-scan) - Security scanner for AI agents, MCP servers and agent skills: checks agent projects for credentials, risky MCP configurations, prompt injection and weak governance, with CI exit codes. Used by engineering teams securing agent stacks in CI; Snyk's open-source entry in agent security scanning. (Apache-2.0)
 - [mcp-scanner](https://github.com/cisco-ai-defense/mcp-scanner) - Scans MCP servers for threats and security findings: tool poisoning, excessive permissions, injection risks and configuration weaknesses in Model Context Protocol deployments. Used by platform teams auditing MCP servers before production; the Cisco AI Defense open-source MCP auditor. (Apache-2.0)
+- [AgentVault](https://github.com/ofraMesseJ/AgentVault) - Local-first Python AI agent containment runtime with Docker sandboxing, human approval gates, and 9 native tools. Used by developers isolating autonomous agents on local workstations with explicit execution boundaries. (MIT, maintainer's project)
 
 ## 🧠 The AI Forge — AI-Dependent Security Tools
 
