@@ -9,9 +9,9 @@
 </p>
 
 > A hand-curated, license-aware map of the best free cybersecurity tools — from pentesting and bug bounty to OSINT, threat intel, DFIR, DevSecOps and AI/LLM security. Free, open-source and free-tier entries all earn their place. 🌟
-> **2026 edition** — 1541 tools, 14 realms, every entry link-verified 2026-11-17 (additions 2026-11-12, 2026-11-14, 2026-11-23, 2026-11-25, 2026-11-26, 2026-11-30, 2026-12-03, 2026-12-09, 2026-12-10, 2026-12-12, 2026-12-15, 2026-12-23, 2026-12-24. 📅
+> **2026 edition** — 1542 tools, 14 realms, every entry link-verified 2026-11-17 (additions 2026-11-12, 2026-11-14, 2026-11-23, 2026-11-25, 2026-11-26, 2026-11-30, 2026-12-03, 2026-12-09, 2026-12-10, 2026-12-12, 2026-12-15, 2026-12-23, 2026-12-24, 2026-12-26. 📅
 
-🧭 **1541 curated tools** · 🏰 **14 themed realms** · 🗓️ **2026 edition** · 🆓 **free, open-source & free-tier** · 🔬 **license-verified** · 🔄 **actively maintained** · 🧊 **dormant classics → Legacy Vault** · 💯 **no paywalls, no SaaS wrappers**
+🧭 **1542 curated tools** · 🏰 **14 themed realms** · 🗓️ **2026 edition** · 🆓 **free, open-source & free-tier** · 🔬 **license-verified** · 🔄 **actively maintained** · 🧊 **dormant classics → Legacy Vault** · 💯 **no paywalls, no SaaS wrappers**
 
 **Legend** — ⚖️ `(GPL-…)` / `(AGPL-…)` = copyleft license · 🎁 `(free tier)` / `(freemium)` = free tier of a
 commercial service · 🔒 `(free, proprietary)` = freeware, not open source · 🏠 `(maintainer's project)` =
@@ -884,7 +884,7 @@ Intro: Shift security left — SAST, SCA, IaC, SBOM and container scanning that 
 - [Copacetic](https://github.com/project-copacetic/copacetic) - CLI that patches container images directly from vulnerability scan reports, without rebuilding the Dockerfile. Used by platform teams cutting fix latency on deployed images; a focused open-source image-patching tool. (Apache-2.0)
 - [Syft](https://github.com/anchore/syft) - Generate clean SBOMs (SPDX/CycloneDX) from images and filesystems; feeds Grype and everything else. Used by supply-chain teams producing SBOMs in CI; the open-source SBOM generator that Grype and commercial tooling build on.
 - [OSV-Scanner](https://github.com/google/osv-scanner) - Dependency vulnerability scanner backed by Google's OSV database; fast, transparent, no vendor lock. Used by developers scanning dependencies against the OSV database; Google's free alternative to commercial SCA tools.
-- [Dependency Radar](https://github.com/phil-on1407/dependency-radar) - Local-first SCA CLI for npm, Python and Cargo that traces each vulnerable dependency copy to the direct dependency you control, with CycloneDX SBOM and SARIF output. Used by developers checking why a CVE survives an update; a free, open-source alternative to hosted SCA.
+- [Dependency Radar](https://github.com/phil-on1407/dependency-radar) - Local-first SCA CLI for npm, Python and Cargo that traces each vulnerable dependency copy to the direct dependency you control, with CycloneDX SBOM and SARIF output. Used by developers checking why a CVE survives an update; a free, open-source alternative to hosted SCA. (maintainer's project)
 - [retire.js](https://github.com/RetireJS/retire.js) - Scanner detecting JavaScript libraries with known vulnerabilities, in web pages and Node dependencies. Used by developers and pentesters flagging risky client-side libraries; the long-standing reference scanner for this niche. (Apache-2.0)
 - [Checkov](https://github.com/bridgecrewio/checkov) - IaC scanning for Terraform, CloudFormation, Kubernetes and more, with auto-fix guidance. Used by DevSecOps scanning Terraform, CloudFormation and Kubernetes for misconfigurations; the open-source IaC scanner alternative to commercial policy platforms.
 - [KICS](https://github.com/Checkmarx/kics) - 1,000+ security queries across Terraform, Ansible, Kubernetes, Dockerfile and other IaC. Used by platform teams scanning infrastructure-as-code across platforms; the open-source alternative to commercial IaC security products.
