@@ -1,6 +1,6 @@
 # 🐳 The Foundry
 
-> **63 tools** · [← Back to the main list](../README.md) · Data verified **2026-11-26** (re-verified monthly)
+> **64 tools** · [← Back to the main list](../README.md) · Data verified **2026-11-26** (re-verified monthly; W234 +1: phil-on1407/dependency-radar via PR #32, live-verified)
 
 ## Curator's notes
 
@@ -23,7 +23,7 @@ The pipeline guardians — SAST, dependency scanning, IaC misconfig audits, cont
 | [Kubescape](https://github.com/kubescape/kubescape) | 11.8k | 2021 | 2026-10-30 ✅ | Kubescape is an open-source Kubernetes security platform for your IDE, CI/CD pipelines, and clusters. It inclu… |
 | [OSV-Scanner](https://github.com/google/osv-scanner) | 11.3k | 2022 | 2026-10-31 ✅ | Vulnerability scanner written in Go which uses the data provided by https://osv.dev |
 
-## Full inventory (63 tools)
+## Full inventory (64 tools)
 
 | Tool | ★ Stars | Created | Last push | License / tier |
 |---|---|---|---|---|
@@ -91,6 +91,7 @@ The pipeline guardians — SAST, dependency scanning, IaC misconfig audits, cont
 | [GardWatch](https://pypi.org/project/gardwatch/) | — | — | — | — CLI tool analyzing dependencies for trust, security risks, and quality signals across PyPI, npm, Go, Cargo, Maven, and NuGet. Used by developers; a free dependency risk checker. |
 | [Chainmail](https://chainmail.saisravancherukuri.com) | — | — | — | — Unified open-source workbench bringing eight supply chain security capabilities together in one place. Used by DevSecOps teams; a free consolidated supply chain toolkit. |
 | [Chef InSpec](https://inspec.io/) | — | — | — | — Open-source testing framework for infrastructure compliance with an auditd resource for testing audit rules against system configuration. Used by DevSecOps engineers; compliance-as-code for infrastructure. (Apache-2.0) |
+| [Dependency Radar](https://github.com/phil-on1407/dependency-radar) | 2 | 2026 | 2026-12-20 ✅ | — Local-first SCA CLI for npm, Python and Cargo that traces each vulnerable dependency copy to the direct dependency you control, with CycloneDX SBOM and SARIF output. Used by developers checking why a CVE survives an update; a free, open-source alternative to hosted SCA. (maintainer's project — via PR #32, author self-disclosed) |
 
 
 ---
