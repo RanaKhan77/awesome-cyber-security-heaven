@@ -1,6 +1,6 @@
 # 🤖 The Oracle's Domain
 
-> **30 tools** · [← Back to the main list](../README.md) · Data verified **2026-12-03** (W191 +4: trend-batch) (re-verified monthly)
+> **32 tools** · [← Back to the main list](../README.md) · Data verified **2026-12-31** (W237 +2: #33 mcp-security-linter, #35 jev-perspective) (re-verified monthly)
 
 ## Curator's notes
 
@@ -23,7 +23,7 @@ The zero-AI AI-security realm — guardrails, model-file safety, signing and the
 | [HackAgent](https://github.com/AISecurityLab/hackagent) | 532 | 2025 | 2026-10-31 ✅ | HackAgent is an open-source security toolkit to detect vulnerabilities of your AI Agents |
 | [guardana](https://github.com/guardana/guardana) | 289 | 2026 | 2026-11-01 ✅ | Open-source AI security verification for model artifacts, live endpoints, MCP servers, and recorded agent trac… |
 
-## Full inventory (30 tools)
+## Full inventory (32 tools)
 
 | Tool | ★ Stars | Created | Last push | License / tier |
 |---|---|---|---|---|
@@ -43,6 +43,8 @@ The zero-AI AI-security realm — guardrails, model-file safety, signing and the
 | [AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard) | 7.8k | 2025 | 2026-12-02 ✅ | — full-stack AI red-teaming platform that scans AI ecosystems — model-serving infrastructure like Ollama, vLLM and ComfyUI deployments — for exposed services, weak authentication and known vulnerabilities. Used by teams securing self-hosted AI infrastructure; Tencent's open-source take on AI-stack attack-surface scanning. (Apache-2.0) |
 | [agent-scan](https://github.com/snyk/agent-scan) | 3.3k | 2026 | 2026-12-02 ✅ | — security scanner for AI agents, MCP servers and agent skills: checks agent projects for credentials, risky MCP configurations, prompt injection and weak governance, with CI exit codes. Used by engineering teams securing agent stacks in CI; Snyk's open-source entry in agent security scanning. (Apache-2.0) |
 | [mcp-scanner](https://github.com/cisco-ai-defense/mcp-scanner) | 1.1k | 2026 | 2026-12-02 ✅ | — scans MCP servers for threats and security findings: tool poisoning, excessive permissions, injection risks and configuration weaknesses in Model Context Protocol deployments. Used by platform teams auditing MCP servers before production; the Cisco AI Defense open-source MCP auditor. (Apache-2.0) |
+| [mcp-security-linter](https://github.com/claytoncybersecurity/mcp-security-linter) | 0 | 2026 | 2026-12-31 ✅ | — zero-dependency Node.js CLI scanning `.mcp.json` client configs and `SKILL.md` files for hidden Unicode smuggling, prompt-injection poisoning, unpinned `npx -y` packages, shell wrappers, cleartext HTTP and plaintext secrets. Used by developers gating MCP configs locally or in CI. (MIT, maintainer's project) |
+| [jev-perspective-video-safety-gate-mcp](https://github.com/ldc861117/jev-perspective-video-safety-gate-mcp) | 0 | 2026 | 2026-12-31 ✅ | — zero-dependency MCP server and CLI: drop-in Perspective API migration, streaming SSE pre-commit guardrails, EU DSA Art.17/20 appeal webhooks and hash-chain audit logs. Used by teams gating LLM outputs and moderation pipelines in CI or production. (MIT, maintainer's project) |
 | [model-transparency](https://github.com/sigstore/model-transparency) | 249 | 2023 | 2026-10-26 ✅ | — signing for ML models: verify exactly which model you are deploying. Used by AI governance teams documenting model provenance; the AI Alliance's open standard for model transparency labels. (Apache-2.0) |
 | [LLAMATOR](https://github.com/LLAMATOR-Core/llamator) | 225 | 2024 | 2026-05-20 ⏳ | — Red-teaming framework for chatbots and GenAI systems providing automated adversarial testing methodologies. Used by AI security testers; a structured conversational-AI safety evaluation tool. (NOASSERTION) |
 | [Argus](https://github.com/gy15901580825/Argus) | 209 | 2026 | 2026-11-14 ✅ | — AI-agent red-teaming framework: 274 black-box probes (OWASP LLM Top 10, MCP poisoning, browser-agent and x402 payment abuse) fired at a live agent through 15 target adapters, with rule-based verdicts and SARIF output. Used by AI security teams attacking their own agents first; the agent-focused red-team harness that also wraps 99 garak probes. (Apache-2.0) |
